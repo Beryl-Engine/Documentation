@@ -20,7 +20,7 @@ float4 Fragment(VertexOutput i) : SV_Target
 Beryl supports the following function stages:
 - `vertex` runs once per <xref:Beryl.Rendering.Resources.Mesh> vertex.
 - `fragment` runs once per rendered pixel.
-- `compute`
+- `compute` runs via [Compute Shader](compute.md) dispatch.
 
 ## Shader Attributes
 Aswell as defining stage functions, Shaders can define asset-level metadata using attributes placed inside a `SHADER_ATTRIBUTES()` macro block. This metadata is used to determine when and how to render objects that use the Shader.
