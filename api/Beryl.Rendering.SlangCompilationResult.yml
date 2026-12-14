@@ -5,11 +5,10 @@ items:
   id: SlangCompilationResult
   parent: Beryl.Rendering
   children:
-  - Beryl.Rendering.SlangCompilationResult.FragmentBytes
   - Beryl.Rendering.SlangCompilationResult.Resources
   - Beryl.Rendering.SlangCompilationResult.ShaderAttributes
   - Beryl.Rendering.SlangCompilationResult.ShaderParameters
-  - Beryl.Rendering.SlangCompilationResult.VertexBytes
+  - Beryl.Rendering.SlangCompilationResult.Stages
   langs:
   - csharp
   - vb
@@ -20,7 +19,7 @@ items:
   source:
     id: SlangCompilationResult
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
-    startLine: 168
+    startLine: 169
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -36,60 +35,33 @@ items:
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetType
   - System.Object.ReferenceEquals(System.Object,System.Object)
-- uid: Beryl.Rendering.SlangCompilationResult.VertexBytes
-  commentId: P:Beryl.Rendering.SlangCompilationResult.VertexBytes
-  id: VertexBytes
+- uid: Beryl.Rendering.SlangCompilationResult.Stages
+  commentId: P:Beryl.Rendering.SlangCompilationResult.Stages
+  id: Stages
   parent: Beryl.Rendering.SlangCompilationResult
   langs:
   - csharp
   - vb
-  name: VertexBytes
-  nameWithType: SlangCompilationResult.VertexBytes
-  fullName: Beryl.Rendering.SlangCompilationResult.VertexBytes
+  name: Stages
+  nameWithType: SlangCompilationResult.Stages
+  fullName: Beryl.Rendering.SlangCompilationResult.Stages
   type: Property
   source:
-    id: VertexBytes
+    id: Stages
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
-    startLine: 171
+    startLine: 172
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
-  summary: SPIRV Vertex bytes.
+  summary: All shader stages present in the compilation.
   example: []
   syntax:
-    content: public ReadOnlySpan<byte> VertexBytes { get; init; }
+    content: public IReadOnlyDictionary<SlangStage, byte[]> Stages { get; init; }
     parameters: []
     return:
-      type: System.ReadOnlySpan{System.Byte}
-    content.vb: Public Property VertexBytes As ReadOnlySpan(Of Byte)
-  overload: Beryl.Rendering.SlangCompilationResult.VertexBytes*
-- uid: Beryl.Rendering.SlangCompilationResult.FragmentBytes
-  commentId: P:Beryl.Rendering.SlangCompilationResult.FragmentBytes
-  id: FragmentBytes
-  parent: Beryl.Rendering.SlangCompilationResult
-  langs:
-  - csharp
-  - vb
-  name: FragmentBytes
-  nameWithType: SlangCompilationResult.FragmentBytes
-  fullName: Beryl.Rendering.SlangCompilationResult.FragmentBytes
-  type: Property
-  source:
-    id: FragmentBytes
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
-    startLine: 174
-  assemblies:
-  - Beryl.Rendering
-  namespace: Beryl.Rendering
-  summary: SPIRV Fragment bytes.
-  example: []
-  syntax:
-    content: public ReadOnlySpan<byte> FragmentBytes { get; init; }
-    parameters: []
-    return:
-      type: System.ReadOnlySpan{System.Byte}
-    content.vb: Public Property FragmentBytes As ReadOnlySpan(Of Byte)
-  overload: Beryl.Rendering.SlangCompilationResult.FragmentBytes*
+      type: System.Collections.Generic.IReadOnlyDictionary{SlangShaderSharp.SlangStage,System.Byte[]}
+    content.vb: Public Property Stages As IReadOnlyDictionary(Of SlangStage, Byte())
+  overload: Beryl.Rendering.SlangCompilationResult.Stages*
 - uid: Beryl.Rendering.SlangCompilationResult.ShaderAttributes
   commentId: P:Beryl.Rendering.SlangCompilationResult.ShaderAttributes
   id: ShaderAttributes
@@ -104,7 +76,7 @@ items:
   source:
     id: ShaderAttributes
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
-    startLine: 185
+    startLine: 183
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -118,11 +90,11 @@ items:
         [ShaderPass("Opaque")]
     )</code></pre>
   syntax:
-    content: public List<AttributeReflection> ShaderAttributes { get; init; }
+    content: public ReadOnlySpan<AttributeReflection> ShaderAttributes { get; init; }
     parameters: []
     return:
-      type: System.Collections.Generic.List{SlangShaderSharp.AttributeReflection}
-    content.vb: Public Property ShaderAttributes As List(Of AttributeReflection)
+      type: System.ReadOnlySpan{SlangShaderSharp.AttributeReflection}
+    content.vb: Public Property ShaderAttributes As ReadOnlySpan(Of AttributeReflection)
   overload: Beryl.Rendering.SlangCompilationResult.ShaderAttributes*
 - uid: Beryl.Rendering.SlangCompilationResult.ShaderParameters
   commentId: P:Beryl.Rendering.SlangCompilationResult.ShaderParameters
@@ -138,18 +110,18 @@ items:
   source:
     id: ShaderParameters
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
-    startLine: 188
+    startLine: 186
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
   summary: All parameters inside of a <code>SHADER_PARAMETERS()</code> block.
   example: []
   syntax:
-    content: public List<VariableReflection> ShaderParameters { get; init; }
+    content: public ReadOnlySpan<VariableReflection> ShaderParameters { get; init; }
     parameters: []
     return:
-      type: System.Collections.Generic.List{SlangShaderSharp.VariableReflection}
-    content.vb: Public Property ShaderParameters As List(Of VariableReflection)
+      type: System.ReadOnlySpan{SlangShaderSharp.VariableReflection}
+    content.vb: Public Property ShaderParameters As ReadOnlySpan(Of VariableReflection)
   overload: Beryl.Rendering.SlangCompilationResult.ShaderParameters*
 - uid: Beryl.Rendering.SlangCompilationResult.Resources
   commentId: P:Beryl.Rendering.SlangCompilationResult.Resources
@@ -165,18 +137,18 @@ items:
   source:
     id: Resources
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
-    startLine: 191
+    startLine: 189
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
   summary: All resources this shader requests.
   example: []
   syntax:
-    content: public List<VariableLayoutReflection> Resources { get; init; }
+    content: public ReadOnlySpan<VariableLayoutReflection> Resources { get; init; }
     parameters: []
     return:
-      type: System.Collections.Generic.List{SlangShaderSharp.VariableLayoutReflection}
-    content.vb: Public Property Resources As List(Of VariableLayoutReflection)
+      type: System.ReadOnlySpan{SlangShaderSharp.VariableLayoutReflection}
+    content.vb: Public Property Resources As ReadOnlySpan(Of VariableLayoutReflection)
   overload: Beryl.Rendering.SlangCompilationResult.Resources*
 references:
 - uid: Beryl.Rendering
@@ -418,147 +390,94 @@ references:
   name: System
   nameWithType: System
   fullName: System
-- uid: Beryl.Rendering.SlangCompilationResult.VertexBytes*
-  commentId: Overload:Beryl.Rendering.SlangCompilationResult.VertexBytes
-  href: Beryl.Rendering.SlangCompilationResult.html#Beryl_Rendering_SlangCompilationResult_VertexBytes
-  name: VertexBytes
-  nameWithType: SlangCompilationResult.VertexBytes
-  fullName: Beryl.Rendering.SlangCompilationResult.VertexBytes
-- uid: System.ReadOnlySpan{System.Byte}
-  commentId: T:System.ReadOnlySpan{System.Byte}
-  parent: System
-  definition: System.ReadOnlySpan`1
-  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
-  name: ReadOnlySpan<byte>
-  nameWithType: ReadOnlySpan<byte>
-  fullName: System.ReadOnlySpan<byte>
-  nameWithType.vb: ReadOnlySpan(Of Byte)
-  fullName.vb: System.ReadOnlySpan(Of Byte)
-  name.vb: ReadOnlySpan(Of Byte)
+- uid: Beryl.Rendering.SlangCompilationResult.Stages*
+  commentId: Overload:Beryl.Rendering.SlangCompilationResult.Stages
+  href: Beryl.Rendering.SlangCompilationResult.html#Beryl_Rendering_SlangCompilationResult_Stages
+  name: Stages
+  nameWithType: SlangCompilationResult.Stages
+  fullName: Beryl.Rendering.SlangCompilationResult.Stages
+- uid: System.Collections.Generic.IReadOnlyDictionary{SlangShaderSharp.SlangStage,System.Byte[]}
+  commentId: T:System.Collections.Generic.IReadOnlyDictionary{SlangShaderSharp.SlangStage,System.Byte[]}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyDictionary`2
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
+  name: IReadOnlyDictionary<SlangStage, byte[]>
+  nameWithType: IReadOnlyDictionary<SlangStage, byte[]>
+  fullName: System.Collections.Generic.IReadOnlyDictionary<SlangShaderSharp.SlangStage, byte[]>
+  nameWithType.vb: IReadOnlyDictionary(Of SlangStage, Byte())
+  fullName.vb: System.Collections.Generic.IReadOnlyDictionary(Of SlangShaderSharp.SlangStage, Byte())
+  name.vb: IReadOnlyDictionary(Of SlangStage, Byte())
   spec.csharp:
-  - uid: System.ReadOnlySpan`1
-    name: ReadOnlySpan
+  - uid: System.Collections.Generic.IReadOnlyDictionary`2
+    name: IReadOnlyDictionary
     isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
   - name: <
+  - uid: SlangShaderSharp.SlangStage
+    name: SlangStage
+    isExternal: true
+  - name: ','
+  - name: " "
   - uid: System.Byte
     name: byte
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: '['
+  - name: ']'
   - name: '>'
   spec.vb:
-  - uid: System.ReadOnlySpan`1
-    name: ReadOnlySpan
+  - uid: System.Collections.Generic.IReadOnlyDictionary`2
+    name: IReadOnlyDictionary
     isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
   - name: (
   - name: Of
+  - name: " "
+  - uid: SlangShaderSharp.SlangStage
+    name: SlangStage
+    isExternal: true
+  - name: ','
   - name: " "
   - uid: System.Byte
     name: Byte
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: (
   - name: )
-- uid: System.ReadOnlySpan`1
-  commentId: T:System.ReadOnlySpan`1
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyDictionary`2
+  commentId: T:System.Collections.Generic.IReadOnlyDictionary`2
   isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
-  name: ReadOnlySpan<T>
-  nameWithType: ReadOnlySpan<T>
-  fullName: System.ReadOnlySpan<T>
-  nameWithType.vb: ReadOnlySpan(Of T)
-  fullName.vb: System.ReadOnlySpan(Of T)
-  name.vb: ReadOnlySpan(Of T)
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
+  name: IReadOnlyDictionary<TKey, TValue>
+  nameWithType: IReadOnlyDictionary<TKey, TValue>
+  fullName: System.Collections.Generic.IReadOnlyDictionary<TKey, TValue>
+  nameWithType.vb: IReadOnlyDictionary(Of TKey, TValue)
+  fullName.vb: System.Collections.Generic.IReadOnlyDictionary(Of TKey, TValue)
+  name.vb: IReadOnlyDictionary(Of TKey, TValue)
   spec.csharp:
-  - uid: System.ReadOnlySpan`1
-    name: ReadOnlySpan
+  - uid: System.Collections.Generic.IReadOnlyDictionary`2
+    name: IReadOnlyDictionary
     isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
   - name: <
-  - name: T
+  - name: TKey
+  - name: ','
+  - name: " "
+  - name: TValue
   - name: '>'
   spec.vb:
-  - uid: System.ReadOnlySpan`1
-    name: ReadOnlySpan
+  - uid: System.Collections.Generic.IReadOnlyDictionary`2
+    name: IReadOnlyDictionary
     isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2
   - name: (
   - name: Of
   - name: " "
-  - name: T
-  - name: )
-- uid: Beryl.Rendering.SlangCompilationResult.FragmentBytes*
-  commentId: Overload:Beryl.Rendering.SlangCompilationResult.FragmentBytes
-  href: Beryl.Rendering.SlangCompilationResult.html#Beryl_Rendering_SlangCompilationResult_FragmentBytes
-  name: FragmentBytes
-  nameWithType: SlangCompilationResult.FragmentBytes
-  fullName: Beryl.Rendering.SlangCompilationResult.FragmentBytes
-- uid: Beryl.Rendering.SlangCompilationResult.ShaderAttributes*
-  commentId: Overload:Beryl.Rendering.SlangCompilationResult.ShaderAttributes
-  href: Beryl.Rendering.SlangCompilationResult.html#Beryl_Rendering_SlangCompilationResult_ShaderAttributes
-  name: ShaderAttributes
-  nameWithType: SlangCompilationResult.ShaderAttributes
-  fullName: Beryl.Rendering.SlangCompilationResult.ShaderAttributes
-- uid: System.Collections.Generic.List{SlangShaderSharp.AttributeReflection}
-  commentId: T:System.Collections.Generic.List{SlangShaderSharp.AttributeReflection}
-  parent: System.Collections.Generic
-  definition: System.Collections.Generic.List`1
-  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  name: List<AttributeReflection>
-  nameWithType: List<AttributeReflection>
-  fullName: System.Collections.Generic.List<SlangShaderSharp.AttributeReflection>
-  nameWithType.vb: List(Of AttributeReflection)
-  fullName.vb: System.Collections.Generic.List(Of SlangShaderSharp.AttributeReflection)
-  name.vb: List(Of AttributeReflection)
-  spec.csharp:
-  - uid: System.Collections.Generic.List`1
-    name: List
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  - name: <
-  - uid: SlangShaderSharp.AttributeReflection
-    name: AttributeReflection
-    isExternal: true
-  - name: '>'
-  spec.vb:
-  - uid: System.Collections.Generic.List`1
-    name: List
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  - name: (
-  - name: Of
+  - name: TKey
+  - name: ','
   - name: " "
-  - uid: SlangShaderSharp.AttributeReflection
-    name: AttributeReflection
-    isExternal: true
-  - name: )
-- uid: System.Collections.Generic.List`1
-  commentId: T:System.Collections.Generic.List`1
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  name: List<T>
-  nameWithType: List<T>
-  fullName: System.Collections.Generic.List<T>
-  nameWithType.vb: List(Of T)
-  fullName.vb: System.Collections.Generic.List(Of T)
-  name.vb: List(Of T)
-  spec.csharp:
-  - uid: System.Collections.Generic.List`1
-    name: List
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  - name: <
-  - name: T
-  - name: '>'
-  spec.vb:
-  - uid: System.Collections.Generic.List`1
-    name: List
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  - name: (
-  - name: Of
-  - name: " "
-  - name: T
+  - name: TValue
   - name: )
 - uid: System.Collections.Generic
   commentId: N:System.Collections.Generic
@@ -597,38 +516,105 @@ references:
     name: Generic
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: Beryl.Rendering.SlangCompilationResult.ShaderAttributes*
+  commentId: Overload:Beryl.Rendering.SlangCompilationResult.ShaderAttributes
+  href: Beryl.Rendering.SlangCompilationResult.html#Beryl_Rendering_SlangCompilationResult_ShaderAttributes
+  name: ShaderAttributes
+  nameWithType: SlangCompilationResult.ShaderAttributes
+  fullName: Beryl.Rendering.SlangCompilationResult.ShaderAttributes
+- uid: System.ReadOnlySpan{SlangShaderSharp.AttributeReflection}
+  commentId: T:System.ReadOnlySpan{SlangShaderSharp.AttributeReflection}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<AttributeReflection>
+  nameWithType: ReadOnlySpan<AttributeReflection>
+  fullName: System.ReadOnlySpan<SlangShaderSharp.AttributeReflection>
+  nameWithType.vb: ReadOnlySpan(Of AttributeReflection)
+  fullName.vb: System.ReadOnlySpan(Of SlangShaderSharp.AttributeReflection)
+  name.vb: ReadOnlySpan(Of AttributeReflection)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: <
+  - uid: SlangShaderSharp.AttributeReflection
+    name: AttributeReflection
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: SlangShaderSharp.AttributeReflection
+    name: AttributeReflection
+    isExternal: true
+  - name: )
+- uid: System.ReadOnlySpan`1
+  commentId: T:System.ReadOnlySpan`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<T>
+  nameWithType: ReadOnlySpan<T>
+  fullName: System.ReadOnlySpan<T>
+  nameWithType.vb: ReadOnlySpan(Of T)
+  fullName.vb: System.ReadOnlySpan(Of T)
+  name.vb: ReadOnlySpan(Of T)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
 - uid: Beryl.Rendering.SlangCompilationResult.ShaderParameters*
   commentId: Overload:Beryl.Rendering.SlangCompilationResult.ShaderParameters
   href: Beryl.Rendering.SlangCompilationResult.html#Beryl_Rendering_SlangCompilationResult_ShaderParameters
   name: ShaderParameters
   nameWithType: SlangCompilationResult.ShaderParameters
   fullName: Beryl.Rendering.SlangCompilationResult.ShaderParameters
-- uid: System.Collections.Generic.List{SlangShaderSharp.VariableReflection}
-  commentId: T:System.Collections.Generic.List{SlangShaderSharp.VariableReflection}
-  parent: System.Collections.Generic
-  definition: System.Collections.Generic.List`1
-  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  name: List<VariableReflection>
-  nameWithType: List<VariableReflection>
-  fullName: System.Collections.Generic.List<SlangShaderSharp.VariableReflection>
-  nameWithType.vb: List(Of VariableReflection)
-  fullName.vb: System.Collections.Generic.List(Of SlangShaderSharp.VariableReflection)
-  name.vb: List(Of VariableReflection)
+- uid: System.ReadOnlySpan{SlangShaderSharp.VariableReflection}
+  commentId: T:System.ReadOnlySpan{SlangShaderSharp.VariableReflection}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<VariableReflection>
+  nameWithType: ReadOnlySpan<VariableReflection>
+  fullName: System.ReadOnlySpan<SlangShaderSharp.VariableReflection>
+  nameWithType.vb: ReadOnlySpan(Of VariableReflection)
+  fullName.vb: System.ReadOnlySpan(Of SlangShaderSharp.VariableReflection)
+  name.vb: ReadOnlySpan(Of VariableReflection)
   spec.csharp:
-  - uid: System.Collections.Generic.List`1
-    name: List
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
     isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
   - name: <
   - uid: SlangShaderSharp.VariableReflection
     name: VariableReflection
     isExternal: true
   - name: '>'
   spec.vb:
-  - uid: System.Collections.Generic.List`1
-    name: List
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
     isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
   - name: (
   - name: Of
   - name: " "
@@ -642,32 +628,32 @@ references:
   name: Resources
   nameWithType: SlangCompilationResult.Resources
   fullName: Beryl.Rendering.SlangCompilationResult.Resources
-- uid: System.Collections.Generic.List{SlangShaderSharp.VariableLayoutReflection}
-  commentId: T:System.Collections.Generic.List{SlangShaderSharp.VariableLayoutReflection}
-  parent: System.Collections.Generic
-  definition: System.Collections.Generic.List`1
-  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  name: List<VariableLayoutReflection>
-  nameWithType: List<VariableLayoutReflection>
-  fullName: System.Collections.Generic.List<SlangShaderSharp.VariableLayoutReflection>
-  nameWithType.vb: List(Of VariableLayoutReflection)
-  fullName.vb: System.Collections.Generic.List(Of SlangShaderSharp.VariableLayoutReflection)
-  name.vb: List(Of VariableLayoutReflection)
+- uid: System.ReadOnlySpan{SlangShaderSharp.VariableLayoutReflection}
+  commentId: T:System.ReadOnlySpan{SlangShaderSharp.VariableLayoutReflection}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<VariableLayoutReflection>
+  nameWithType: ReadOnlySpan<VariableLayoutReflection>
+  fullName: System.ReadOnlySpan<SlangShaderSharp.VariableLayoutReflection>
+  nameWithType.vb: ReadOnlySpan(Of VariableLayoutReflection)
+  fullName.vb: System.ReadOnlySpan(Of SlangShaderSharp.VariableLayoutReflection)
+  name.vb: ReadOnlySpan(Of VariableLayoutReflection)
   spec.csharp:
-  - uid: System.Collections.Generic.List`1
-    name: List
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
     isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
   - name: <
   - uid: SlangShaderSharp.VariableLayoutReflection
     name: VariableLayoutReflection
     isExternal: true
   - name: '>'
   spec.vb:
-  - uid: System.Collections.Generic.List`1
-    name: List
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
     isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
   - name: (
   - name: Of
   - name: " "

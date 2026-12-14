@@ -1,0 +1,124 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Layouts.ListLayout.ListDirection
+  commentId: T:Beryl.GUI.Layouts.ListLayout.ListDirection
+  id: ListLayout.ListDirection
+  parent: Beryl.GUI.Layouts
+  children:
+  - Beryl.GUI.Layouts.ListLayout.ListDirection.Horizontal
+  - Beryl.GUI.Layouts.ListLayout.ListDirection.Vertical
+  langs:
+  - csharp
+  - vb
+  name: ListLayout.ListDirection
+  nameWithType: ListLayout.ListDirection
+  fullName: Beryl.GUI.Layouts.ListLayout.ListDirection
+  type: Enum
+  source:
+    id: ListDirection
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\ListLayout.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public enum ListLayout.ListDirection
+    content.vb: Public Enum ListLayout.ListDirection
+- uid: Beryl.GUI.Layouts.ListLayout.ListDirection.Vertical
+  commentId: F:Beryl.GUI.Layouts.ListLayout.ListDirection.Vertical
+  id: Vertical
+  parent: Beryl.GUI.Layouts.ListLayout.ListDirection
+  langs:
+  - csharp
+  - vb
+  name: Vertical
+  nameWithType: ListLayout.ListDirection.Vertical
+  fullName: Beryl.GUI.Layouts.ListLayout.ListDirection.Vertical
+  type: Field
+  source:
+    id: Vertical
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\ListLayout.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: Vertical = 0
+    return:
+      type: Beryl.GUI.Layouts.ListLayout.ListDirection
+- uid: Beryl.GUI.Layouts.ListLayout.ListDirection.Horizontal
+  commentId: F:Beryl.GUI.Layouts.ListLayout.ListDirection.Horizontal
+  id: Horizontal
+  parent: Beryl.GUI.Layouts.ListLayout.ListDirection
+  langs:
+  - csharp
+  - vb
+  name: Horizontal
+  nameWithType: ListLayout.ListDirection.Horizontal
+  fullName: Beryl.GUI.Layouts.ListLayout.ListDirection.Horizontal
+  type: Field
+  source:
+    id: Horizontal
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\ListLayout.cs
+    startLine: 13
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: Horizontal = 1
+    return:
+      type: Beryl.GUI.Layouts.ListLayout.ListDirection
+references:
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+- uid: Beryl.GUI.Layouts.ListLayout.ListDirection
+  commentId: T:Beryl.GUI.Layouts.ListLayout.ListDirection
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.ListLayout.html
+  name: ListLayout.ListDirection
+  nameWithType: ListLayout.ListDirection
+  fullName: Beryl.GUI.Layouts.ListLayout.ListDirection
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.ListLayout
+    name: ListLayout
+    href: Beryl.GUI.Layouts.ListLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.ListLayout.ListDirection
+    name: ListDirection
+    href: Beryl.GUI.Layouts.ListLayout.ListDirection.html
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.ListLayout
+    name: ListLayout
+    href: Beryl.GUI.Layouts.ListLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.ListLayout.ListDirection
+    name: ListDirection
+    href: Beryl.GUI.Layouts.ListLayout.ListDirection.html

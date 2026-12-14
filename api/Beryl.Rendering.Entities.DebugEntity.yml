@@ -5,7 +5,6 @@ items:
   id: DebugEntity
   parent: Beryl.Rendering.Entities
   children:
-  - Beryl.Rendering.Entities.DebugEntity.Collider
   - Beryl.Rendering.Entities.DebugEntity.Renderer
   - Beryl.Rendering.Entities.DebugEntity.RigidBody
   - Beryl.Rendering.Entities.DebugEntity.Start
@@ -19,7 +18,7 @@ items:
   source:
     id: DebugEntity
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\DebugEntity.cs
-    startLine: 16
+    startLine: 15
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Entities
@@ -27,11 +26,11 @@ items:
   example: []
   syntax:
     content: >-
-      [Entity("debug_entity")]
+      [Entity(null)]
 
       public class DebugEntity : Entity
     content.vb: >-
-      <Entity("debug_entity")>
+      <Entity(Nothing)>
 
       Public Class DebugEntity Inherits Entity
   inheritance:
@@ -45,8 +44,8 @@ items:
   - Beryl.Scenes.Entities.Entity.Update
   - Beryl.Scenes.Entities.Entity.Destroy
   - Beryl.Scenes.Entities.Entity.AddComponent(Beryl.Scenes.Components.Component)
-  - Beryl.Scenes.Entities.Entity.GetComponent``1
   - Beryl.Scenes.Entities.Entity.AddComponent``1
+  - Beryl.Scenes.Entities.Entity.GetComponent``1
   - Beryl.Scenes.Entities.Entity.GetOrAddComponent``1
   - Beryl.Scenes.Entities.Entity.RemoveComponent(Beryl.Scenes.Components.Component)
   - System.Object.Equals(System.Object)
@@ -61,7 +60,6 @@ items:
     ctor: Beryl.Scenes.Entities.EntityAttribute.#ctor(System.String)
     arguments:
     - type: System.String
-      value: debug_entity
 - uid: Beryl.Rendering.Entities.DebugEntity.Renderer
   commentId: P:Beryl.Rendering.Entities.DebugEntity.Renderer
   id: Renderer
@@ -76,7 +74,7 @@ items:
   source:
     id: Renderer
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\DebugEntity.cs
-    startLine: 19
+    startLine: 18
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Entities
@@ -101,7 +99,7 @@ items:
   source:
     id: RigidBody
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\DebugEntity.cs
-    startLine: 22
+    startLine: 21
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Entities
@@ -112,31 +110,6 @@ items:
       type: Beryl.Physics.Components.RigidBody
     content.vb: Public ReadOnly Property RigidBody As RigidBody
   overload: Beryl.Rendering.Entities.DebugEntity.RigidBody*
-- uid: Beryl.Rendering.Entities.DebugEntity.Collider
-  commentId: P:Beryl.Rendering.Entities.DebugEntity.Collider
-  id: Collider
-  parent: Beryl.Rendering.Entities.DebugEntity
-  langs:
-  - csharp
-  - vb
-  name: Collider
-  nameWithType: DebugEntity.Collider
-  fullName: Beryl.Rendering.Entities.DebugEntity.Collider
-  type: Property
-  source:
-    id: Collider
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\DebugEntity.cs
-    startLine: 25
-  assemblies:
-  - Beryl.Rendering
-  namespace: Beryl.Rendering.Entities
-  syntax:
-    content: public BoxCollider Collider { get; }
-    parameters: []
-    return:
-      type: Beryl.Physics.Components.Colliders.BoxCollider
-    content.vb: Public ReadOnly Property Collider As BoxCollider
-  overload: Beryl.Rendering.Entities.DebugEntity.Collider*
 - uid: Beryl.Rendering.Entities.DebugEntity.Start
   commentId: M:Beryl.Rendering.Entities.DebugEntity.Start
   id: Start
@@ -151,7 +124,7 @@ items:
   source:
     id: Start
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\DebugEntity.cs
-    startLine: 29
+    startLine: 25
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Entities
@@ -303,36 +276,6 @@ references:
     name: Component
     href: Beryl.Scenes.Components.Component.html
   - name: )
-- uid: Beryl.Scenes.Entities.Entity.GetComponent``1
-  commentId: M:Beryl.Scenes.Entities.Entity.GetComponent``1
-  parent: Beryl.Scenes.Entities.Entity
-  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
-  name: GetComponent<T>()
-  nameWithType: Entity.GetComponent<T>()
-  fullName: Beryl.Scenes.Entities.Entity.GetComponent<T>()
-  nameWithType.vb: Entity.GetComponent(Of T)()
-  fullName.vb: Beryl.Scenes.Entities.Entity.GetComponent(Of T)()
-  name.vb: GetComponent(Of T)()
-  spec.csharp:
-  - uid: Beryl.Scenes.Entities.Entity.GetComponent``1
-    name: GetComponent
-    href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
-  - name: <
-  - name: T
-  - name: '>'
-  - name: (
-  - name: )
-  spec.vb:
-  - uid: Beryl.Scenes.Entities.Entity.GetComponent``1
-    name: GetComponent
-    href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
-  - name: (
-  - name: Of
-  - name: " "
-  - name: T
-  - name: )
-  - name: (
-  - name: )
 - uid: Beryl.Scenes.Entities.Entity.AddComponent``1
   commentId: M:Beryl.Scenes.Entities.Entity.AddComponent``1
   parent: Beryl.Scenes.Entities.Entity
@@ -356,6 +299,36 @@ references:
   - uid: Beryl.Scenes.Entities.Entity.AddComponent``1
     name: AddComponent
     href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_AddComponent__1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - name: )
+- uid: Beryl.Scenes.Entities.Entity.GetComponent``1
+  commentId: M:Beryl.Scenes.Entities.Entity.GetComponent``1
+  parent: Beryl.Scenes.Entities.Entity
+  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
+  name: GetComponent<T>()
+  nameWithType: Entity.GetComponent<T>()
+  fullName: Beryl.Scenes.Entities.Entity.GetComponent<T>()
+  nameWithType.vb: Entity.GetComponent(Of T)()
+  fullName.vb: Beryl.Scenes.Entities.Entity.GetComponent(Of T)()
+  name.vb: GetComponent(Of T)()
+  spec.csharp:
+  - uid: Beryl.Scenes.Entities.Entity.GetComponent``1
+    name: GetComponent
+    href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Beryl.Scenes.Entities.Entity.GetComponent``1
+    name: GetComponent
+    href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
   - name: (
   - name: Of
   - name: " "
@@ -760,57 +733,6 @@ references:
   - uid: Beryl.Physics.Components
     name: Components
     href: Beryl.Physics.Components.html
-- uid: Beryl.Rendering.Entities.DebugEntity.Collider*
-  commentId: Overload:Beryl.Rendering.Entities.DebugEntity.Collider
-  href: Beryl.Rendering.Entities.DebugEntity.html#Beryl_Rendering_Entities_DebugEntity_Collider
-  name: Collider
-  nameWithType: DebugEntity.Collider
-  fullName: Beryl.Rendering.Entities.DebugEntity.Collider
-- uid: Beryl.Physics.Components.Colliders.BoxCollider
-  commentId: T:Beryl.Physics.Components.Colliders.BoxCollider
-  parent: Beryl.Physics.Components.Colliders
-  href: Beryl.Physics.Components.Colliders.BoxCollider.html
-  name: BoxCollider
-  nameWithType: BoxCollider
-  fullName: Beryl.Physics.Components.Colliders.BoxCollider
-- uid: Beryl.Physics.Components.Colliders
-  commentId: N:Beryl.Physics.Components.Colliders
-  href: Beryl.html
-  name: Beryl.Physics.Components.Colliders
-  nameWithType: Beryl.Physics.Components.Colliders
-  fullName: Beryl.Physics.Components.Colliders
-  spec.csharp:
-  - uid: Beryl
-    name: Beryl
-    href: Beryl.html
-  - name: .
-  - uid: Beryl.Physics
-    name: Physics
-    href: Beryl.Physics.html
-  - name: .
-  - uid: Beryl.Physics.Components
-    name: Components
-    href: Beryl.Physics.Components.html
-  - name: .
-  - uid: Beryl.Physics.Components.Colliders
-    name: Colliders
-    href: Beryl.Physics.Components.Colliders.html
-  spec.vb:
-  - uid: Beryl
-    name: Beryl
-    href: Beryl.html
-  - name: .
-  - uid: Beryl.Physics
-    name: Physics
-    href: Beryl.Physics.html
-  - name: .
-  - uid: Beryl.Physics.Components
-    name: Components
-    href: Beryl.Physics.Components.html
-  - name: .
-  - uid: Beryl.Physics.Components.Colliders
-    name: Colliders
-    href: Beryl.Physics.Components.Colliders.html
 - uid: Beryl.Scenes.Entities.Entity.Start
   commentId: M:Beryl.Scenes.Entities.Entity.Start
   parent: Beryl.Scenes.Entities.Entity

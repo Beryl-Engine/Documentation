@@ -528,7 +528,7 @@ items:
   source:
     id: op_Subtraction
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2I.cs
-    startLine: 69
+    startLine: 68
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -560,7 +560,7 @@ items:
   source:
     id: op_UnaryNegation
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2I.cs
-    startLine: 72
+    startLine: 70
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -590,7 +590,7 @@ items:
   source:
     id: op_Multiply
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2I.cs
-    startLine: 75
+    startLine: 72
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -622,7 +622,7 @@ items:
   source:
     id: op_Multiply
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2I.cs
-    startLine: 78
+    startLine: 74
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -654,7 +654,7 @@ items:
   source:
     id: op_Equality
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2I.cs
-    startLine: 81
+    startLine: 76
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -686,7 +686,7 @@ items:
   source:
     id: op_Inequality
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2I.cs
-    startLine: 84
+    startLine: 78
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math

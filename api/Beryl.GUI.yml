@@ -5,8 +5,13 @@ items:
   id: GUI
   parent: Beryl
   children:
+  - Beryl.GUI.Font
+  - Beryl.GUI.FontGlyph
   - Beryl.GUI.GUIModule
+  - Beryl.GUI.Input
+  - Beryl.GUI.Layouts
   - Beryl.GUI.PaintEngine
+  - Beryl.GUI.Styles
   - Beryl.GUI.Widgets
   langs:
   - csharp
@@ -18,6 +23,96 @@ items:
   assemblies:
   - Beryl.GUI
 references:
+- uid: Beryl.GUI.Input
+  commentId: N:Beryl.GUI.Input
+  href: Beryl.html
+  name: Beryl.GUI.Input
+  nameWithType: Beryl.GUI.Input
+  fullName: Beryl.GUI.Input
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Input
+    name: Input
+    href: Beryl.GUI.Input.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Input
+    name: Input
+    href: Beryl.GUI.Input.html
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
 - uid: Beryl.GUI.Widgets
   commentId: N:Beryl.GUI.Widgets
   href: Beryl.html
@@ -48,6 +143,19 @@ references:
   - uid: Beryl.GUI.Widgets
     name: Widgets
     href: Beryl.GUI.Widgets.html
+- uid: Beryl.GUI.Font
+  commentId: T:Beryl.GUI.Font
+  parent: Beryl.GUI
+  href: Beryl.GUI.Font.html
+  name: Font
+  nameWithType: Font
+  fullName: Beryl.GUI.Font
+- uid: Beryl.GUI.FontGlyph
+  commentId: T:Beryl.GUI.FontGlyph
+  href: Beryl.GUI.FontGlyph.html
+  name: FontGlyph
+  nameWithType: FontGlyph
+  fullName: Beryl.GUI.FontGlyph
 - uid: Beryl.GUI.GUIModule
   commentId: T:Beryl.GUI.GUIModule
   href: Beryl.GUI.GUIModule.html

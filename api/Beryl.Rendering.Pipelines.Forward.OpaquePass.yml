@@ -30,8 +30,6 @@ items:
   - Beryl.Rendering.Pipelines.RenderPass
   inheritedMembers:
   - Beryl.Rendering.Pipelines.RenderPass.Pipeline
-  - Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-  - Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetHashCode
@@ -58,7 +56,7 @@ items:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Pipelines.Forward
   summary: Performs rendering operations.
-  remarks: This method is called by <xref href="Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame%40)" data-throw-if-not-resolved="false"></xref>.
+  remarks: This method is called by RenderPass.Execute(in RenderFrame).
   example: []
   syntax:
     content: public override void Render(in RenderFrame frame, ICommandBuffer buffer)
@@ -137,43 +135,6 @@ references:
   name: Pipeline
   nameWithType: RenderPass.Pipeline
   fullName: Beryl.Rendering.Pipelines.RenderPass.Pipeline
-- uid: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-  commentId: M:Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-  parent: Beryl.Rendering.Pipelines.RenderPass
-  href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Execute_Beryl_Rendering_RenderFrame__
-  name: Execute(in RenderFrame)
-  nameWithType: RenderPass.Execute(in RenderFrame)
-  fullName: Beryl.Rendering.Pipelines.RenderPass.Execute(in Beryl.Rendering.RenderFrame)
-  nameWithType.vb: RenderPass.Execute(RenderFrame)
-  fullName.vb: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame)
-  name.vb: Execute(RenderFrame)
-  spec.csharp:
-  - uid: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-    name: Execute
-    href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Execute_Beryl_Rendering_RenderFrame__
-  - name: (
-  - name: in
-  - name: " "
-  - uid: Beryl.Rendering.RenderFrame
-    name: RenderFrame
-    href: Beryl.Rendering.RenderFrame.html
-  - name: )
-  spec.vb:
-  - uid: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-    name: Execute
-    href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Execute_Beryl_Rendering_RenderFrame__
-  - name: (
-  - uid: Beryl.Rendering.RenderFrame
-    name: RenderFrame
-    href: Beryl.Rendering.RenderFrame.html
-  - name: )
-- uid: Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
-  commentId: P:Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
-  parent: Beryl.Rendering.Pipelines.RenderPass
-  href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_TargetBuffer
-  name: TargetBuffer
-  nameWithType: RenderPass.TargetBuffer
-  fullName: Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
 - uid: System.Object.Equals(System.Object)
   commentId: M:System.Object.Equals(System.Object)
   parent: System.Object

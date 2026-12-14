@@ -5,7 +5,7 @@ items:
   id: Assemblies
   parent: Beryl
   children:
-  - Beryl.Assemblies.AssemblyModule
+  - Beryl.Assemblies.Assemblies
   - Beryl.Assemblies.BerylAssembly
   - Beryl.Assemblies.OnAssemblyLoadAttribute
   - Beryl.Assemblies.Reflection
@@ -19,12 +19,12 @@ items:
   assemblies:
   - Beryl.Assemblies
 references:
-- uid: Beryl.Assemblies.AssemblyModule
-  commentId: T:Beryl.Assemblies.AssemblyModule
-  href: Beryl.Assemblies.AssemblyModule.html
-  name: AssemblyModule
-  nameWithType: AssemblyModule
-  fullName: Beryl.Assemblies.AssemblyModule
+- uid: Beryl.Assemblies.Assemblies
+  commentId: T:Beryl.Assemblies.Assemblies
+  href: Beryl.Assemblies.Assemblies.html
+  name: Assemblies
+  nameWithType: Assemblies
+  fullName: Beryl.Assemblies.Assemblies
 - uid: Beryl.Assemblies.BerylAssembly
   commentId: T:Beryl.Assemblies.BerylAssembly
   parent: Beryl.Assemblies

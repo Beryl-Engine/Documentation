@@ -17,7 +17,7 @@ items:
   source:
     id: GraphicsDeviceFactory
     path: E:\Beryl\Documentation\src\Beryl.RHI\GraphicsDeviceFactory.cs
-    startLine: 10
+    startLine: 8
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -50,11 +50,11 @@ items:
   source:
     id: IsBackendSupported
     path: E:\Beryl\Documentation\src\Beryl.RHI\GraphicsDeviceFactory.cs
-    startLine: 13
+    startLine: 11
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
-  summary: Determines whether <code class="paramref">backend</code> is supported.
+  summary: Checks platform, runtime and driver support for <code class="paramref">backend</code>. Window presentation is validated during device initialization.
   example: []
   syntax:
     content: public static bool IsBackendSupported(RendererBackend backend)
@@ -79,7 +79,7 @@ items:
   source:
     id: Create
     path: E:\Beryl\Documentation\src\Beryl.RHI\GraphicsDeviceFactory.cs
-    startLine: 21
+    startLine: 29
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI

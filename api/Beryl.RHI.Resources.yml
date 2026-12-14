@@ -5,10 +5,14 @@ items:
   id: Resources
   parent: Beryl.RHI
   children:
+  - Beryl.RHI.Resources.BlendInfo
   - Beryl.RHI.Resources.BufferDescriptor
   - Beryl.RHI.Resources.BufferUsage
+  - Beryl.RHI.Resources.ComputePipelineDescriptor
+  - Beryl.RHI.Resources.DepthInfo
   - Beryl.RHI.Resources.IBindableResource
   - Beryl.RHI.Resources.IBuffer
+  - Beryl.RHI.Resources.IComputePipeline
   - Beryl.RHI.Resources.IFramebuffer
   - Beryl.RHI.Resources.IGPUResource
   - Beryl.RHI.Resources.IPipeline
@@ -33,6 +37,12 @@ items:
   - Beryl.RHI.Resources.ShaderResource
   - Beryl.RHI.Resources.ShaderResourceGroup
   - Beryl.RHI.Resources.ShaderStages
+  - Beryl.RHI.Resources.ShaderValue
+  - Beryl.RHI.Resources.ShaderValue.Float
+  - Beryl.RHI.Resources.ShaderValue.Int
+  - Beryl.RHI.Resources.ShaderValue.Matrix
+  - Beryl.RHI.Resources.ShaderValue.SampledTexture2D
+  - Beryl.RHI.Resources.ShaderValue.Vector
   - Beryl.RHI.Resources.TextureDescriptor
   - Beryl.RHI.Resources.TextureFormat
   - Beryl.RHI.Resources.TextureViewDescriptor
@@ -47,6 +57,13 @@ items:
   assemblies:
   - Beryl.RHI
 references:
+- uid: Beryl.RHI.Resources.BlendInfo
+  commentId: T:Beryl.RHI.Resources.BlendInfo
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.BlendInfo.html
+  name: BlendInfo
+  nameWithType: BlendInfo
+  fullName: Beryl.RHI.Resources.BlendInfo
 - uid: Beryl.RHI.Resources.BufferDescriptor
   commentId: T:Beryl.RHI.Resources.BufferDescriptor
   parent: Beryl.RHI.Resources
@@ -61,6 +78,20 @@ references:
   name: BufferUsage
   nameWithType: BufferUsage
   fullName: Beryl.RHI.Resources.BufferUsage
+- uid: Beryl.RHI.Resources.ComputePipelineDescriptor
+  commentId: T:Beryl.RHI.Resources.ComputePipelineDescriptor
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.ComputePipelineDescriptor.html
+  name: ComputePipelineDescriptor
+  nameWithType: ComputePipelineDescriptor
+  fullName: Beryl.RHI.Resources.ComputePipelineDescriptor
+- uid: Beryl.RHI.Resources.DepthInfo
+  commentId: T:Beryl.RHI.Resources.DepthInfo
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.DepthInfo.html
+  name: DepthInfo
+  nameWithType: DepthInfo
+  fullName: Beryl.RHI.Resources.DepthInfo
 - uid: Beryl.RHI.Resources.IBindableResource
   commentId: T:Beryl.RHI.Resources.IBindableResource
   href: Beryl.RHI.Resources.IBindableResource.html
@@ -74,6 +105,13 @@ references:
   name: IBuffer
   nameWithType: IBuffer
   fullName: Beryl.RHI.Resources.IBuffer
+- uid: Beryl.RHI.Resources.IComputePipeline
+  commentId: T:Beryl.RHI.Resources.IComputePipeline
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.IComputePipeline.html
+  name: IComputePipeline
+  nameWithType: IComputePipeline
+  fullName: Beryl.RHI.Resources.IComputePipeline
 - uid: Beryl.RHI.Resources.IFramebuffer
   commentId: T:Beryl.RHI.Resources.IFramebuffer
   parent: Beryl.RHI.Resources
@@ -253,6 +291,123 @@ references:
   name: ShaderStages
   nameWithType: ShaderStages
   fullName: Beryl.RHI.Resources.ShaderStages
+- uid: Beryl.RHI.Resources.ShaderValue
+  commentId: T:Beryl.RHI.Resources.ShaderValue
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.ShaderValue.html
+  name: ShaderValue
+  nameWithType: ShaderValue
+  fullName: Beryl.RHI.Resources.ShaderValue
+- uid: Beryl.RHI.Resources.ShaderValue.Float
+  commentId: T:Beryl.RHI.Resources.ShaderValue.Float
+  href: Beryl.RHI.Resources.ShaderValue.html
+  name: ShaderValue.Float
+  nameWithType: ShaderValue.Float
+  fullName: Beryl.RHI.Resources.ShaderValue.Float
+  spec.csharp:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.Float
+    name: Float
+    href: Beryl.RHI.Resources.ShaderValue.Float.html
+  spec.vb:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.Float
+    name: Float
+    href: Beryl.RHI.Resources.ShaderValue.Float.html
+- uid: Beryl.RHI.Resources.ShaderValue.Int
+  commentId: T:Beryl.RHI.Resources.ShaderValue.Int
+  href: Beryl.RHI.Resources.ShaderValue.html
+  name: ShaderValue.Int
+  nameWithType: ShaderValue.Int
+  fullName: Beryl.RHI.Resources.ShaderValue.Int
+  spec.csharp:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.Int
+    name: Int
+    href: Beryl.RHI.Resources.ShaderValue.Int.html
+  spec.vb:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.Int
+    name: Int
+    href: Beryl.RHI.Resources.ShaderValue.Int.html
+- uid: Beryl.RHI.Resources.ShaderValue.Matrix
+  commentId: T:Beryl.RHI.Resources.ShaderValue.Matrix
+  href: Beryl.RHI.Resources.ShaderValue.html
+  name: ShaderValue.Matrix
+  nameWithType: ShaderValue.Matrix
+  fullName: Beryl.RHI.Resources.ShaderValue.Matrix
+  spec.csharp:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.Matrix
+    name: Matrix
+    href: Beryl.RHI.Resources.ShaderValue.Matrix.html
+  spec.vb:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.Matrix
+    name: Matrix
+    href: Beryl.RHI.Resources.ShaderValue.Matrix.html
+- uid: Beryl.RHI.Resources.ShaderValue.SampledTexture2D
+  commentId: T:Beryl.RHI.Resources.ShaderValue.SampledTexture2D
+  href: Beryl.RHI.Resources.ShaderValue.html
+  name: ShaderValue.SampledTexture2D
+  nameWithType: ShaderValue.SampledTexture2D
+  fullName: Beryl.RHI.Resources.ShaderValue.SampledTexture2D
+  spec.csharp:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.SampledTexture2D
+    name: SampledTexture2D
+    href: Beryl.RHI.Resources.ShaderValue.SampledTexture2D.html
+  spec.vb:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.SampledTexture2D
+    name: SampledTexture2D
+    href: Beryl.RHI.Resources.ShaderValue.SampledTexture2D.html
+- uid: Beryl.RHI.Resources.ShaderValue.Vector
+  commentId: T:Beryl.RHI.Resources.ShaderValue.Vector
+  href: Beryl.RHI.Resources.ShaderValue.html
+  name: ShaderValue.Vector
+  nameWithType: ShaderValue.Vector
+  fullName: Beryl.RHI.Resources.ShaderValue.Vector
+  spec.csharp:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.Vector
+    name: Vector
+    href: Beryl.RHI.Resources.ShaderValue.Vector.html
+  spec.vb:
+  - uid: Beryl.RHI.Resources.ShaderValue
+    name: ShaderValue
+    href: Beryl.RHI.Resources.ShaderValue.html
+  - name: .
+  - uid: Beryl.RHI.Resources.ShaderValue.Vector
+    name: Vector
+    href: Beryl.RHI.Resources.ShaderValue.Vector.html
 - uid: Beryl.RHI.Resources.TextureDescriptor
   commentId: T:Beryl.RHI.Resources.TextureDescriptor
   parent: Beryl.RHI.Resources

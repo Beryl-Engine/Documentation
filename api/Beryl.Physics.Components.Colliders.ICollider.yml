@@ -1,0 +1,217 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.Physics.Components.Colliders.ICollider
+  commentId: T:Beryl.Physics.Components.Colliders.ICollider
+  id: ICollider
+  parent: Beryl.Physics.Components.Colliders
+  children:
+  - Beryl.Physics.Components.Colliders.ICollider.AddTo(Beryl.Physics.Components.RigidBody)
+  - Beryl.Physics.Components.Colliders.ICollider.RemoveFrom(Beryl.Physics.Components.RigidBody)
+  - Beryl.Physics.Components.Colliders.ICollider.ShapeID
+  langs:
+  - csharp
+  - vb
+  name: ICollider
+  nameWithType: ICollider
+  fullName: Beryl.Physics.Components.Colliders.ICollider
+  type: Interface
+  source:
+    id: ICollider
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\Colliders\ICollider.cs
+    startLine: 6
+  assemblies:
+  - Beryl.Physics
+  namespace: Beryl.Physics.Components.Colliders
+  syntax:
+    content: public interface ICollider
+    content.vb: Public Interface ICollider
+  derivedClasses:
+  - Beryl.Physics.Components.Colliders.BoxCollider
+  - Beryl.Physics.Components.Colliders.SphereCollider
+- uid: Beryl.Physics.Components.Colliders.ICollider.ShapeID
+  commentId: P:Beryl.Physics.Components.Colliders.ICollider.ShapeID
+  id: ShapeID
+  parent: Beryl.Physics.Components.Colliders.ICollider
+  langs:
+  - csharp
+  - vb
+  name: ShapeID
+  nameWithType: ICollider.ShapeID
+  fullName: Beryl.Physics.Components.Colliders.ICollider.ShapeID
+  type: Property
+  source:
+    id: ShapeID
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\Colliders\ICollider.cs
+    startLine: 8
+  assemblies:
+  - Beryl.Physics
+  namespace: Beryl.Physics.Components.Colliders
+  syntax:
+    content: int ShapeID { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: ReadOnly Property ShapeID As Integer
+  overload: Beryl.Physics.Components.Colliders.ICollider.ShapeID*
+- uid: Beryl.Physics.Components.Colliders.ICollider.AddTo(Beryl.Physics.Components.RigidBody)
+  commentId: M:Beryl.Physics.Components.Colliders.ICollider.AddTo(Beryl.Physics.Components.RigidBody)
+  id: AddTo(Beryl.Physics.Components.RigidBody)
+  parent: Beryl.Physics.Components.Colliders.ICollider
+  langs:
+  - csharp
+  - vb
+  name: AddTo(RigidBody)
+  nameWithType: ICollider.AddTo(RigidBody)
+  fullName: Beryl.Physics.Components.Colliders.ICollider.AddTo(Beryl.Physics.Components.RigidBody)
+  type: Method
+  source:
+    id: AddTo
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\Colliders\ICollider.cs
+    startLine: 10
+  assemblies:
+  - Beryl.Physics
+  namespace: Beryl.Physics.Components.Colliders
+  syntax:
+    content: void AddTo(RigidBody rb)
+    parameters:
+    - id: rb
+      type: Beryl.Physics.Components.RigidBody
+    content.vb: Sub AddTo(rb As RigidBody)
+  overload: Beryl.Physics.Components.Colliders.ICollider.AddTo*
+- uid: Beryl.Physics.Components.Colliders.ICollider.RemoveFrom(Beryl.Physics.Components.RigidBody)
+  commentId: M:Beryl.Physics.Components.Colliders.ICollider.RemoveFrom(Beryl.Physics.Components.RigidBody)
+  id: RemoveFrom(Beryl.Physics.Components.RigidBody)
+  parent: Beryl.Physics.Components.Colliders.ICollider
+  langs:
+  - csharp
+  - vb
+  name: RemoveFrom(RigidBody)
+  nameWithType: ICollider.RemoveFrom(RigidBody)
+  fullName: Beryl.Physics.Components.Colliders.ICollider.RemoveFrom(Beryl.Physics.Components.RigidBody)
+  type: Method
+  source:
+    id: RemoveFrom
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\Colliders\ICollider.cs
+    startLine: 12
+  assemblies:
+  - Beryl.Physics
+  namespace: Beryl.Physics.Components.Colliders
+  syntax:
+    content: void RemoveFrom(RigidBody rb)
+    parameters:
+    - id: rb
+      type: Beryl.Physics.Components.RigidBody
+    content.vb: Sub RemoveFrom(rb As RigidBody)
+  overload: Beryl.Physics.Components.Colliders.ICollider.RemoveFrom*
+references:
+- uid: Beryl.Physics.Components.Colliders
+  commentId: N:Beryl.Physics.Components.Colliders
+  href: Beryl.html
+  name: Beryl.Physics.Components.Colliders
+  nameWithType: Beryl.Physics.Components.Colliders
+  fullName: Beryl.Physics.Components.Colliders
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Physics
+    name: Physics
+    href: Beryl.Physics.html
+  - name: .
+  - uid: Beryl.Physics.Components
+    name: Components
+    href: Beryl.Physics.Components.html
+  - name: .
+  - uid: Beryl.Physics.Components.Colliders
+    name: Colliders
+    href: Beryl.Physics.Components.Colliders.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Physics
+    name: Physics
+    href: Beryl.Physics.html
+  - name: .
+  - uid: Beryl.Physics.Components
+    name: Components
+    href: Beryl.Physics.Components.html
+  - name: .
+  - uid: Beryl.Physics.Components.Colliders
+    name: Colliders
+    href: Beryl.Physics.Components.Colliders.html
+- uid: Beryl.Physics.Components.Colliders.ICollider.ShapeID*
+  commentId: Overload:Beryl.Physics.Components.Colliders.ICollider.ShapeID
+  href: Beryl.Physics.Components.Colliders.ICollider.html#Beryl_Physics_Components_Colliders_ICollider_ShapeID
+  name: ShapeID
+  nameWithType: ICollider.ShapeID
+  fullName: Beryl.Physics.Components.Colliders.ICollider.ShapeID
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Beryl.Physics.Components.Colliders.ICollider.AddTo*
+  commentId: Overload:Beryl.Physics.Components.Colliders.ICollider.AddTo
+  href: Beryl.Physics.Components.Colliders.ICollider.html#Beryl_Physics_Components_Colliders_ICollider_AddTo_Beryl_Physics_Components_RigidBody_
+  name: AddTo
+  nameWithType: ICollider.AddTo
+  fullName: Beryl.Physics.Components.Colliders.ICollider.AddTo
+- uid: Beryl.Physics.Components.RigidBody
+  commentId: T:Beryl.Physics.Components.RigidBody
+  parent: Beryl.Physics.Components
+  href: Beryl.Physics.Components.RigidBody.html
+  name: RigidBody
+  nameWithType: RigidBody
+  fullName: Beryl.Physics.Components.RigidBody
+- uid: Beryl.Physics.Components
+  commentId: N:Beryl.Physics.Components
+  href: Beryl.html
+  name: Beryl.Physics.Components
+  nameWithType: Beryl.Physics.Components
+  fullName: Beryl.Physics.Components
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Physics
+    name: Physics
+    href: Beryl.Physics.html
+  - name: .
+  - uid: Beryl.Physics.Components
+    name: Components
+    href: Beryl.Physics.Components.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Physics
+    name: Physics
+    href: Beryl.Physics.html
+  - name: .
+  - uid: Beryl.Physics.Components
+    name: Components
+    href: Beryl.Physics.Components.html
+- uid: Beryl.Physics.Components.Colliders.ICollider.RemoveFrom*
+  commentId: Overload:Beryl.Physics.Components.Colliders.ICollider.RemoveFrom
+  href: Beryl.Physics.Components.Colliders.ICollider.html#Beryl_Physics_Components_Colliders_ICollider_RemoveFrom_Beryl_Physics_Components_RigidBody_
+  name: RemoveFrom
+  nameWithType: ICollider.RemoveFrom
+  fullName: Beryl.Physics.Components.Colliders.ICollider.RemoveFrom

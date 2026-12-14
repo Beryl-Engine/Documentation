@@ -6,6 +6,7 @@ items:
   parent: Beryl.Rendering.Pipelines
   children:
   - Beryl.Rendering.Pipelines.Forward.ForwardRenderPipeline
+  - Beryl.Rendering.Pipelines.Forward.GUIPass
   - Beryl.Rendering.Pipelines.Forward.OpaquePass
   langs:
   - csharp
@@ -23,6 +24,12 @@ references:
   name: ForwardRenderPipeline
   nameWithType: ForwardRenderPipeline
   fullName: Beryl.Rendering.Pipelines.Forward.ForwardRenderPipeline
+- uid: Beryl.Rendering.Pipelines.Forward.GUIPass
+  commentId: T:Beryl.Rendering.Pipelines.Forward.GUIPass
+  href: Beryl.Rendering.Pipelines.Forward.GUIPass.html
+  name: GUIPass
+  nameWithType: GUIPass
+  fullName: Beryl.Rendering.Pipelines.Forward.GUIPass
 - uid: Beryl.Rendering.Pipelines.Forward.OpaquePass
   commentId: T:Beryl.Rendering.Pipelines.Forward.OpaquePass
   href: Beryl.Rendering.Pipelines.Forward.OpaquePass.html

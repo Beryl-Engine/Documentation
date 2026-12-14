@@ -20,7 +20,7 @@ items:
   source:
     id: IClientRenderable
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IClientRenderable.cs
-    startLine: 11
+    startLine: 12
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -45,16 +45,16 @@ items:
   source:
     id: Vertices
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IClientRenderable.cs
-    startLine: 13
+    startLine: 14
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
   syntax:
-    content: Vector3[] Vertices { get; }
+    content: ImmutableArray<Vector3> Vertices { get; }
     parameters: []
     return:
-      type: Beryl.Math.Vector3[]
-    content.vb: ReadOnly Property Vertices As Vector3()
+      type: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector3}
+    content.vb: ReadOnly Property Vertices As ImmutableArray(Of Vector3)
   overload: Beryl.Rendering.IClientRenderable.Vertices*
 - uid: Beryl.Rendering.IClientRenderable.Normals
   commentId: P:Beryl.Rendering.IClientRenderable.Normals
@@ -70,16 +70,16 @@ items:
   source:
     id: Normals
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IClientRenderable.cs
-    startLine: 14
+    startLine: 15
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
   syntax:
-    content: Vector3[] Normals { get; }
+    content: ImmutableArray<Vector3> Normals { get; }
     parameters: []
     return:
-      type: Beryl.Math.Vector3[]
-    content.vb: ReadOnly Property Normals As Vector3()
+      type: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector3}
+    content.vb: ReadOnly Property Normals As ImmutableArray(Of Vector3)
   overload: Beryl.Rendering.IClientRenderable.Normals*
 - uid: Beryl.Rendering.IClientRenderable.UVs
   commentId: P:Beryl.Rendering.IClientRenderable.UVs
@@ -95,16 +95,16 @@ items:
   source:
     id: UVs
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IClientRenderable.cs
-    startLine: 15
+    startLine: 16
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
   syntax:
-    content: Vector2[] UVs { get; }
+    content: ImmutableArray<Vector2> UVs { get; }
     parameters: []
     return:
-      type: Beryl.Math.Vector2[]
-    content.vb: ReadOnly Property UVs As Vector2()
+      type: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector2}
+    content.vb: ReadOnly Property UVs As ImmutableArray(Of Vector2)
   overload: Beryl.Rendering.IClientRenderable.UVs*
 - uid: Beryl.Rendering.IClientRenderable.Indices
   commentId: P:Beryl.Rendering.IClientRenderable.Indices
@@ -120,16 +120,16 @@ items:
   source:
     id: Indices
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IClientRenderable.cs
-    startLine: 16
+    startLine: 17
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
   syntax:
-    content: uint[] Indices { get; }
+    content: ImmutableArray<uint> Indices { get; }
     parameters: []
     return:
-      type: System.UInt32[]
-    content.vb: ReadOnly Property Indices As UInteger()
+      type: System.Collections.Immutable.ImmutableArray{System.UInt32}
+    content.vb: ReadOnly Property Indices As ImmutableArray(Of UInteger)
   overload: Beryl.Rendering.IClientRenderable.Indices*
 - uid: Beryl.Rendering.IClientRenderable.Material
   commentId: P:Beryl.Rendering.IClientRenderable.Material
@@ -145,7 +145,7 @@ items:
   source:
     id: Material
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IClientRenderable.cs
-    startLine: 17
+    startLine: 18
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -185,27 +185,104 @@ references:
   name: Vertices
   nameWithType: IClientRenderable.Vertices
   fullName: Beryl.Rendering.IClientRenderable.Vertices
-- uid: Beryl.Math.Vector3[]
-  isExternal: true
-  href: Beryl.Math.Vector3.html
-  name: Vector3[]
-  nameWithType: Vector3[]
-  fullName: Beryl.Math.Vector3[]
-  nameWithType.vb: Vector3()
-  fullName.vb: Beryl.Math.Vector3()
-  name.vb: Vector3()
+- uid: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector3}
+  commentId: T:System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector3}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<Vector3>
+  nameWithType: ImmutableArray<Vector3>
+  fullName: System.Collections.Immutable.ImmutableArray<Beryl.Math.Vector3>
+  nameWithType.vb: ImmutableArray(Of Vector3)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of Beryl.Math.Vector3)
+  name.vb: ImmutableArray(Of Vector3)
   spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
   - uid: Beryl.Math.Vector3
     name: Vector3
     href: Beryl.Math.Vector3.html
-  - name: '['
-  - name: ']'
+  - name: '>'
   spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
   - uid: Beryl.Math.Vector3
     name: Vector3
     href: Beryl.Math.Vector3.html
-  - name: (
   - name: )
+- uid: System.Collections.Immutable.ImmutableArray`1
+  commentId: T:System.Collections.Immutable.ImmutableArray`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<T>
+  nameWithType: ImmutableArray<T>
+  fullName: System.Collections.Immutable.ImmutableArray<T>
+  nameWithType.vb: ImmutableArray(Of T)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of T)
+  name.vb: ImmutableArray(Of T)
+  spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Immutable
+  commentId: N:System.Collections.Immutable
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Immutable
+  nameWithType: System.Collections.Immutable
+  fullName: System.Collections.Immutable
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Immutable
+    name: Immutable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Immutable
+    name: Immutable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable
 - uid: Beryl.Rendering.IClientRenderable.Normals*
   commentId: Overload:Beryl.Rendering.IClientRenderable.Normals
   href: Beryl.Rendering.IClientRenderable.html#Beryl_Rendering_IClientRenderable_Normals
@@ -218,26 +295,38 @@ references:
   name: UVs
   nameWithType: IClientRenderable.UVs
   fullName: Beryl.Rendering.IClientRenderable.UVs
-- uid: Beryl.Math.Vector2[]
-  isExternal: true
-  href: Beryl.Math.Vector2.html
-  name: Vector2[]
-  nameWithType: Vector2[]
-  fullName: Beryl.Math.Vector2[]
-  nameWithType.vb: Vector2()
-  fullName.vb: Beryl.Math.Vector2()
-  name.vb: Vector2()
+- uid: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector2}
+  commentId: T:System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector2}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<Vector2>
+  nameWithType: ImmutableArray<Vector2>
+  fullName: System.Collections.Immutable.ImmutableArray<Beryl.Math.Vector2>
+  nameWithType.vb: ImmutableArray(Of Vector2)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of Beryl.Math.Vector2)
+  name.vb: ImmutableArray(Of Vector2)
   spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
   - uid: Beryl.Math.Vector2
     name: Vector2
     href: Beryl.Math.Vector2.html
-  - name: '['
-  - name: ']'
+  - name: '>'
   spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
   - uid: Beryl.Math.Vector2
     name: Vector2
     href: Beryl.Math.Vector2.html
-  - name: (
   - name: )
 - uid: Beryl.Rendering.IClientRenderable.Indices*
   commentId: Overload:Beryl.Rendering.IClientRenderable.Indices
@@ -245,28 +334,40 @@ references:
   name: Indices
   nameWithType: IClientRenderable.Indices
   fullName: Beryl.Rendering.IClientRenderable.Indices
-- uid: System.UInt32[]
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.uint32
-  name: uint[]
-  nameWithType: uint[]
-  fullName: uint[]
-  nameWithType.vb: UInteger()
-  fullName.vb: UInteger()
-  name.vb: UInteger()
+- uid: System.Collections.Immutable.ImmutableArray{System.UInt32}
+  commentId: T:System.Collections.Immutable.ImmutableArray{System.UInt32}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<uint>
+  nameWithType: ImmutableArray<uint>
+  fullName: System.Collections.Immutable.ImmutableArray<uint>
+  nameWithType.vb: ImmutableArray(Of UInteger)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of UInteger)
+  name.vb: ImmutableArray(Of UInteger)
   spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
   - uid: System.UInt32
     name: uint
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.uint32
-  - name: '['
-  - name: ']'
+  - name: '>'
   spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
   - uid: System.UInt32
     name: UInteger
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.uint32
-  - name: (
   - name: )
 - uid: Beryl.Rendering.IClientRenderable.Material*
   commentId: Overload:Beryl.Rendering.IClientRenderable.Material

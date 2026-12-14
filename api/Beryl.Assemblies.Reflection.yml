@@ -15,7 +15,7 @@ items:
   type: Class
   source:
     id: Reflection
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Assemblies\Reflection.cs
+    path: E:\Beryl\Documentation\src\Beryl.Assemblies\Reflection.cs
     startLine: 10
   assemblies:
   - Beryl.Assemblies
@@ -48,7 +48,7 @@ items:
   type: Property
   source:
     id: GameAssemblies
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Assemblies\Reflection.cs
+    path: E:\Beryl\Documentation\src\Beryl.Assemblies\Reflection.cs
     startLine: 13
   assemblies:
   - Beryl.Assemblies

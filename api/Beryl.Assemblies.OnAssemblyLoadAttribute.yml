@@ -15,7 +15,7 @@ items:
   type: Class
   source:
     id: OnAssemblyLoadAttribute
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Assemblies\OnAssemblyLoadAttribute.cs
+    path: E:\Beryl\Documentation\src\Beryl.Assemblies\OnAssemblyLoadAttribute.cs
     startLine: 8
   assemblies:
   - Beryl.Assemblies
@@ -96,7 +96,7 @@ items:
   type: Method
   source:
     id: RunOnAssembly
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Assemblies\OnAssemblyLoadAttribute.cs
+    path: E:\Beryl\Documentation\src\Beryl.Assemblies\OnAssemblyLoadAttribute.cs
     startLine: 11
   assemblies:
   - Beryl.Assemblies

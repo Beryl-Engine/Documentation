@@ -5,9 +5,12 @@ items:
   id: Mesh
   parent: Beryl.Rendering.Resources
   children:
+  - Beryl.Rendering.Resources.Mesh.Cube
   - Beryl.Rendering.Resources.Mesh.Indices
   - Beryl.Rendering.Resources.Mesh.Material
   - Beryl.Rendering.Resources.Mesh.Normals
+  - Beryl.Rendering.Resources.Mesh.Plane
+  - Beryl.Rendering.Resources.Mesh.SubMeshes
   - Beryl.Rendering.Resources.Mesh.UVs
   - Beryl.Rendering.Resources.Mesh.Vertices
   langs:
@@ -20,20 +23,22 @@ items:
   source:
     id: Mesh
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
-    startLine: 13
+    startLine: 16
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
   summary: A Collection of vertices, indices, normals and UVs that form a renderable object.
   example: []
   syntax:
-    content: 'public class Mesh : IClientRenderable'
-    content.vb: Public Class Mesh Implements IClientRenderable
+    content: 'public class Mesh : Resource, IClientRenderable'
+    content.vb: Public Class Mesh Inherits Resource Implements IClientRenderable
   inheritance:
   - System.Object
+  - Beryl.Common.Resources.Resource
   implements:
   - Beryl.Rendering.IClientRenderable
   inheritedMembers:
+  - Beryl.Common.Resources.Resource.ID
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetHashCode
@@ -55,7 +60,7 @@ items:
   source:
     id: Material
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
-    startLine: 16
+    startLine: 19
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -70,6 +75,34 @@ items:
   overload: Beryl.Rendering.Resources.Mesh.Material*
   implements:
   - Beryl.Rendering.IClientRenderable.Material
+- uid: Beryl.Rendering.Resources.Mesh.SubMeshes
+  commentId: P:Beryl.Rendering.Resources.Mesh.SubMeshes
+  id: SubMeshes
+  parent: Beryl.Rendering.Resources.Mesh
+  langs:
+  - csharp
+  - vb
+  name: SubMeshes
+  nameWithType: Mesh.SubMeshes
+  fullName: Beryl.Rendering.Resources.Mesh.SubMeshes
+  type: Property
+  source:
+    id: SubMeshes
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
+    startLine: 23
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Imported parts with their own geometry and material.
+  remarks: Empty for single meshes.
+  example: []
+  syntax:
+    content: public ImmutableArray<Mesh> SubMeshes { get; }
+    parameters: []
+    return:
+      type: System.Collections.Immutable.ImmutableArray{Beryl.Rendering.Resources.Mesh}
+    content.vb: Public Property SubMeshes As ImmutableArray(Of Mesh)
+  overload: Beryl.Rendering.Resources.Mesh.SubMeshes*
 - uid: Beryl.Rendering.Resources.Mesh.Vertices
   commentId: P:Beryl.Rendering.Resources.Mesh.Vertices
   id: Vertices
@@ -84,17 +117,17 @@ items:
   source:
     id: Vertices
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
-    startLine: 18
+    startLine: 25
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
   example: []
   syntax:
-    content: public Vector3[] Vertices { get; set; }
+    content: public ImmutableArray<Vector3> Vertices { get; set; }
     parameters: []
     return:
-      type: Beryl.Math.Vector3[]
-    content.vb: Public Property Vertices As Vector3()
+      type: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector3}
+    content.vb: Public Property Vertices As ImmutableArray(Of Vector3)
   overload: Beryl.Rendering.Resources.Mesh.Vertices*
   implements:
   - Beryl.Rendering.IClientRenderable.Vertices
@@ -112,17 +145,17 @@ items:
   source:
     id: Indices
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
-    startLine: 19
+    startLine: 35
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
   example: []
   syntax:
-    content: public uint[] Indices { get; set; }
+    content: public ImmutableArray<uint> Indices { get; set; }
     parameters: []
     return:
-      type: System.UInt32[]
-    content.vb: Public Property Indices As UInteger()
+      type: System.Collections.Immutable.ImmutableArray{System.UInt32}
+    content.vb: Public Property Indices As ImmutableArray(Of UInteger)
   overload: Beryl.Rendering.Resources.Mesh.Indices*
   implements:
   - Beryl.Rendering.IClientRenderable.Indices
@@ -140,17 +173,17 @@ items:
   source:
     id: Normals
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
-    startLine: 20
+    startLine: 45
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
   example: []
   syntax:
-    content: public Vector3[] Normals { get; set; }
+    content: public ImmutableArray<Vector3> Normals { get; set; }
     parameters: []
     return:
-      type: Beryl.Math.Vector3[]
-    content.vb: Public Property Normals As Vector3()
+      type: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector3}
+    content.vb: Public Property Normals As ImmutableArray(Of Vector3)
   overload: Beryl.Rendering.Resources.Mesh.Normals*
   implements:
   - Beryl.Rendering.IClientRenderable.Normals
@@ -168,20 +201,74 @@ items:
   source:
     id: UVs
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
-    startLine: 21
+    startLine: 55
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
   example: []
   syntax:
-    content: public Vector2[] UVs { get; set; }
+    content: public ImmutableArray<Vector2> UVs { get; set; }
     parameters: []
     return:
-      type: Beryl.Math.Vector2[]
-    content.vb: Public Property UVs As Vector2()
+      type: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector2}
+    content.vb: Public Property UVs As ImmutableArray(Of Vector2)
   overload: Beryl.Rendering.Resources.Mesh.UVs*
   implements:
   - Beryl.Rendering.IClientRenderable.UVs
+- uid: Beryl.Rendering.Resources.Mesh.Plane
+  commentId: P:Beryl.Rendering.Resources.Mesh.Plane
+  id: Plane
+  parent: Beryl.Rendering.Resources.Mesh
+  langs:
+  - csharp
+  - vb
+  name: Plane
+  nameWithType: Mesh.Plane
+  fullName: Beryl.Rendering.Resources.Mesh.Plane
+  type: Property
+  source:
+    id: Plane
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
+    startLine: 67
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: One-sided Plane Primitive.
+  example: []
+  syntax:
+    content: public static Mesh Plane { get; }
+    parameters: []
+    return:
+      type: Beryl.Rendering.Resources.Mesh
+    content.vb: Public Shared ReadOnly Property Plane As Mesh
+  overload: Beryl.Rendering.Resources.Mesh.Plane*
+- uid: Beryl.Rendering.Resources.Mesh.Cube
+  commentId: P:Beryl.Rendering.Resources.Mesh.Cube
+  id: Cube
+  parent: Beryl.Rendering.Resources.Mesh
+  langs:
+  - csharp
+  - vb
+  name: Cube
+  nameWithType: Mesh.Cube
+  fullName: Beryl.Rendering.Resources.Mesh.Cube
+  type: Property
+  source:
+    id: Cube
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Mesh.cs
+    startLine: 91
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Cube/Box Primitive.
+  example: []
+  syntax:
+    content: public static Mesh Cube { get; }
+    parameters: []
+    return:
+      type: Beryl.Rendering.Resources.Mesh
+    content.vb: Public Shared ReadOnly Property Cube As Mesh
+  overload: Beryl.Rendering.Resources.Mesh.Cube*
 references:
 - uid: Beryl.Rendering.Resources
   commentId: N:Beryl.Rendering.Resources
@@ -224,6 +311,13 @@ references:
   nameWithType.vb: Object
   fullName.vb: Object
   name.vb: Object
+- uid: Beryl.Common.Resources.Resource
+  commentId: T:Beryl.Common.Resources.Resource
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.Resource.html
+  name: Resource
+  nameWithType: Resource
+  fullName: Beryl.Common.Resources.Resource
 - uid: Beryl.Rendering.IClientRenderable
   commentId: T:Beryl.Rendering.IClientRenderable
   parent: Beryl.Rendering
@@ -231,6 +325,13 @@ references:
   name: IClientRenderable
   nameWithType: IClientRenderable
   fullName: Beryl.Rendering.IClientRenderable
+- uid: Beryl.Common.Resources.Resource.ID
+  commentId: P:Beryl.Common.Resources.Resource.ID
+  parent: Beryl.Common.Resources.Resource
+  href: Beryl.Common.Resources.Resource.html#Beryl_Common_Resources_Resource_ID
+  name: ID
+  nameWithType: Resource.ID
+  fullName: Beryl.Common.Resources.Resource.ID
 - uid: System.Object.Equals(System.Object)
   commentId: M:System.Object.Equals(System.Object)
   parent: System.Object
@@ -457,6 +558,36 @@ references:
   name: System
   nameWithType: System
   fullName: System
+- uid: Beryl.Common.Resources
+  commentId: N:Beryl.Common.Resources
+  href: Beryl.html
+  name: Beryl.Common.Resources
+  nameWithType: Beryl.Common.Resources
+  fullName: Beryl.Common.Resources
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
 - uid: Beryl.Rendering
   commentId: N:Beryl.Rendering
   href: Beryl.html
@@ -499,6 +630,110 @@ references:
   name: Material
   nameWithType: Material
   fullName: Beryl.Rendering.Resources.Material
+- uid: Beryl.Rendering.Resources.Mesh.SubMeshes*
+  commentId: Overload:Beryl.Rendering.Resources.Mesh.SubMeshes
+  href: Beryl.Rendering.Resources.Mesh.html#Beryl_Rendering_Resources_Mesh_SubMeshes
+  name: SubMeshes
+  nameWithType: Mesh.SubMeshes
+  fullName: Beryl.Rendering.Resources.Mesh.SubMeshes
+- uid: System.Collections.Immutable.ImmutableArray{Beryl.Rendering.Resources.Mesh}
+  commentId: T:System.Collections.Immutable.ImmutableArray{Beryl.Rendering.Resources.Mesh}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<Mesh>
+  nameWithType: ImmutableArray<Mesh>
+  fullName: System.Collections.Immutable.ImmutableArray<Beryl.Rendering.Resources.Mesh>
+  nameWithType.vb: ImmutableArray(Of Mesh)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of Beryl.Rendering.Resources.Mesh)
+  name.vb: ImmutableArray(Of Mesh)
+  spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
+  - uid: Beryl.Rendering.Resources.Mesh
+    name: Mesh
+    href: Beryl.Rendering.Resources.Mesh.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Beryl.Rendering.Resources.Mesh
+    name: Mesh
+    href: Beryl.Rendering.Resources.Mesh.html
+  - name: )
+- uid: System.Collections.Immutable.ImmutableArray`1
+  commentId: T:System.Collections.Immutable.ImmutableArray`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<T>
+  nameWithType: ImmutableArray<T>
+  fullName: System.Collections.Immutable.ImmutableArray<T>
+  nameWithType.vb: ImmutableArray(Of T)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of T)
+  name.vb: ImmutableArray(Of T)
+  spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Immutable
+  commentId: N:System.Collections.Immutable
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Immutable
+  nameWithType: System.Collections.Immutable
+  fullName: System.Collections.Immutable
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Immutable
+    name: Immutable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Immutable
+    name: Immutable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable
 - uid: Beryl.Rendering.Resources.Mesh.Vertices*
   commentId: Overload:Beryl.Rendering.Resources.Mesh.Vertices
   href: Beryl.Rendering.Resources.Mesh.html#Beryl_Rendering_Resources_Mesh_Vertices
@@ -512,26 +747,38 @@ references:
   name: Vertices
   nameWithType: IClientRenderable.Vertices
   fullName: Beryl.Rendering.IClientRenderable.Vertices
-- uid: Beryl.Math.Vector3[]
-  isExternal: true
-  href: Beryl.Math.Vector3.html
-  name: Vector3[]
-  nameWithType: Vector3[]
-  fullName: Beryl.Math.Vector3[]
-  nameWithType.vb: Vector3()
-  fullName.vb: Beryl.Math.Vector3()
-  name.vb: Vector3()
+- uid: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector3}
+  commentId: T:System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector3}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<Vector3>
+  nameWithType: ImmutableArray<Vector3>
+  fullName: System.Collections.Immutable.ImmutableArray<Beryl.Math.Vector3>
+  nameWithType.vb: ImmutableArray(Of Vector3)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of Beryl.Math.Vector3)
+  name.vb: ImmutableArray(Of Vector3)
   spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
   - uid: Beryl.Math.Vector3
     name: Vector3
     href: Beryl.Math.Vector3.html
-  - name: '['
-  - name: ']'
+  - name: '>'
   spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
   - uid: Beryl.Math.Vector3
     name: Vector3
     href: Beryl.Math.Vector3.html
-  - name: (
   - name: )
 - uid: Beryl.Rendering.Resources.Mesh.Indices*
   commentId: Overload:Beryl.Rendering.Resources.Mesh.Indices
@@ -546,28 +793,40 @@ references:
   name: Indices
   nameWithType: IClientRenderable.Indices
   fullName: Beryl.Rendering.IClientRenderable.Indices
-- uid: System.UInt32[]
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.uint32
-  name: uint[]
-  nameWithType: uint[]
-  fullName: uint[]
-  nameWithType.vb: UInteger()
-  fullName.vb: UInteger()
-  name.vb: UInteger()
+- uid: System.Collections.Immutable.ImmutableArray{System.UInt32}
+  commentId: T:System.Collections.Immutable.ImmutableArray{System.UInt32}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<uint>
+  nameWithType: ImmutableArray<uint>
+  fullName: System.Collections.Immutable.ImmutableArray<uint>
+  nameWithType.vb: ImmutableArray(Of UInteger)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of UInteger)
+  name.vb: ImmutableArray(Of UInteger)
   spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
   - uid: System.UInt32
     name: uint
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.uint32
-  - name: '['
-  - name: ']'
+  - name: '>'
   spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
   - uid: System.UInt32
     name: UInteger
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.uint32
-  - name: (
   - name: )
 - uid: Beryl.Rendering.Resources.Mesh.Normals*
   commentId: Overload:Beryl.Rendering.Resources.Mesh.Normals
@@ -595,24 +854,55 @@ references:
   name: UVs
   nameWithType: IClientRenderable.UVs
   fullName: Beryl.Rendering.IClientRenderable.UVs
-- uid: Beryl.Math.Vector2[]
-  isExternal: true
-  href: Beryl.Math.Vector2.html
-  name: Vector2[]
-  nameWithType: Vector2[]
-  fullName: Beryl.Math.Vector2[]
-  nameWithType.vb: Vector2()
-  fullName.vb: Beryl.Math.Vector2()
-  name.vb: Vector2()
+- uid: System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector2}
+  commentId: T:System.Collections.Immutable.ImmutableArray{Beryl.Math.Vector2}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<Vector2>
+  nameWithType: ImmutableArray<Vector2>
+  fullName: System.Collections.Immutable.ImmutableArray<Beryl.Math.Vector2>
+  nameWithType.vb: ImmutableArray(Of Vector2)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of Beryl.Math.Vector2)
+  name.vb: ImmutableArray(Of Vector2)
   spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
   - uid: Beryl.Math.Vector2
     name: Vector2
     href: Beryl.Math.Vector2.html
-  - name: '['
-  - name: ']'
+  - name: '>'
   spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
   - uid: Beryl.Math.Vector2
     name: Vector2
     href: Beryl.Math.Vector2.html
-  - name: (
   - name: )
+- uid: Beryl.Rendering.Resources.Mesh.Plane*
+  commentId: Overload:Beryl.Rendering.Resources.Mesh.Plane
+  href: Beryl.Rendering.Resources.Mesh.html#Beryl_Rendering_Resources_Mesh_Plane
+  name: Plane
+  nameWithType: Mesh.Plane
+  fullName: Beryl.Rendering.Resources.Mesh.Plane
+- uid: Beryl.Rendering.Resources.Mesh
+  commentId: T:Beryl.Rendering.Resources.Mesh
+  parent: Beryl.Rendering.Resources
+  href: Beryl.Rendering.Resources.Mesh.html
+  name: Mesh
+  nameWithType: Mesh
+  fullName: Beryl.Rendering.Resources.Mesh
+- uid: Beryl.Rendering.Resources.Mesh.Cube*
+  commentId: Overload:Beryl.Rendering.Resources.Mesh.Cube
+  href: Beryl.Rendering.Resources.Mesh.html#Beryl_Rendering_Resources_Mesh_Cube
+  name: Cube
+  nameWithType: Mesh.Cube
+  fullName: Beryl.Rendering.Resources.Mesh.Cube

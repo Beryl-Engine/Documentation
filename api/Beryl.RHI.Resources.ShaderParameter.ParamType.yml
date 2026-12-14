@@ -5,6 +5,7 @@ items:
   id: ShaderParameter.ParamType
   parent: Beryl.RHI.Resources
   children:
+  - Beryl.RHI.Resources.ShaderParameter.ParamType.Array
   - Beryl.RHI.Resources.ShaderParameter.ParamType.Float
   - Beryl.RHI.Resources.ShaderParameter.ParamType.Int
   - Beryl.RHI.Resources.ShaderParameter.ParamType.Matrix
@@ -20,7 +21,7 @@ items:
   source:
     id: ParamType
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 13
+    startLine: 27
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -43,7 +44,7 @@ items:
   source:
     id: Int
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 15
+    startLine: 29
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -65,7 +66,7 @@ items:
   source:
     id: Float
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 16
+    startLine: 30
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -87,7 +88,7 @@ items:
   source:
     id: Matrix
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 17
+    startLine: 31
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -109,7 +110,7 @@ items:
   source:
     id: Vector
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 18
+    startLine: 32
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -131,12 +132,34 @@ items:
   source:
     id: SampledTexture2D
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 19
+    startLine: 33
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
   syntax:
     content: SampledTexture2D = 4
+    return:
+      type: Beryl.RHI.Resources.ShaderParameter.ParamType
+- uid: Beryl.RHI.Resources.ShaderParameter.ParamType.Array
+  commentId: F:Beryl.RHI.Resources.ShaderParameter.ParamType.Array
+  id: Array
+  parent: Beryl.RHI.Resources.ShaderParameter.ParamType
+  langs:
+  - csharp
+  - vb
+  name: Array
+  nameWithType: ShaderParameter.ParamType.Array
+  fullName: Beryl.RHI.Resources.ShaderParameter.ParamType.Array
+  type: Field
+  source:
+    id: Array
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
+    startLine: 34
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: Array = 5
     return:
       type: Beryl.RHI.Resources.ShaderParameter.ParamType
 references:

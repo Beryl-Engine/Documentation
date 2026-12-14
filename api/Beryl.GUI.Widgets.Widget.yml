@@ -5,9 +5,30 @@ items:
   id: Widget
   parent: Beryl.GUI.Widgets
   children:
+  - Beryl.GUI.Widgets.Widget.#ctor
+  - Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+  - Beryl.GUI.Widgets.Widget.Bounds
+  - Beryl.GUI.Widgets.Widget.Children
+  - Beryl.GUI.Widgets.Widget.CursorProvider
+  - Beryl.GUI.Widgets.Widget.DesiredSize
   - Beryl.GUI.Widgets.Widget.Draw(Beryl.GUI.PaintEngine)
-  - Beryl.GUI.Widgets.Widget.Rect
+  - Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+  - Beryl.GUI.Widgets.Widget.IsVisible
+  - Beryl.GUI.Widgets.Widget.Layout
+  - Beryl.GUI.Widgets.Widget.MaximumSize
+  - Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+  - Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+  - Beryl.GUI.Widgets.Widget.MeasuredSize
+  - Beryl.GUI.Widgets.Widget.MinimumSize
+  - Beryl.GUI.Widgets.Widget.Name
+  - Beryl.GUI.Widgets.Widget.Parent
+  - Beryl.GUI.Widgets.Widget.Position
+  - Beryl.GUI.Widgets.Widget.PreferredSize
+  - Beryl.GUI.Widgets.Widget.Stretch
+  - Beryl.GUI.Widgets.Widget.Style
+  - Beryl.GUI.Widgets.Widget.StyleSheet
   - Beryl.GUI.Widgets.Widget.Update
+  - Beryl.GUI.Widgets.Widget.VerticalSizePolicy
   langs:
   - csharp
   - vb
@@ -18,7 +39,7 @@ items:
   source:
     id: Widget
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
-    startLine: 10
+    startLine: 14
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI.Widgets
@@ -29,6 +50,12 @@ items:
     content.vb: Public Class Widget
   inheritance:
   - System.Object
+  derivedClasses:
+  - Beryl.Editor.UI.DockableWindow
+  - Beryl.GUI.Widgets.Button
+  - Beryl.GUI.Widgets.Checkbox
+  - Beryl.GUI.Widgets.Label
+  - Beryl.GUI.Widgets.TextureDisplay
   inheritedMembers:
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
@@ -37,31 +64,505 @@ items:
   - System.Object.MemberwiseClone
   - System.Object.ReferenceEquals(System.Object,System.Object)
   - System.Object.ToString
-- uid: Beryl.GUI.Widgets.Widget.Rect
-  commentId: P:Beryl.GUI.Widgets.Widget.Rect
-  id: Rect
+- uid: Beryl.GUI.Widgets.Widget.Parent
+  commentId: P:Beryl.GUI.Widgets.Widget.Parent
+  id: Parent
   parent: Beryl.GUI.Widgets.Widget
   langs:
   - csharp
   - vb
-  name: Rect
-  nameWithType: Widget.Rect
-  fullName: Beryl.GUI.Widgets.Widget.Rect
+  name: Parent
+  nameWithType: Widget.Parent
+  fullName: Beryl.GUI.Widgets.Widget.Parent
   type: Property
   source:
-    id: Rect
+    id: Parent
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
-    startLine: 12
+    startLine: 17
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The parent <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public Widget? Parent { get; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Widgets.Widget
+    content.vb: Public Property Parent As Widget
+  overload: Beryl.GUI.Widgets.Widget.Parent*
+- uid: Beryl.GUI.Widgets.Widget.Name
+  commentId: P:Beryl.GUI.Widgets.Widget.Name
+  id: Name
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: Widget.Name
+  fullName: Beryl.GUI.Widgets.Widget.Name
+  type: Property
+  source:
+    id: Name
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 20
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The name of this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public string? Name { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Name As String
+  overload: Beryl.GUI.Widgets.Widget.Name*
+- uid: Beryl.GUI.Widgets.Widget.IsVisible
+  commentId: P:Beryl.GUI.Widgets.Widget.IsVisible
+  id: IsVisible
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: IsVisible
+  nameWithType: Widget.IsVisible
+  fullName: Beryl.GUI.Widgets.Widget.IsVisible
+  type: Property
+  source:
+    id: IsVisible
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 23
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: Whether this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> is visible and participates in layouting.
+  example: []
+  syntax:
+    content: public bool IsVisible { get; set; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property IsVisible As Boolean
+  overload: Beryl.GUI.Widgets.Widget.IsVisible*
+- uid: Beryl.GUI.Widgets.Widget.Position
+  commentId: P:Beryl.GUI.Widgets.Widget.Position
+  id: Position
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Position
+  nameWithType: Widget.Position
+  fullName: Beryl.GUI.Widgets.Widget.Position
+  type: Property
+  source:
+    id: Position
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 26
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: Local offset applied when arranging this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public Vector2 Position { get; set; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Property Position As Vector2
+  overload: Beryl.GUI.Widgets.Widget.Position*
+- uid: Beryl.GUI.Widgets.Widget.Bounds
+  commentId: P:Beryl.GUI.Widgets.Widget.Bounds
+  id: Bounds
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Bounds
+  nameWithType: Widget.Bounds
+  fullName: Beryl.GUI.Widgets.Widget.Bounds
+  type: Property
+  source:
+    id: Bounds
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 29
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The bounds produced by the <xref href="Beryl.GUI.Widgets.Widget.Layout" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public Rect Bounds { get; }
+    parameters: []
+    return:
+      type: Beryl.Math.Rect
+    content.vb: Public Property Bounds As Rect
+  overload: Beryl.GUI.Widgets.Widget.Bounds*
+- uid: Beryl.GUI.Widgets.Widget.CursorProvider
+  commentId: P:Beryl.GUI.Widgets.Widget.CursorProvider
+  id: CursorProvider
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: CursorProvider
+  nameWithType: Widget.CursorProvider
+  fullName: Beryl.GUI.Widgets.Widget.CursorProvider
+  type: Property
+  source:
+    id: CursorProvider
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 32
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The <xref href="Beryl.GUI.Input.ICursorProvider" data-throw-if-not-resolved="false"></xref> that drives GUI cursor events for this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public ICursorProvider CursorProvider { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Input.ICursorProvider
+    content.vb: Public Property CursorProvider As ICursorProvider
+  overload: Beryl.GUI.Widgets.Widget.CursorProvider*
+- uid: Beryl.GUI.Widgets.Widget.StyleSheet
+  commentId: P:Beryl.GUI.Widgets.Widget.StyleSheet
+  id: StyleSheet
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: StyleSheet
+  nameWithType: Widget.StyleSheet
+  fullName: Beryl.GUI.Widgets.Widget.StyleSheet
+  type: Property
+  source:
+    id: StyleSheet
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 52
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The <xref href="Beryl.GUI.Styles.StyleSheet" data-throw-if-not-resolved="false"></xref> override for this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> and it's children.
+  example: []
+  syntax:
+    content: public StyleSheet? StyleSheet { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Styles.StyleSheet
+    content.vb: Public Property StyleSheet As StyleSheet
+  overload: Beryl.GUI.Widgets.Widget.StyleSheet*
+- uid: Beryl.GUI.Widgets.Widget.Style
+  commentId: P:Beryl.GUI.Widgets.Widget.Style
+  id: Style
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Style
+  nameWithType: Widget.Style
+  fullName: Beryl.GUI.Widgets.Widget.Style
+  type: Property
+  source:
+    id: Style
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 55
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The styling for this specific <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public Style Style { get; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Styles.Style
+    content.vb: Public ReadOnly Property Style As Style
+  overload: Beryl.GUI.Widgets.Widget.Style*
+- uid: Beryl.GUI.Widgets.Widget.MinimumSize
+  commentId: P:Beryl.GUI.Widgets.Widget.MinimumSize
+  id: MinimumSize
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: MinimumSize
+  nameWithType: Widget.MinimumSize
+  fullName: Beryl.GUI.Widgets.Widget.MinimumSize
+  type: Property
+  source:
+    id: MinimumSize
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 57
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI.Widgets
   syntax:
-    content: public Rect Rect { get; set; }
+    content: public Vector2 MinimumSize { get; set; }
     parameters: []
     return:
-      type: Beryl.Math.Rect
-    content.vb: Public Property Rect As Rect
-  overload: Beryl.GUI.Widgets.Widget.Rect*
+      type: Beryl.Math.Vector2
+    content.vb: Public Property MinimumSize As Vector2
+  overload: Beryl.GUI.Widgets.Widget.MinimumSize*
+- uid: Beryl.GUI.Widgets.Widget.PreferredSize
+  commentId: P:Beryl.GUI.Widgets.Widget.PreferredSize
+  id: PreferredSize
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: PreferredSize
+  nameWithType: Widget.PreferredSize
+  fullName: Beryl.GUI.Widgets.Widget.PreferredSize
+  type: Property
+  source:
+    id: PreferredSize
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 58
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public Vector2 PreferredSize { get; set; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Property PreferredSize As Vector2
+  overload: Beryl.GUI.Widgets.Widget.PreferredSize*
+- uid: Beryl.GUI.Widgets.Widget.MaximumSize
+  commentId: P:Beryl.GUI.Widgets.Widget.MaximumSize
+  id: MaximumSize
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: MaximumSize
+  nameWithType: Widget.MaximumSize
+  fullName: Beryl.GUI.Widgets.Widget.MaximumSize
+  type: Property
+  source:
+    id: MaximumSize
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 59
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public Vector2 MaximumSize { get; set; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Property MaximumSize As Vector2
+  overload: Beryl.GUI.Widgets.Widget.MaximumSize*
+- uid: Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+  commentId: P:Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+  id: HorizontalSizePolicy
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: HorizontalSizePolicy
+  nameWithType: Widget.HorizontalSizePolicy
+  fullName: Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+  type: Property
+  source:
+    id: HorizontalSizePolicy
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 61
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public SizePolicy HorizontalSizePolicy { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+    content.vb: Public Property HorizontalSizePolicy As SizePolicy
+  overload: Beryl.GUI.Widgets.Widget.HorizontalSizePolicy*
+- uid: Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+  commentId: P:Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+  id: VerticalSizePolicy
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: VerticalSizePolicy
+  nameWithType: Widget.VerticalSizePolicy
+  fullName: Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+  type: Property
+  source:
+    id: VerticalSizePolicy
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 62
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public SizePolicy VerticalSizePolicy { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+    content.vb: Public Property VerticalSizePolicy As SizePolicy
+  overload: Beryl.GUI.Widgets.Widget.VerticalSizePolicy*
+- uid: Beryl.GUI.Widgets.Widget.Stretch
+  commentId: P:Beryl.GUI.Widgets.Widget.Stretch
+  id: Stretch
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Stretch
+  nameWithType: Widget.Stretch
+  fullName: Beryl.GUI.Widgets.Widget.Stretch
+  type: Property
+  source:
+    id: Stretch
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 64
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public Vector2 Stretch { get; set; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Property Stretch As Vector2
+  overload: Beryl.GUI.Widgets.Widget.Stretch*
+- uid: Beryl.GUI.Widgets.Widget.MeasuredSize
+  commentId: P:Beryl.GUI.Widgets.Widget.MeasuredSize
+  id: MeasuredSize
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: MeasuredSize
+  nameWithType: Widget.MeasuredSize
+  fullName: Beryl.GUI.Widgets.Widget.MeasuredSize
+  type: Property
+  source:
+    id: MeasuredSize
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 67
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The measured minimum, preferred and maximum size of this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public SizeRequest MeasuredSize { get; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Property MeasuredSize As SizeRequest
+  overload: Beryl.GUI.Widgets.Widget.MeasuredSize*
+- uid: Beryl.GUI.Widgets.Widget.DesiredSize
+  commentId: P:Beryl.GUI.Widgets.Widget.DesiredSize
+  id: DesiredSize
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: DesiredSize
+  nameWithType: Widget.DesiredSize
+  fullName: Beryl.GUI.Widgets.Widget.DesiredSize
+  type: Property
+  source:
+    id: DesiredSize
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 70
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The measured preferred size of this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public Vector2 DesiredSize { get; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public ReadOnly Property DesiredSize As Vector2
+  overload: Beryl.GUI.Widgets.Widget.DesiredSize*
+- uid: Beryl.GUI.Widgets.Widget.Layout
+  commentId: P:Beryl.GUI.Widgets.Widget.Layout
+  id: Layout
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Layout
+  nameWithType: Widget.Layout
+  fullName: Beryl.GUI.Widgets.Widget.Layout
+  type: Property
+  source:
+    id: Layout
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 73
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The <xref href="Beryl.GUI.Layouts.Layout" data-throw-if-not-resolved="false"></xref> that drives <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> positioning and sizing.
+  example: []
+  syntax:
+    content: public Layout? Layout { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Layouts.Layout
+    content.vb: Public Property Layout As Layout
+  overload: Beryl.GUI.Widgets.Widget.Layout*
+- uid: Beryl.GUI.Widgets.Widget.Children
+  commentId: P:Beryl.GUI.Widgets.Widget.Children
+  id: Children
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Children
+  nameWithType: Widget.Children
+  fullName: Beryl.GUI.Widgets.Widget.Children
+  type: Property
+  source:
+    id: Children
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 85
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: All child <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>s.
+  example: []
+  syntax:
+    content: public WidgetCollection Children { get; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Widgets.WidgetCollection
+    content.vb: Public ReadOnly Property Children As WidgetCollection
+  overload: Beryl.GUI.Widgets.Widget.Children*
+- uid: Beryl.GUI.Widgets.Widget.#ctor
+  commentId: M:Beryl.GUI.Widgets.Widget.#ctor
+  id: '#ctor'
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Widget()
+  nameWithType: Widget.Widget()
+  fullName: Beryl.GUI.Widgets.Widget.Widget()
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 89
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public Widget()
+    content.vb: Public Sub New()
+  overload: Beryl.GUI.Widgets.Widget.#ctor*
+  nameWithType.vb: Widget.New()
+  fullName.vb: Beryl.GUI.Widgets.Widget.New()
+  name.vb: New()
 - uid: Beryl.GUI.Widgets.Widget.Update
   commentId: M:Beryl.GUI.Widgets.Widget.Update
   id: Update
@@ -76,10 +577,12 @@ items:
   source:
     id: Update
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
-    startLine: 14
+    startLine: 92
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI.Widgets
+  summary: Called when the <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> is updated.
+  example: []
   syntax:
     content: public virtual void Update()
     content.vb: Public Overridable Sub Update()
@@ -98,10 +601,12 @@ items:
   source:
     id: Draw
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
-    startLine: 19
+    startLine: 95
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI.Widgets
+  summary: Called when the <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> requests a draw.
+  example: []
   syntax:
     content: public virtual void Draw(PaintEngine pEngine)
     parameters:
@@ -109,6 +614,89 @@ items:
       type: Beryl.GUI.PaintEngine
     content.vb: Public Overridable Sub Draw(pEngine As PaintEngine)
   overload: Beryl.GUI.Widgets.Widget.Draw*
+- uid: Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+  id: Measure(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Measure(Vector2)
+  nameWithType: Widget.Measure(Vector2)
+  fullName: Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: Measure
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 98
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: Computes the size requested by this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public void Measure(Vector2 availableSize)
+    parameters:
+    - id: availableSize
+      type: Beryl.Math.Vector2
+    content.vb: Public Sub Measure(availableSize As Vector2)
+  overload: Beryl.GUI.Widgets.Widget.Measure*
+- uid: Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+  id: MeasureContent(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: MeasureContent(Vector2)
+  nameWithType: Widget.MeasureContent(Vector2)
+  fullName: Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: MeasureContent
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 138
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: Measures the content of this <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>, excluding padding.
+  example: []
+  syntax:
+    content: protected virtual SizeRequest MeasureContent(Vector2 availableSize)
+    parameters:
+    - id: availableSize
+      type: Beryl.Math.Vector2
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Protected Overridable Function MeasureContent(availableSize As Vector2) As SizeRequest
+  overload: Beryl.GUI.Widgets.Widget.MeasureContent*
+- uid: Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+  commentId: M:Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+  id: Arrange(Beryl.Math.Rect)
+  parent: Beryl.GUI.Widgets.Widget
+  langs:
+  - csharp
+  - vb
+  name: Arrange(Rect)
+  nameWithType: Widget.Arrange(Rect)
+  fullName: Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+  type: Method
+  source:
+    id: Arrange
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Widget.cs
+    startLine: 141
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: Assigns bounds and recursively arranges children.
+  example: []
+  syntax:
+    content: public void Arrange(Rect bounds)
+    parameters:
+    - id: bounds
+      type: Beryl.Math.Rect
+    content.vb: Public Sub Arrange(bounds As Rect)
+  overload: Beryl.GUI.Widgets.Widget.Arrange*
 references:
 - uid: Beryl.GUI.Widgets
   commentId: N:Beryl.GUI.Widgets
@@ -377,19 +965,66 @@ references:
   name: System
   nameWithType: System
   fullName: System
-- uid: Beryl.GUI.Widgets.Widget.Rect*
-  commentId: Overload:Beryl.GUI.Widgets.Widget.Rect
-  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Rect
-  name: Rect
-  nameWithType: Widget.Rect
-  fullName: Beryl.GUI.Widgets.Widget.Rect
-- uid: Beryl.Math.Rect
-  commentId: T:Beryl.Math.Rect
+- uid: Beryl.GUI.Widgets.Widget
+  commentId: T:Beryl.GUI.Widgets.Widget
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Widget.html
+  name: Widget
+  nameWithType: Widget
+  fullName: Beryl.GUI.Widgets.Widget
+- uid: Beryl.GUI.Widgets.Widget.Parent*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Parent
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Parent
+  name: Parent
+  nameWithType: Widget.Parent
+  fullName: Beryl.GUI.Widgets.Widget.Parent
+- uid: Beryl.GUI.Widgets.Widget.Name*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Name
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Name
+  name: Name
+  nameWithType: Widget.Name
+  fullName: Beryl.GUI.Widgets.Widget.Name
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Beryl.GUI.Widgets.Widget.IsVisible*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.IsVisible
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_IsVisible
+  name: IsVisible
+  nameWithType: Widget.IsVisible
+  fullName: Beryl.GUI.Widgets.Widget.IsVisible
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Beryl.GUI.Widgets.Widget.Position*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Position
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Position
+  name: Position
+  nameWithType: Widget.Position
+  fullName: Beryl.GUI.Widgets.Widget.Position
+- uid: Beryl.Math.Vector2
+  commentId: T:Beryl.Math.Vector2
   parent: Beryl.Math
-  href: Beryl.Math.Rect.html
-  name: Rect
-  nameWithType: Rect
-  fullName: Beryl.Math.Rect
+  href: Beryl.Math.Vector2.html
+  name: Vector2
+  nameWithType: Vector2
+  fullName: Beryl.Math.Vector2
 - uid: Beryl.Math
   commentId: N:Beryl.Math
   href: Beryl.html
@@ -412,6 +1047,252 @@ references:
   - uid: Beryl.Math
     name: Math
     href: Beryl.Math.html
+- uid: Beryl.GUI.Widgets.Widget.Layout
+  commentId: P:Beryl.GUI.Widgets.Widget.Layout
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Layout
+  name: Layout
+  nameWithType: Widget.Layout
+  fullName: Beryl.GUI.Widgets.Widget.Layout
+- uid: Beryl.GUI.Widgets.Widget.Bounds*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Bounds
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Bounds
+  name: Bounds
+  nameWithType: Widget.Bounds
+  fullName: Beryl.GUI.Widgets.Widget.Bounds
+- uid: Beryl.Math.Rect
+  commentId: T:Beryl.Math.Rect
+  parent: Beryl.Math
+  href: Beryl.Math.Rect.html
+  name: Rect
+  nameWithType: Rect
+  fullName: Beryl.Math.Rect
+- uid: Beryl.GUI.Input.ICursorProvider
+  commentId: T:Beryl.GUI.Input.ICursorProvider
+  parent: Beryl.GUI.Input
+  href: Beryl.GUI.Input.ICursorProvider.html
+  name: ICursorProvider
+  nameWithType: ICursorProvider
+  fullName: Beryl.GUI.Input.ICursorProvider
+- uid: Beryl.GUI.Widgets.Widget.CursorProvider*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.CursorProvider
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_CursorProvider
+  name: CursorProvider
+  nameWithType: Widget.CursorProvider
+  fullName: Beryl.GUI.Widgets.Widget.CursorProvider
+- uid: Beryl.GUI.Input
+  commentId: N:Beryl.GUI.Input
+  href: Beryl.html
+  name: Beryl.GUI.Input
+  nameWithType: Beryl.GUI.Input
+  fullName: Beryl.GUI.Input
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Input
+    name: Input
+    href: Beryl.GUI.Input.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Input
+    name: Input
+    href: Beryl.GUI.Input.html
+- uid: Beryl.GUI.Styles.StyleSheet
+  commentId: T:Beryl.GUI.Styles.StyleSheet
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.StyleSheet.html
+  name: StyleSheet
+  nameWithType: StyleSheet
+  fullName: Beryl.GUI.Styles.StyleSheet
+- uid: Beryl.GUI.Widgets.Widget.StyleSheet*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.StyleSheet
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_StyleSheet
+  name: StyleSheet
+  nameWithType: Widget.StyleSheet
+  fullName: Beryl.GUI.Widgets.Widget.StyleSheet
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+- uid: Beryl.GUI.Widgets.Widget.Style*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Style
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Style
+  name: Style
+  nameWithType: Widget.Style
+  fullName: Beryl.GUI.Widgets.Widget.Style
+- uid: Beryl.GUI.Styles.Style
+  commentId: T:Beryl.GUI.Styles.Style
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Style.html
+  name: Style
+  nameWithType: Style
+  fullName: Beryl.GUI.Styles.Style
+- uid: Beryl.GUI.Widgets.Widget.MinimumSize*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.MinimumSize
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MinimumSize
+  name: MinimumSize
+  nameWithType: Widget.MinimumSize
+  fullName: Beryl.GUI.Widgets.Widget.MinimumSize
+- uid: Beryl.GUI.Widgets.Widget.PreferredSize*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.PreferredSize
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_PreferredSize
+  name: PreferredSize
+  nameWithType: Widget.PreferredSize
+  fullName: Beryl.GUI.Widgets.Widget.PreferredSize
+- uid: Beryl.GUI.Widgets.Widget.MaximumSize*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.MaximumSize
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MaximumSize
+  name: MaximumSize
+  nameWithType: Widget.MaximumSize
+  fullName: Beryl.GUI.Widgets.Widget.MaximumSize
+- uid: Beryl.GUI.Widgets.Widget.HorizontalSizePolicy*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_HorizontalSizePolicy
+  name: HorizontalSizePolicy
+  nameWithType: Widget.HorizontalSizePolicy
+  fullName: Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+- uid: Beryl.GUI.Layouts.SizePolicy
+  commentId: T:Beryl.GUI.Layouts.SizePolicy
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.SizePolicy.html
+  name: SizePolicy
+  nameWithType: SizePolicy
+  fullName: Beryl.GUI.Layouts.SizePolicy
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+- uid: Beryl.GUI.Widgets.Widget.VerticalSizePolicy*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_VerticalSizePolicy
+  name: VerticalSizePolicy
+  nameWithType: Widget.VerticalSizePolicy
+  fullName: Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+- uid: Beryl.GUI.Widgets.Widget.Stretch*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Stretch
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Stretch
+  name: Stretch
+  nameWithType: Widget.Stretch
+  fullName: Beryl.GUI.Widgets.Widget.Stretch
+- uid: Beryl.GUI.Widgets.Widget.MeasuredSize*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.MeasuredSize
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MeasuredSize
+  name: MeasuredSize
+  nameWithType: Widget.MeasuredSize
+  fullName: Beryl.GUI.Widgets.Widget.MeasuredSize
+- uid: Beryl.GUI.Layouts.SizeRequest
+  commentId: T:Beryl.GUI.Layouts.SizeRequest
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.SizeRequest.html
+  name: SizeRequest
+  nameWithType: SizeRequest
+  fullName: Beryl.GUI.Layouts.SizeRequest
+- uid: Beryl.GUI.Widgets.Widget.DesiredSize*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.DesiredSize
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_DesiredSize
+  name: DesiredSize
+  nameWithType: Widget.DesiredSize
+  fullName: Beryl.GUI.Widgets.Widget.DesiredSize
+- uid: Beryl.GUI.Layouts.Layout
+  commentId: T:Beryl.GUI.Layouts.Layout
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.Layout.html
+  name: Layout
+  nameWithType: Layout
+  fullName: Beryl.GUI.Layouts.Layout
+- uid: Beryl.GUI.Widgets.Widget.Layout*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Layout
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Layout
+  name: Layout
+  nameWithType: Widget.Layout
+  fullName: Beryl.GUI.Widgets.Widget.Layout
+- uid: Beryl.GUI.Widgets.Widget.Children*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Children
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Children
+  name: Children
+  nameWithType: Widget.Children
+  fullName: Beryl.GUI.Widgets.Widget.Children
+- uid: Beryl.GUI.Widgets.WidgetCollection
+  commentId: T:Beryl.GUI.Widgets.WidgetCollection
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.WidgetCollection.html
+  name: WidgetCollection
+  nameWithType: WidgetCollection
+  fullName: Beryl.GUI.Widgets.WidgetCollection
+- uid: Beryl.GUI.Widgets.Widget.#ctor*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.#ctor
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget__ctor
+  name: Widget
+  nameWithType: Widget.Widget
+  fullName: Beryl.GUI.Widgets.Widget.Widget
+  nameWithType.vb: Widget.New
+  fullName.vb: Beryl.GUI.Widgets.Widget.New
+  name.vb: New
 - uid: Beryl.GUI.Widgets.Widget.Update*
   commentId: Overload:Beryl.GUI.Widgets.Widget.Update
   href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Update
@@ -453,3 +1334,21 @@ references:
   - uid: Beryl.GUI
     name: GUI
     href: Beryl.GUI.html
+- uid: Beryl.GUI.Widgets.Widget.Measure*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Measure
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Measure_Beryl_Math_Vector2_
+  name: Measure
+  nameWithType: Widget.Measure
+  fullName: Beryl.GUI.Widgets.Widget.Measure
+- uid: Beryl.GUI.Widgets.Widget.MeasureContent*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.MeasureContent
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MeasureContent_Beryl_Math_Vector2_
+  name: MeasureContent
+  nameWithType: Widget.MeasureContent
+  fullName: Beryl.GUI.Widgets.Widget.MeasureContent
+- uid: Beryl.GUI.Widgets.Widget.Arrange*
+  commentId: Overload:Beryl.GUI.Widgets.Widget.Arrange
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Arrange_Beryl_Math_Rect_
+  name: Arrange
+  nameWithType: Widget.Arrange
+  fullName: Beryl.GUI.Widgets.Widget.Arrange

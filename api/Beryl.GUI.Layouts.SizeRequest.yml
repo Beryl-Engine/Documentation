@@ -1,0 +1,926 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Layouts.SizeRequest
+  commentId: T:Beryl.GUI.Layouts.SizeRequest
+  id: SizeRequest
+  parent: Beryl.GUI.Layouts
+  children:
+  - Beryl.GUI.Layouts.SizeRequest.#ctor(Beryl.Math.Vector2,Beryl.Math.Vector2,Beryl.Math.Vector2)
+  - Beryl.GUI.Layouts.SizeRequest.ApplyPolicy(Beryl.GUI.Layouts.SizePolicy,Beryl.GUI.Layouts.SizePolicy)
+  - Beryl.GUI.Layouts.SizeRequest.Clamp
+  - Beryl.GUI.Layouts.SizeRequest.Combine(Beryl.GUI.Layouts.SizeRequest,Beryl.GUI.Layouts.SizeRequest)
+  - Beryl.GUI.Layouts.SizeRequest.Empty
+  - Beryl.GUI.Layouts.SizeRequest.Expands(Beryl.GUI.Layouts.SizePolicy)
+  - Beryl.GUI.Layouts.SizeRequest.FromContent(Beryl.Math.Vector2)
+  - Beryl.GUI.Layouts.SizeRequest.FromPreferred(Beryl.Math.Vector2)
+  - Beryl.GUI.Layouts.SizeRequest.Infinite
+  - Beryl.GUI.Layouts.SizeRequest.Inflate(Beryl.Math.Vector2)
+  - Beryl.GUI.Layouts.SizeRequest.Maximum
+  - Beryl.GUI.Layouts.SizeRequest.Minimum
+  - Beryl.GUI.Layouts.SizeRequest.Preferred
+  - Beryl.GUI.Layouts.SizeRequest.Union(Beryl.GUI.Layouts.SizeRequest,Beryl.GUI.Layouts.SizeRequest)
+  langs:
+  - csharp
+  - vb
+  name: SizeRequest
+  nameWithType: SizeRequest
+  fullName: Beryl.GUI.Layouts.SizeRequest
+  type: Struct
+  source:
+    id: SizeRequest
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The minimum, preferred and maximum size requested by a <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> during measurement.
+  example: []
+  syntax:
+    content: 'public readonly record struct SizeRequest : IEquatable<SizeRequest>'
+    content.vb: Public Structure SizeRequest Implements IEquatable(Of SizeRequest)
+  implements:
+  - System.IEquatable{Beryl.GUI.Layouts.SizeRequest}
+  inheritedMembers:
+  - System.ValueType.Equals(System.Object)
+  - System.ValueType.GetHashCode
+  - System.ValueType.ToString
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: Beryl.GUI.Layouts.SizeRequest.#ctor(Beryl.Math.Vector2,Beryl.Math.Vector2,Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.#ctor(Beryl.Math.Vector2,Beryl.Math.Vector2,Beryl.Math.Vector2)
+  id: '#ctor(Beryl.Math.Vector2,Beryl.Math.Vector2,Beryl.Math.Vector2)'
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: SizeRequest(Vector2, Vector2, Vector2)
+  nameWithType: SizeRequest.SizeRequest(Vector2, Vector2, Vector2)
+  fullName: Beryl.GUI.Layouts.SizeRequest.SizeRequest(Beryl.Math.Vector2, Beryl.Math.Vector2, Beryl.Math.Vector2)
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The minimum, preferred and maximum size requested by a <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> during measurement.
+  example: []
+  syntax:
+    content: public SizeRequest(Vector2 Minimum, Vector2 Preferred, Vector2 Maximum)
+    parameters:
+    - id: Minimum
+      type: Beryl.Math.Vector2
+    - id: Preferred
+      type: Beryl.Math.Vector2
+    - id: Maximum
+      type: Beryl.Math.Vector2
+    content.vb: Public Sub New(Minimum As Vector2, Preferred As Vector2, Maximum As Vector2)
+  overload: Beryl.GUI.Layouts.SizeRequest.#ctor*
+  nameWithType.vb: SizeRequest.New(Vector2, Vector2, Vector2)
+  fullName.vb: Beryl.GUI.Layouts.SizeRequest.New(Beryl.Math.Vector2, Beryl.Math.Vector2, Beryl.Math.Vector2)
+  name.vb: New(Vector2, Vector2, Vector2)
+- uid: Beryl.GUI.Layouts.SizeRequest.Minimum
+  commentId: P:Beryl.GUI.Layouts.SizeRequest.Minimum
+  id: Minimum
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Minimum
+  nameWithType: SizeRequest.Minimum
+  fullName: Beryl.GUI.Layouts.SizeRequest.Minimum
+  type: Property
+  source:
+    id: Minimum
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public Vector2 Minimum { get; init; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Property Minimum As Vector2
+  overload: Beryl.GUI.Layouts.SizeRequest.Minimum*
+- uid: Beryl.GUI.Layouts.SizeRequest.Preferred
+  commentId: P:Beryl.GUI.Layouts.SizeRequest.Preferred
+  id: Preferred
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Preferred
+  nameWithType: SizeRequest.Preferred
+  fullName: Beryl.GUI.Layouts.SizeRequest.Preferred
+  type: Property
+  source:
+    id: Preferred
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public Vector2 Preferred { get; init; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Property Preferred As Vector2
+  overload: Beryl.GUI.Layouts.SizeRequest.Preferred*
+- uid: Beryl.GUI.Layouts.SizeRequest.Maximum
+  commentId: P:Beryl.GUI.Layouts.SizeRequest.Maximum
+  id: Maximum
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Maximum
+  nameWithType: SizeRequest.Maximum
+  fullName: Beryl.GUI.Layouts.SizeRequest.Maximum
+  type: Property
+  source:
+    id: Maximum
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public Vector2 Maximum { get; init; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Property Maximum As Vector2
+  overload: Beryl.GUI.Layouts.SizeRequest.Maximum*
+- uid: Beryl.GUI.Layouts.SizeRequest.Infinite
+  commentId: P:Beryl.GUI.Layouts.SizeRequest.Infinite
+  id: Infinite
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Infinite
+  nameWithType: SizeRequest.Infinite
+  fullName: Beryl.GUI.Layouts.SizeRequest.Infinite
+  type: Property
+  source:
+    id: Infinite
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 13
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: A size that is unbounded.
+  example: []
+  syntax:
+    content: public static Vector2 Infinite { get; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Shared ReadOnly Property Infinite As Vector2
+  overload: Beryl.GUI.Layouts.SizeRequest.Infinite*
+- uid: Beryl.GUI.Layouts.SizeRequest.Empty
+  commentId: P:Beryl.GUI.Layouts.SizeRequest.Empty
+  id: Empty
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Empty
+  nameWithType: SizeRequest.Empty
+  fullName: Beryl.GUI.Layouts.SizeRequest.Empty
+  type: Property
+  source:
+    id: Empty
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 16
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: A request with no minimum, no preferred size and an unbounded maximum.
+  example: []
+  syntax:
+    content: public static SizeRequest Empty { get; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Shared ReadOnly Property Empty As SizeRequest
+  overload: Beryl.GUI.Layouts.SizeRequest.Empty*
+- uid: Beryl.GUI.Layouts.SizeRequest.FromPreferred(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.FromPreferred(Beryl.Math.Vector2)
+  id: FromPreferred(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: FromPreferred(Vector2)
+  nameWithType: SizeRequest.FromPreferred(Vector2)
+  fullName: Beryl.GUI.Layouts.SizeRequest.FromPreferred(Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: FromPreferred
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 18
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public static SizeRequest FromPreferred(Vector2 preferred)
+    parameters:
+    - id: preferred
+      type: Beryl.Math.Vector2
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Shared Function FromPreferred(preferred As Vector2) As SizeRequest
+  overload: Beryl.GUI.Layouts.SizeRequest.FromPreferred*
+- uid: Beryl.GUI.Layouts.SizeRequest.FromContent(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.FromContent(Beryl.Math.Vector2)
+  id: FromContent(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: FromContent(Vector2)
+  nameWithType: SizeRequest.FromContent(Vector2)
+  fullName: Beryl.GUI.Layouts.SizeRequest.FromContent(Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: FromContent
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 19
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public static SizeRequest FromContent(Vector2 size)
+    parameters:
+    - id: size
+      type: Beryl.Math.Vector2
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Shared Function FromContent(size As Vector2) As SizeRequest
+  overload: Beryl.GUI.Layouts.SizeRequest.FromContent*
+- uid: Beryl.GUI.Layouts.SizeRequest.Combine(Beryl.GUI.Layouts.SizeRequest,Beryl.GUI.Layouts.SizeRequest)
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.Combine(Beryl.GUI.Layouts.SizeRequest,Beryl.GUI.Layouts.SizeRequest)
+  id: Combine(Beryl.GUI.Layouts.SizeRequest,Beryl.GUI.Layouts.SizeRequest)
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Combine(SizeRequest, SizeRequest)
+  nameWithType: SizeRequest.Combine(SizeRequest, SizeRequest)
+  fullName: Beryl.GUI.Layouts.SizeRequest.Combine(Beryl.GUI.Layouts.SizeRequest, Beryl.GUI.Layouts.SizeRequest)
+  type: Method
+  source:
+    id: Combine
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 20
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public static SizeRequest Combine(SizeRequest a, SizeRequest b)
+    parameters:
+    - id: a
+      type: Beryl.GUI.Layouts.SizeRequest
+    - id: b
+      type: Beryl.GUI.Layouts.SizeRequest
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Shared Function Combine(a As SizeRequest, b As SizeRequest) As SizeRequest
+  overload: Beryl.GUI.Layouts.SizeRequest.Combine*
+- uid: Beryl.GUI.Layouts.SizeRequest.Union(Beryl.GUI.Layouts.SizeRequest,Beryl.GUI.Layouts.SizeRequest)
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.Union(Beryl.GUI.Layouts.SizeRequest,Beryl.GUI.Layouts.SizeRequest)
+  id: Union(Beryl.GUI.Layouts.SizeRequest,Beryl.GUI.Layouts.SizeRequest)
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Union(SizeRequest, SizeRequest)
+  nameWithType: SizeRequest.Union(SizeRequest, SizeRequest)
+  fullName: Beryl.GUI.Layouts.SizeRequest.Union(Beryl.GUI.Layouts.SizeRequest, Beryl.GUI.Layouts.SizeRequest)
+  type: Method
+  source:
+    id: Union
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 21
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public static SizeRequest Union(SizeRequest a, SizeRequest b)
+    parameters:
+    - id: a
+      type: Beryl.GUI.Layouts.SizeRequest
+    - id: b
+      type: Beryl.GUI.Layouts.SizeRequest
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Shared Function Union(a As SizeRequest, b As SizeRequest) As SizeRequest
+  overload: Beryl.GUI.Layouts.SizeRequest.Union*
+- uid: Beryl.GUI.Layouts.SizeRequest.Expands(Beryl.GUI.Layouts.SizePolicy)
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.Expands(Beryl.GUI.Layouts.SizePolicy)
+  id: Expands(Beryl.GUI.Layouts.SizePolicy)
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Expands(SizePolicy)
+  nameWithType: SizeRequest.Expands(SizePolicy)
+  fullName: Beryl.GUI.Layouts.SizeRequest.Expands(Beryl.GUI.Layouts.SizePolicy)
+  type: Method
+  source:
+    id: Expands
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 24
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: Returns <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> when the policy should receive additional space.
+  example: []
+  syntax:
+    content: public static bool Expands(SizePolicy policy)
+    parameters:
+    - id: policy
+      type: Beryl.GUI.Layouts.SizePolicy
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function Expands(policy As SizePolicy) As Boolean
+  overload: Beryl.GUI.Layouts.SizeRequest.Expands*
+- uid: Beryl.GUI.Layouts.SizeRequest.Inflate(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.Inflate(Beryl.Math.Vector2)
+  id: Inflate(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Inflate(Vector2)
+  nameWithType: SizeRequest.Inflate(Vector2)
+  fullName: Beryl.GUI.Layouts.SizeRequest.Inflate(Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: Inflate
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 27
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: Expands this request by the specified amount on every side.
+  example: []
+  syntax:
+    content: public SizeRequest Inflate(Vector2 amount)
+    parameters:
+    - id: amount
+      type: Beryl.Math.Vector2
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Function Inflate(amount As Vector2) As SizeRequest
+  overload: Beryl.GUI.Layouts.SizeRequest.Inflate*
+- uid: Beryl.GUI.Layouts.SizeRequest.ApplyPolicy(Beryl.GUI.Layouts.SizePolicy,Beryl.GUI.Layouts.SizePolicy)
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.ApplyPolicy(Beryl.GUI.Layouts.SizePolicy,Beryl.GUI.Layouts.SizePolicy)
+  id: ApplyPolicy(Beryl.GUI.Layouts.SizePolicy,Beryl.GUI.Layouts.SizePolicy)
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: ApplyPolicy(SizePolicy, SizePolicy)
+  nameWithType: SizeRequest.ApplyPolicy(SizePolicy, SizePolicy)
+  fullName: Beryl.GUI.Layouts.SizeRequest.ApplyPolicy(Beryl.GUI.Layouts.SizePolicy, Beryl.GUI.Layouts.SizePolicy)
+  type: Method
+  source:
+    id: ApplyPolicy
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 30
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: Applies per-axis <xref href="Beryl.GUI.Layouts.SizePolicy" data-throw-if-not-resolved="false"></xref> rules to this request.
+  example: []
+  syntax:
+    content: public SizeRequest ApplyPolicy(SizePolicy horizontal, SizePolicy vertical)
+    parameters:
+    - id: horizontal
+      type: Beryl.GUI.Layouts.SizePolicy
+    - id: vertical
+      type: Beryl.GUI.Layouts.SizePolicy
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Function ApplyPolicy(horizontal As SizePolicy, vertical As SizePolicy) As SizeRequest
+  overload: Beryl.GUI.Layouts.SizeRequest.ApplyPolicy*
+- uid: Beryl.GUI.Layouts.SizeRequest.Clamp
+  commentId: M:Beryl.GUI.Layouts.SizeRequest.Clamp
+  id: Clamp
+  parent: Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Clamp()
+  nameWithType: SizeRequest.Clamp()
+  fullName: Beryl.GUI.Layouts.SizeRequest.Clamp()
+  type: Method
+  source:
+    id: Clamp
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizeRequest.cs
+    startLine: 46
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: Ensures the request is nonnegative and the sizes are ordered.
+  example: []
+  syntax:
+    content: public SizeRequest Clamp()
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Function Clamp() As SizeRequest
+  overload: Beryl.GUI.Layouts.SizeRequest.Clamp*
+references:
+- uid: Beryl.GUI.Widgets.Widget
+  commentId: T:Beryl.GUI.Widgets.Widget
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Widget.html
+  name: Widget
+  nameWithType: Widget
+  fullName: Beryl.GUI.Widgets.Widget
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+- uid: System.IEquatable{Beryl.GUI.Layouts.SizeRequest}
+  commentId: T:System.IEquatable{Beryl.GUI.Layouts.SizeRequest}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<SizeRequest>
+  nameWithType: IEquatable<SizeRequest>
+  fullName: System.IEquatable<Beryl.GUI.Layouts.SizeRequest>
+  nameWithType.vb: IEquatable(Of SizeRequest)
+  fullName.vb: System.IEquatable(Of Beryl.GUI.Layouts.SizeRequest)
+  name.vb: IEquatable(Of SizeRequest)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: Beryl.GUI.Layouts.SizeRequest
+    name: SizeRequest
+    href: Beryl.GUI.Layouts.SizeRequest.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Beryl.GUI.Layouts.SizeRequest
+    name: SizeRequest
+    href: Beryl.GUI.Layouts.SizeRequest.html
+  - name: )
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: Beryl.GUI.Widgets
+  commentId: N:Beryl.GUI.Widgets
+  href: Beryl.html
+  name: Beryl.GUI.Widgets
+  nameWithType: Beryl.GUI.Widgets
+  fullName: Beryl.GUI.Widgets
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Widgets
+    name: Widgets
+    href: Beryl.GUI.Widgets.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Widgets
+    name: Widgets
+    href: Beryl.GUI.Widgets.html
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Beryl.GUI.Layouts.SizeRequest.#ctor*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.#ctor
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest__ctor_Beryl_Math_Vector2_Beryl_Math_Vector2_Beryl_Math_Vector2_
+  name: SizeRequest
+  nameWithType: SizeRequest.SizeRequest
+  fullName: Beryl.GUI.Layouts.SizeRequest.SizeRequest
+  nameWithType.vb: SizeRequest.New
+  fullName.vb: Beryl.GUI.Layouts.SizeRequest.New
+  name.vb: New
+- uid: Beryl.Math.Vector2
+  commentId: T:Beryl.Math.Vector2
+  parent: Beryl.Math
+  href: Beryl.Math.Vector2.html
+  name: Vector2
+  nameWithType: Vector2
+  fullName: Beryl.Math.Vector2
+- uid: Beryl.Math
+  commentId: N:Beryl.Math
+  href: Beryl.html
+  name: Beryl.Math
+  nameWithType: Beryl.Math
+  fullName: Beryl.Math
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+- uid: Beryl.GUI.Layouts.SizeRequest.Minimum*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Minimum
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Minimum
+  name: Minimum
+  nameWithType: SizeRequest.Minimum
+  fullName: Beryl.GUI.Layouts.SizeRequest.Minimum
+- uid: Beryl.GUI.Layouts.SizeRequest.Preferred*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Preferred
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Preferred
+  name: Preferred
+  nameWithType: SizeRequest.Preferred
+  fullName: Beryl.GUI.Layouts.SizeRequest.Preferred
+- uid: Beryl.GUI.Layouts.SizeRequest.Maximum*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Maximum
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Maximum
+  name: Maximum
+  nameWithType: SizeRequest.Maximum
+  fullName: Beryl.GUI.Layouts.SizeRequest.Maximum
+- uid: Beryl.GUI.Layouts.SizeRequest.Infinite*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Infinite
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Infinite
+  name: Infinite
+  nameWithType: SizeRequest.Infinite
+  fullName: Beryl.GUI.Layouts.SizeRequest.Infinite
+- uid: Beryl.GUI.Layouts.SizeRequest.Empty*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Empty
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Empty
+  name: Empty
+  nameWithType: SizeRequest.Empty
+  fullName: Beryl.GUI.Layouts.SizeRequest.Empty
+- uid: Beryl.GUI.Layouts.SizeRequest
+  commentId: T:Beryl.GUI.Layouts.SizeRequest
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.SizeRequest.html
+  name: SizeRequest
+  nameWithType: SizeRequest
+  fullName: Beryl.GUI.Layouts.SizeRequest
+- uid: Beryl.GUI.Layouts.SizeRequest.FromPreferred*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.FromPreferred
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_FromPreferred_Beryl_Math_Vector2_
+  name: FromPreferred
+  nameWithType: SizeRequest.FromPreferred
+  fullName: Beryl.GUI.Layouts.SizeRequest.FromPreferred
+- uid: Beryl.GUI.Layouts.SizeRequest.FromContent*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.FromContent
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_FromContent_Beryl_Math_Vector2_
+  name: FromContent
+  nameWithType: SizeRequest.FromContent
+  fullName: Beryl.GUI.Layouts.SizeRequest.FromContent
+- uid: Beryl.GUI.Layouts.SizeRequest.Combine*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Combine
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Combine_Beryl_GUI_Layouts_SizeRequest_Beryl_GUI_Layouts_SizeRequest_
+  name: Combine
+  nameWithType: SizeRequest.Combine
+  fullName: Beryl.GUI.Layouts.SizeRequest.Combine
+- uid: Beryl.GUI.Layouts.SizeRequest.Union*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Union
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Union_Beryl_GUI_Layouts_SizeRequest_Beryl_GUI_Layouts_SizeRequest_
+  name: Union
+  nameWithType: SizeRequest.Union
+  fullName: Beryl.GUI.Layouts.SizeRequest.Union
+- uid: Beryl.GUI.Layouts.SizeRequest.Expands*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Expands
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Expands_Beryl_GUI_Layouts_SizePolicy_
+  name: Expands
+  nameWithType: SizeRequest.Expands
+  fullName: Beryl.GUI.Layouts.SizeRequest.Expands
+- uid: Beryl.GUI.Layouts.SizePolicy
+  commentId: T:Beryl.GUI.Layouts.SizePolicy
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.SizePolicy.html
+  name: SizePolicy
+  nameWithType: SizePolicy
+  fullName: Beryl.GUI.Layouts.SizePolicy
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Beryl.GUI.Layouts.SizeRequest.Inflate*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Inflate
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Inflate_Beryl_Math_Vector2_
+  name: Inflate
+  nameWithType: SizeRequest.Inflate
+  fullName: Beryl.GUI.Layouts.SizeRequest.Inflate
+- uid: Beryl.GUI.Layouts.SizeRequest.ApplyPolicy*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.ApplyPolicy
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_ApplyPolicy_Beryl_GUI_Layouts_SizePolicy_Beryl_GUI_Layouts_SizePolicy_
+  name: ApplyPolicy
+  nameWithType: SizeRequest.ApplyPolicy
+  fullName: Beryl.GUI.Layouts.SizeRequest.ApplyPolicy
+- uid: Beryl.GUI.Layouts.SizeRequest.Clamp*
+  commentId: Overload:Beryl.GUI.Layouts.SizeRequest.Clamp
+  href: Beryl.GUI.Layouts.SizeRequest.html#Beryl_GUI_Layouts_SizeRequest_Clamp
+  name: Clamp
+  nameWithType: SizeRequest.Clamp
+  fullName: Beryl.GUI.Layouts.SizeRequest.Clamp

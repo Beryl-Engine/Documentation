@@ -5,7 +5,8 @@ items:
   id: ResourceLayoutElementDescription
   parent: Beryl.RHI.Resources
   children:
-  - Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor(System.String,Beryl.RHI.Resources.ResourceKind,Beryl.RHI.Resources.ShaderStages)
+  - Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor(System.String,Beryl.RHI.Resources.ResourceKind,Beryl.RHI.Resources.ShaderStages,System.Nullable{System.UInt32})
+  - Beryl.RHI.Resources.ResourceLayoutElementDescription.Binding
   - Beryl.RHI.Resources.ResourceLayoutElementDescription.Kind
   - Beryl.RHI.Resources.ResourceLayoutElementDescription.Name
   - Beryl.RHI.Resources.ResourceLayoutElementDescription.Stages
@@ -19,7 +20,7 @@ items:
   source:
     id: ResourceLayoutElementDescription
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 119
+    startLine: 193
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -33,26 +34,26 @@ items:
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetType
   - System.Object.ReferenceEquals(System.Object,System.Object)
-- uid: Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor(System.String,Beryl.RHI.Resources.ResourceKind,Beryl.RHI.Resources.ShaderStages)
-  commentId: M:Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor(System.String,Beryl.RHI.Resources.ResourceKind,Beryl.RHI.Resources.ShaderStages)
-  id: '#ctor(System.String,Beryl.RHI.Resources.ResourceKind,Beryl.RHI.Resources.ShaderStages)'
+- uid: Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor(System.String,Beryl.RHI.Resources.ResourceKind,Beryl.RHI.Resources.ShaderStages,System.Nullable{System.UInt32})
+  commentId: M:Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor(System.String,Beryl.RHI.Resources.ResourceKind,Beryl.RHI.Resources.ShaderStages,System.Nullable{System.UInt32})
+  id: '#ctor(System.String,Beryl.RHI.Resources.ResourceKind,Beryl.RHI.Resources.ShaderStages,System.Nullable{System.UInt32})'
   parent: Beryl.RHI.Resources.ResourceLayoutElementDescription
   langs:
   - csharp
   - vb
-  name: ResourceLayoutElementDescription(string, ResourceKind, ShaderStages)
-  nameWithType: ResourceLayoutElementDescription.ResourceLayoutElementDescription(string, ResourceKind, ShaderStages)
-  fullName: Beryl.RHI.Resources.ResourceLayoutElementDescription.ResourceLayoutElementDescription(string, Beryl.RHI.Resources.ResourceKind, Beryl.RHI.Resources.ShaderStages)
+  name: ResourceLayoutElementDescription(string, ResourceKind, ShaderStages, uint?)
+  nameWithType: ResourceLayoutElementDescription.ResourceLayoutElementDescription(string, ResourceKind, ShaderStages, uint?)
+  fullName: Beryl.RHI.Resources.ResourceLayoutElementDescription.ResourceLayoutElementDescription(string, Beryl.RHI.Resources.ResourceKind, Beryl.RHI.Resources.ShaderStages, uint?)
   type: Constructor
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 119
+    startLine: 193
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
   syntax:
-    content: public ResourceLayoutElementDescription(string name, ResourceKind kind, ShaderStages stages)
+    content: public ResourceLayoutElementDescription(string name, ResourceKind kind, ShaderStages stages, uint? binding = null)
     parameters:
     - id: name
       type: System.String
@@ -60,11 +61,13 @@ items:
       type: Beryl.RHI.Resources.ResourceKind
     - id: stages
       type: Beryl.RHI.Resources.ShaderStages
-    content.vb: Public Sub New(name As String, kind As ResourceKind, stages As ShaderStages)
+    - id: binding
+      type: System.Nullable{System.UInt32}
+    content.vb: Public Sub New(name As String, kind As ResourceKind, stages As ShaderStages, binding As UInteger? = Nothing)
   overload: Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor*
-  nameWithType.vb: ResourceLayoutElementDescription.New(String, ResourceKind, ShaderStages)
-  fullName.vb: Beryl.RHI.Resources.ResourceLayoutElementDescription.New(String, Beryl.RHI.Resources.ResourceKind, Beryl.RHI.Resources.ShaderStages)
-  name.vb: New(String, ResourceKind, ShaderStages)
+  nameWithType.vb: ResourceLayoutElementDescription.New(String, ResourceKind, ShaderStages, UInteger?)
+  fullName.vb: Beryl.RHI.Resources.ResourceLayoutElementDescription.New(String, Beryl.RHI.Resources.ResourceKind, Beryl.RHI.Resources.ShaderStages, UInteger?)
+  name.vb: New(String, ResourceKind, ShaderStages, UInteger?)
 - uid: Beryl.RHI.Resources.ResourceLayoutElementDescription.Name
   commentId: F:Beryl.RHI.Resources.ResourceLayoutElementDescription.Name
   id: Name
@@ -79,7 +82,7 @@ items:
   source:
     id: Name
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 121
+    startLine: 195
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -102,7 +105,7 @@ items:
   source:
     id: Kind
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 122
+    startLine: 196
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -125,7 +128,7 @@ items:
   source:
     id: Stages
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 123
+    startLine: 197
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -134,6 +137,29 @@ items:
     return:
       type: Beryl.RHI.Resources.ShaderStages
     content.vb: Public ReadOnly Stages As ShaderStages
+- uid: Beryl.RHI.Resources.ResourceLayoutElementDescription.Binding
+  commentId: F:Beryl.RHI.Resources.ResourceLayoutElementDescription.Binding
+  id: Binding
+  parent: Beryl.RHI.Resources.ResourceLayoutElementDescription
+  langs:
+  - csharp
+  - vb
+  name: Binding
+  nameWithType: ResourceLayoutElementDescription.Binding
+  fullName: Beryl.RHI.Resources.ResourceLayoutElementDescription.Binding
+  type: Field
+  source:
+    id: Binding
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
+    startLine: 198
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: public readonly uint? Binding
+    return:
+      type: System.Nullable{System.UInt32}
+    content.vb: Public ReadOnly Binding As UInteger?
 references:
 - uid: Beryl.RHI.Resources
   commentId: N:Beryl.RHI.Resources
@@ -384,7 +410,7 @@ references:
   fullName: System
 - uid: Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor*
   commentId: Overload:Beryl.RHI.Resources.ResourceLayoutElementDescription.#ctor
-  href: Beryl.RHI.Resources.ResourceLayoutElementDescription.html#Beryl_RHI_Resources_ResourceLayoutElementDescription__ctor_System_String_Beryl_RHI_Resources_ResourceKind_Beryl_RHI_Resources_ShaderStages_
+  href: Beryl.RHI.Resources.ResourceLayoutElementDescription.html#Beryl_RHI_Resources_ResourceLayoutElementDescription__ctor_System_String_Beryl_RHI_Resources_ResourceKind_Beryl_RHI_Resources_ShaderStages_System_Nullable_System_UInt32__
   name: ResourceLayoutElementDescription
   nameWithType: ResourceLayoutElementDescription.ResourceLayoutElementDescription
   fullName: Beryl.RHI.Resources.ResourceLayoutElementDescription.ResourceLayoutElementDescription
@@ -416,3 +442,54 @@ references:
   name: ShaderStages
   nameWithType: ShaderStages
   fullName: Beryl.RHI.Resources.ShaderStages
+- uid: System.Nullable{System.UInt32}
+  commentId: T:System.Nullable{System.UInt32}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.uint32
+  name: uint?
+  nameWithType: uint?
+  fullName: uint?
+  nameWithType.vb: UInteger?
+  fullName.vb: UInteger?
+  name.vb: UInteger?
+  spec.csharp:
+  - uid: System.UInt32
+    name: uint
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.uint32
+  - name: '?'
+  spec.vb:
+  - uid: System.UInt32
+    name: UInteger
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.uint32
+  - name: '?'
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )

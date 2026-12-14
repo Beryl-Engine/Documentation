@@ -102,10 +102,10 @@ items:
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
-  summary: The text name of the entity. (i.e. "my_awesome_entity")
+  summary: The text name of the entity or null if using the class name. (i.e. "MyAwesomeEntity")
   example: []
   syntax:
-    content: public string Name { get; }
+    content: public string? Name { get; }
     parameters: []
     return:
       type: System.String
@@ -118,9 +118,9 @@ items:
   langs:
   - csharp
   - vb
-  name: EntityAttribute(string)
-  nameWithType: EntityAttribute.EntityAttribute(string)
-  fullName: Beryl.Scenes.Entities.EntityAttribute.EntityAttribute(string)
+  name: EntityAttribute(string?)
+  nameWithType: EntityAttribute.EntityAttribute(string?)
+  fullName: Beryl.Scenes.Entities.EntityAttribute.EntityAttribute(string?)
   type: Constructor
   source:
     id: .ctor
@@ -132,11 +132,11 @@ items:
   summary: Initializes a new instance of the <xref href="Beryl.Scenes.Entities.EntityAttribute" data-throw-if-not-resolved="false"></xref> class.
   example: []
   syntax:
-    content: public EntityAttribute(string name)
+    content: public EntityAttribute(string? name = null)
     parameters:
     - id: name
       type: System.String
-    content.vb: Public Sub New(name As String)
+    content.vb: Public Sub New(name As String = Nothing)
   overload: Beryl.Scenes.Entities.EntityAttribute.#ctor*
   nameWithType.vb: EntityAttribute.New(String)
   fullName.vb: Beryl.Scenes.Entities.EntityAttribute.New(String)

@@ -6,13 +6,15 @@ items:
   parent: Beryl
   children:
   - Beryl.Math.Color
-  - Beryl.Math.Math
+  - Beryl.Math.Mathematics
   - Beryl.Math.Matrix4x4
   - Beryl.Math.Quaternion
   - Beryl.Math.Rect
+  - Beryl.Math.RectI
   - Beryl.Math.Vector2
   - Beryl.Math.Vector2I
   - Beryl.Math.Vector3
+  - Beryl.Math.Vector3I
   - Beryl.Math.Vector4
   langs:
   - csharp
@@ -31,12 +33,12 @@ references:
   name: Color
   nameWithType: Color
   fullName: Beryl.Math.Color
-- uid: Beryl.Math.Math
-  commentId: T:Beryl.Math.Math
-  href: Beryl.Math.Math.html
-  name: Math
-  nameWithType: Math
-  fullName: Beryl.Math.Math
+- uid: Beryl.Math.Mathematics
+  commentId: T:Beryl.Math.Mathematics
+  href: Beryl.Math.Mathematics.html
+  name: Mathematics
+  nameWithType: Mathematics
+  fullName: Beryl.Math.Mathematics
 - uid: Beryl.Math.Matrix4x4
   commentId: T:Beryl.Math.Matrix4x4
   parent: Beryl.Math
@@ -58,6 +60,13 @@ references:
   name: Rect
   nameWithType: Rect
   fullName: Beryl.Math.Rect
+- uid: Beryl.Math.RectI
+  commentId: T:Beryl.Math.RectI
+  parent: Beryl.Math
+  href: Beryl.Math.RectI.html
+  name: RectI
+  nameWithType: RectI
+  fullName: Beryl.Math.RectI
 - uid: Beryl.Math.Vector2
   commentId: T:Beryl.Math.Vector2
   parent: Beryl.Math
@@ -79,6 +88,13 @@ references:
   name: Vector3
   nameWithType: Vector3
   fullName: Beryl.Math.Vector3
+- uid: Beryl.Math.Vector3I
+  commentId: T:Beryl.Math.Vector3I
+  parent: Beryl.Math
+  href: Beryl.Math.Vector3I.html
+  name: Vector3I
+  nameWithType: Vector3I
+  fullName: Beryl.Math.Vector3I
 - uid: Beryl.Math.Vector4
   commentId: T:Beryl.Math.Vector4
   parent: Beryl.Math

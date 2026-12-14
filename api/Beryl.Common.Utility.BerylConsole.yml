@@ -7,6 +7,7 @@ items:
   children:
   - Beryl.Common.Utility.BerylConsole.Exception(System.Exception,System.ReadOnlySpan{System.Char},System.ReadOnlySpan{System.Char})
   - Beryl.Common.Utility.BerylConsole.Log(System.ReadOnlySpan{System.Char},System.ReadOnlySpan{System.Char})
+  - Beryl.Common.Utility.BerylConsole.Logged
   - Beryl.Common.Utility.BerylConsole.StackLog(System.ReadOnlySpan{System.Char},System.ConsoleColor,System.IO.TextWriter)
   - Beryl.Common.Utility.BerylConsole.Warning(System.ReadOnlySpan{System.Char},System.ReadOnlySpan{System.Char},System.ReadOnlySpan{System.Char})
   langs:
@@ -39,6 +40,29 @@ items:
   - System.Object.MemberwiseClone
   - System.Object.ReferenceEquals(System.Object,System.Object)
   - System.Object.ToString
+- uid: Beryl.Common.Utility.BerylConsole.Logged
+  commentId: E:Beryl.Common.Utility.BerylConsole.Logged
+  id: Logged
+  parent: Beryl.Common.Utility.BerylConsole
+  langs:
+  - csharp
+  - vb
+  name: Logged
+  nameWithType: BerylConsole.Logged
+  fullName: Beryl.Common.Utility.BerylConsole.Logged
+  type: Event
+  source:
+    id: Logged
+    path: E:\Beryl\Documentation\src\Beryl.Common\Utility\BerylConsole.cs
+    startLine: 18
+  assemblies:
+  - Beryl.Common
+  namespace: Beryl.Common.Utility
+  syntax:
+    content: public static event Action<ReadOnlySpan<char>, ConsoleColor>? Logged
+    return:
+      type: System.Action{System.ReadOnlySpan{System.Char},System.ConsoleColor}
+    content.vb: Public Shared Event Logged As Action(Of ReadOnlySpan(Of Char), ConsoleColor)
 - uid: Beryl.Common.Utility.BerylConsole.StackLog(System.ReadOnlySpan{System.Char},System.ConsoleColor,System.IO.TextWriter)
   commentId: M:Beryl.Common.Utility.BerylConsole.StackLog(System.ReadOnlySpan{System.Char},System.ConsoleColor,System.IO.TextWriter)
   id: StackLog(System.ReadOnlySpan{System.Char},System.ConsoleColor,System.IO.TextWriter)
@@ -53,7 +77,7 @@ items:
   source:
     id: StackLog
     path: E:\Beryl\Documentation\src\Beryl.Common\Utility\BerylConsole.cs
-    startLine: 50
+    startLine: 52
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common.Utility
@@ -91,7 +115,7 @@ items:
   source:
     id: Exception
     path: E:\Beryl\Documentation\src\Beryl.Common\Utility\BerylConsole.cs
-    startLine: 59
+    startLine: 63
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common.Utility
@@ -126,7 +150,7 @@ items:
   source:
     id: Log
     path: E:\Beryl\Documentation\src\Beryl.Common\Utility\BerylConsole.cs
-    startLine: 68
+    startLine: 72
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common.Utility
@@ -159,7 +183,7 @@ items:
   source:
     id: Warning
     path: E:\Beryl\Documentation\src\Beryl.Common\Utility\BerylConsole.cs
-    startLine: 77
+    startLine: 81
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common.Utility
@@ -455,6 +479,101 @@ references:
   name: System
   nameWithType: System
   fullName: System
+- uid: System.Action{System.ReadOnlySpan{System.Char},System.ConsoleColor}
+  commentId: T:System.Action{System.ReadOnlySpan{System.Char},System.ConsoleColor}
+  parent: System
+  definition: System.Action`2
+  href: https://learn.microsoft.com/dotnet/api/system.action-2
+  name: Action<ReadOnlySpan<char>, ConsoleColor>
+  nameWithType: Action<ReadOnlySpan<char>, ConsoleColor>
+  fullName: System.Action<System.ReadOnlySpan<char>, System.ConsoleColor>
+  nameWithType.vb: Action(Of ReadOnlySpan(Of Char), ConsoleColor)
+  fullName.vb: System.Action(Of System.ReadOnlySpan(Of Char), System.ConsoleColor)
+  name.vb: Action(Of ReadOnlySpan(Of Char), ConsoleColor)
+  spec.csharp:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-2
+  - name: <
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: <
+  - uid: System.Char
+    name: char
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.char
+  - name: '>'
+  - name: ','
+  - name: " "
+  - uid: System.ConsoleColor
+    name: ConsoleColor
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.consolecolor
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Char
+    name: Char
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.char
+  - name: )
+  - name: ','
+  - name: " "
+  - uid: System.ConsoleColor
+    name: ConsoleColor
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.consolecolor
+  - name: )
+- uid: System.Action`2
+  commentId: T:System.Action`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.action-2
+  name: Action<T1, T2>
+  nameWithType: Action<T1, T2>
+  fullName: System.Action<T1, T2>
+  nameWithType.vb: Action(Of T1, T2)
+  fullName.vb: System.Action(Of T1, T2)
+  name.vb: Action(Of T1, T2)
+  spec.csharp:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-2
+  - name: <
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: )
 - uid: System.ReadOnlySpan`1
   commentId: T:System.ReadOnlySpan`1
   isExternal: true

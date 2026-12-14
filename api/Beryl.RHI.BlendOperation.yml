@@ -1,0 +1,169 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.RHI.BlendOperation
+  commentId: T:Beryl.RHI.BlendOperation
+  id: BlendOperation
+  parent: Beryl.RHI
+  children:
+  - Beryl.RHI.BlendOperation.Add
+  - Beryl.RHI.BlendOperation.Max
+  - Beryl.RHI.BlendOperation.Min
+  - Beryl.RHI.BlendOperation.ReverseSubtract
+  - Beryl.RHI.BlendOperation.Subtract
+  langs:
+  - csharp
+  - vb
+  name: BlendOperation
+  nameWithType: BlendOperation
+  fullName: Beryl.RHI.BlendOperation
+  type: Enum
+  source:
+    id: BlendOperation
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendOperation.cs
+    startLine: 5
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: public enum BlendOperation
+    content.vb: Public Enum BlendOperation
+- uid: Beryl.RHI.BlendOperation.Add
+  commentId: F:Beryl.RHI.BlendOperation.Add
+  id: Add
+  parent: Beryl.RHI.BlendOperation
+  langs:
+  - csharp
+  - vb
+  name: Add
+  nameWithType: BlendOperation.Add
+  fullName: Beryl.RHI.BlendOperation.Add
+  type: Field
+  source:
+    id: Add
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendOperation.cs
+    startLine: 7
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Add = 0
+    return:
+      type: Beryl.RHI.BlendOperation
+- uid: Beryl.RHI.BlendOperation.Subtract
+  commentId: F:Beryl.RHI.BlendOperation.Subtract
+  id: Subtract
+  parent: Beryl.RHI.BlendOperation
+  langs:
+  - csharp
+  - vb
+  name: Subtract
+  nameWithType: BlendOperation.Subtract
+  fullName: Beryl.RHI.BlendOperation.Subtract
+  type: Field
+  source:
+    id: Subtract
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendOperation.cs
+    startLine: 8
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Subtract = 1
+    return:
+      type: Beryl.RHI.BlendOperation
+- uid: Beryl.RHI.BlendOperation.ReverseSubtract
+  commentId: F:Beryl.RHI.BlendOperation.ReverseSubtract
+  id: ReverseSubtract
+  parent: Beryl.RHI.BlendOperation
+  langs:
+  - csharp
+  - vb
+  name: ReverseSubtract
+  nameWithType: BlendOperation.ReverseSubtract
+  fullName: Beryl.RHI.BlendOperation.ReverseSubtract
+  type: Field
+  source:
+    id: ReverseSubtract
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendOperation.cs
+    startLine: 9
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: ReverseSubtract = 2
+    return:
+      type: Beryl.RHI.BlendOperation
+- uid: Beryl.RHI.BlendOperation.Min
+  commentId: F:Beryl.RHI.BlendOperation.Min
+  id: Min
+  parent: Beryl.RHI.BlendOperation
+  langs:
+  - csharp
+  - vb
+  name: Min
+  nameWithType: BlendOperation.Min
+  fullName: Beryl.RHI.BlendOperation.Min
+  type: Field
+  source:
+    id: Min
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendOperation.cs
+    startLine: 10
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Min = 3
+    return:
+      type: Beryl.RHI.BlendOperation
+- uid: Beryl.RHI.BlendOperation.Max
+  commentId: F:Beryl.RHI.BlendOperation.Max
+  id: Max
+  parent: Beryl.RHI.BlendOperation
+  langs:
+  - csharp
+  - vb
+  name: Max
+  nameWithType: BlendOperation.Max
+  fullName: Beryl.RHI.BlendOperation.Max
+  type: Field
+  source:
+    id: Max
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendOperation.cs
+    startLine: 11
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Max = 4
+    return:
+      type: Beryl.RHI.BlendOperation
+references:
+- uid: Beryl.RHI
+  commentId: N:Beryl.RHI
+  href: Beryl.html
+  name: Beryl.RHI
+  nameWithType: Beryl.RHI
+  fullName: Beryl.RHI
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+- uid: Beryl.RHI.BlendOperation
+  commentId: T:Beryl.RHI.BlendOperation
+  parent: Beryl.RHI
+  href: Beryl.RHI.BlendOperation.html
+  name: BlendOperation
+  nameWithType: BlendOperation
+  fullName: Beryl.RHI.BlendOperation

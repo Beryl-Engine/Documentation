@@ -7,6 +7,8 @@ items:
   children:
   - Beryl.RHI.Resources.BufferUsage.Dynamic
   - Beryl.RHI.Resources.BufferUsage.IndexBuffer
+  - Beryl.RHI.Resources.BufferUsage.Readback
+  - Beryl.RHI.Resources.BufferUsage.StorageBuffer
   - Beryl.RHI.Resources.BufferUsage.UniformBuffer
   - Beryl.RHI.Resources.BufferUsage.VertexBuffer
   langs:
@@ -19,7 +21,7 @@ items:
   source:
     id: BufferUsage
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 62
+    startLine: 67
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -52,7 +54,7 @@ items:
   source:
     id: VertexBuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 65
+    startLine: 70
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -74,7 +76,7 @@ items:
   source:
     id: IndexBuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 66
+    startLine: 71
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -96,12 +98,34 @@ items:
   source:
     id: UniformBuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 67
+    startLine: 72
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
   syntax:
     content: UniformBuffer = 4
+    return:
+      type: Beryl.RHI.Resources.BufferUsage
+- uid: Beryl.RHI.Resources.BufferUsage.StorageBuffer
+  commentId: F:Beryl.RHI.Resources.BufferUsage.StorageBuffer
+  id: StorageBuffer
+  parent: Beryl.RHI.Resources.BufferUsage
+  langs:
+  - csharp
+  - vb
+  name: StorageBuffer
+  nameWithType: BufferUsage.StorageBuffer
+  fullName: Beryl.RHI.Resources.BufferUsage.StorageBuffer
+  type: Field
+  source:
+    id: StorageBuffer
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
+    startLine: 73
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: StorageBuffer = 8
     return:
       type: Beryl.RHI.Resources.BufferUsage
 - uid: Beryl.RHI.Resources.BufferUsage.Dynamic
@@ -118,12 +142,34 @@ items:
   source:
     id: Dynamic
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 68
+    startLine: 74
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
   syntax:
-    content: Dynamic = 8
+    content: Dynamic = 16
+    return:
+      type: Beryl.RHI.Resources.BufferUsage
+- uid: Beryl.RHI.Resources.BufferUsage.Readback
+  commentId: F:Beryl.RHI.Resources.BufferUsage.Readback
+  id: Readback
+  parent: Beryl.RHI.Resources.BufferUsage
+  langs:
+  - csharp
+  - vb
+  name: Readback
+  nameWithType: BufferUsage.Readback
+  fullName: Beryl.RHI.Resources.BufferUsage.Readback
+  type: Field
+  source:
+    id: Readback
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
+    startLine: 75
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: Readback = 32
     return:
       type: Beryl.RHI.Resources.BufferUsage
 references:

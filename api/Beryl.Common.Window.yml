@@ -6,6 +6,7 @@ items:
   parent: Beryl.Common
   children:
   - Beryl.Common.Window.#ctor
+  - Beryl.Common.Window.Close
   - Beryl.Common.Window.FramesPerSecond
   - Beryl.Common.Window.InternalWindow
   - Beryl.Common.Window.Position
@@ -190,7 +191,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.Common\Window.cs
-    startLine: 30
+    startLine: 38
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -217,7 +218,7 @@ items:
   source:
     id: Run
     path: E:\Beryl\Documentation\src\Beryl.Common\Window.cs
-    startLine: 43
+    startLine: 51
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -227,6 +228,30 @@ items:
     content: public void Run()
     content.vb: Public Sub Run()
   overload: Beryl.Common.Window.Run*
+- uid: Beryl.Common.Window.Close
+  commentId: M:Beryl.Common.Window.Close
+  id: Close
+  parent: Beryl.Common.Window
+  langs:
+  - csharp
+  - vb
+  name: Close()
+  nameWithType: Window.Close()
+  fullName: Beryl.Common.Window.Close()
+  type: Method
+  source:
+    id: Close
+    path: E:\Beryl\Documentation\src\Beryl.Common\Window.cs
+    startLine: 54
+  assemblies:
+  - Beryl.Common
+  namespace: Beryl.Common
+  summary: Shuts the window down.
+  example: []
+  syntax:
+    content: public void Close()
+    content.vb: Public Sub Close()
+  overload: Beryl.Common.Window.Close*
 references:
 - uid: Beryl.Common
   commentId: N:Beryl.Common
@@ -627,3 +652,9 @@ references:
   name: Run
   nameWithType: Window.Run
   fullName: Beryl.Common.Window.Run
+- uid: Beryl.Common.Window.Close*
+  commentId: Overload:Beryl.Common.Window.Close
+  href: Beryl.Common.Window.html#Beryl_Common_Window_Close
+  name: Close
+  nameWithType: Window.Close
+  fullName: Beryl.Common.Window.Close

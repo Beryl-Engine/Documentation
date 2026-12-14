@@ -19,7 +19,7 @@ items:
   source:
     id: ResourceDescriptor
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 147
+    startLine: 223
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -48,7 +48,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 147
+    startLine: 223
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -78,7 +78,7 @@ items:
   source:
     id: Layout
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 149
+    startLine: 225
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -101,7 +101,7 @@ items:
   source:
     id: BoundResources
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 150
+    startLine: 226
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -124,7 +124,7 @@ items:
   source:
     id: GetHashCode
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 153
+    startLine: 229
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources

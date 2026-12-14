@@ -1,0 +1,464 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Styles.StyleRule
+  commentId: T:Beryl.GUI.Styles.StyleRule
+  id: StyleRule
+  parent: Beryl.GUI.Styles
+  children:
+  - Beryl.GUI.Styles.StyleRule.#ctor(System.String,Beryl.GUI.Styles.Style)
+  - Beryl.GUI.Styles.StyleRule.Declarations
+  - Beryl.GUI.Styles.StyleRule.Selector
+  langs:
+  - csharp
+  - vb
+  name: StyleRule
+  nameWithType: StyleRule
+  fullName: Beryl.GUI.Styles.StyleRule
+  type: Struct
+  source:
+    id: StyleRule
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\StyleSheet.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: 'public record struct StyleRule : IEquatable<StyleRule>'
+    content.vb: Public Structure StyleRule Implements IEquatable(Of StyleRule)
+  implements:
+  - System.IEquatable{Beryl.GUI.Styles.StyleRule}
+  inheritedMembers:
+  - System.ValueType.Equals(System.Object)
+  - System.ValueType.GetHashCode
+  - System.ValueType.ToString
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: Beryl.GUI.Styles.StyleRule.#ctor(System.String,Beryl.GUI.Styles.Style)
+  commentId: M:Beryl.GUI.Styles.StyleRule.#ctor(System.String,Beryl.GUI.Styles.Style)
+  id: '#ctor(System.String,Beryl.GUI.Styles.Style)'
+  parent: Beryl.GUI.Styles.StyleRule
+  langs:
+  - csharp
+  - vb
+  name: StyleRule(string, Style)
+  nameWithType: StyleRule.StyleRule(string, Style)
+  fullName: Beryl.GUI.Styles.StyleRule.StyleRule(string, Beryl.GUI.Styles.Style)
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\StyleSheet.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public StyleRule(string Selector, Style Declarations)
+    parameters:
+    - id: Selector
+      type: System.String
+    - id: Declarations
+      type: Beryl.GUI.Styles.Style
+    content.vb: Public Sub New(Selector As String, Declarations As Style)
+  overload: Beryl.GUI.Styles.StyleRule.#ctor*
+  nameWithType.vb: StyleRule.New(String, Style)
+  fullName.vb: Beryl.GUI.Styles.StyleRule.New(String, Beryl.GUI.Styles.Style)
+  name.vb: New(String, Style)
+- uid: Beryl.GUI.Styles.StyleRule.Selector
+  commentId: P:Beryl.GUI.Styles.StyleRule.Selector
+  id: Selector
+  parent: Beryl.GUI.Styles.StyleRule
+  langs:
+  - csharp
+  - vb
+  name: Selector
+  nameWithType: StyleRule.Selector
+  fullName: Beryl.GUI.Styles.StyleRule.Selector
+  type: Property
+  source:
+    id: Selector
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\StyleSheet.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public string Selector { readonly get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Selector As String
+  overload: Beryl.GUI.Styles.StyleRule.Selector*
+- uid: Beryl.GUI.Styles.StyleRule.Declarations
+  commentId: P:Beryl.GUI.Styles.StyleRule.Declarations
+  id: Declarations
+  parent: Beryl.GUI.Styles.StyleRule
+  langs:
+  - csharp
+  - vb
+  name: Declarations
+  nameWithType: StyleRule.Declarations
+  fullName: Beryl.GUI.Styles.StyleRule.Declarations
+  type: Property
+  source:
+    id: Declarations
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\StyleSheet.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public Style Declarations { readonly get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Styles.Style
+    content.vb: Public Property Declarations As Style
+  overload: Beryl.GUI.Styles.StyleRule.Declarations*
+references:
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+- uid: System.IEquatable{Beryl.GUI.Styles.StyleRule}
+  commentId: T:System.IEquatable{Beryl.GUI.Styles.StyleRule}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<StyleRule>
+  nameWithType: IEquatable<StyleRule>
+  fullName: System.IEquatable<Beryl.GUI.Styles.StyleRule>
+  nameWithType.vb: IEquatable(Of StyleRule)
+  fullName.vb: System.IEquatable(Of Beryl.GUI.Styles.StyleRule)
+  name.vb: IEquatable(Of StyleRule)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: Beryl.GUI.Styles.StyleRule
+    name: StyleRule
+    href: Beryl.GUI.Styles.StyleRule.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Beryl.GUI.Styles.StyleRule
+    name: StyleRule
+    href: Beryl.GUI.Styles.StyleRule.html
+  - name: )
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Beryl.GUI.Styles.StyleRule.#ctor*
+  commentId: Overload:Beryl.GUI.Styles.StyleRule.#ctor
+  href: Beryl.GUI.Styles.StyleRule.html#Beryl_GUI_Styles_StyleRule__ctor_System_String_Beryl_GUI_Styles_Style_
+  name: StyleRule
+  nameWithType: StyleRule.StyleRule
+  fullName: Beryl.GUI.Styles.StyleRule.StyleRule
+  nameWithType.vb: StyleRule.New
+  fullName.vb: Beryl.GUI.Styles.StyleRule.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Beryl.GUI.Styles.Style
+  commentId: T:Beryl.GUI.Styles.Style
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Style.html
+  name: Style
+  nameWithType: Style
+  fullName: Beryl.GUI.Styles.Style
+- uid: Beryl.GUI.Styles.StyleRule.Selector*
+  commentId: Overload:Beryl.GUI.Styles.StyleRule.Selector
+  href: Beryl.GUI.Styles.StyleRule.html#Beryl_GUI_Styles_StyleRule_Selector
+  name: Selector
+  nameWithType: StyleRule.Selector
+  fullName: Beryl.GUI.Styles.StyleRule.Selector
+- uid: Beryl.GUI.Styles.StyleRule.Declarations*
+  commentId: Overload:Beryl.GUI.Styles.StyleRule.Declarations
+  href: Beryl.GUI.Styles.StyleRule.html#Beryl_GUI_Styles_StyleRule_Declarations
+  name: Declarations
+  nameWithType: StyleRule.Declarations
+  fullName: Beryl.GUI.Styles.StyleRule.Declarations

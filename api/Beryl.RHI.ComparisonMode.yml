@@ -1,0 +1,240 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.RHI.ComparisonMode
+  commentId: T:Beryl.RHI.ComparisonMode
+  id: ComparisonMode
+  parent: Beryl.RHI
+  children:
+  - Beryl.RHI.ComparisonMode.Always
+  - Beryl.RHI.ComparisonMode.Equal
+  - Beryl.RHI.ComparisonMode.Greater
+  - Beryl.RHI.ComparisonMode.GreaterOrEqual
+  - Beryl.RHI.ComparisonMode.Less
+  - Beryl.RHI.ComparisonMode.LessOrEqual
+  - Beryl.RHI.ComparisonMode.Never
+  - Beryl.RHI.ComparisonMode.NotEqual
+  langs:
+  - csharp
+  - vb
+  name: ComparisonMode
+  nameWithType: ComparisonMode
+  fullName: Beryl.RHI.ComparisonMode
+  type: Enum
+  source:
+    id: ComparisonMode
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 8
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  summary: Stencil comparison mode
+  example: []
+  syntax:
+    content: public enum ComparisonMode
+    content.vb: Public Enum ComparisonMode
+- uid: Beryl.RHI.ComparisonMode.Never
+  commentId: F:Beryl.RHI.ComparisonMode.Never
+  id: Never
+  parent: Beryl.RHI.ComparisonMode
+  langs:
+  - csharp
+  - vb
+  name: Never
+  nameWithType: ComparisonMode.Never
+  fullName: Beryl.RHI.ComparisonMode.Never
+  type: Field
+  source:
+    id: Never
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 10
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Never = 0
+    return:
+      type: Beryl.RHI.ComparisonMode
+- uid: Beryl.RHI.ComparisonMode.Always
+  commentId: F:Beryl.RHI.ComparisonMode.Always
+  id: Always
+  parent: Beryl.RHI.ComparisonMode
+  langs:
+  - csharp
+  - vb
+  name: Always
+  nameWithType: ComparisonMode.Always
+  fullName: Beryl.RHI.ComparisonMode.Always
+  type: Field
+  source:
+    id: Always
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 11
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Always = 1
+    return:
+      type: Beryl.RHI.ComparisonMode
+- uid: Beryl.RHI.ComparisonMode.Less
+  commentId: F:Beryl.RHI.ComparisonMode.Less
+  id: Less
+  parent: Beryl.RHI.ComparisonMode
+  langs:
+  - csharp
+  - vb
+  name: Less
+  nameWithType: ComparisonMode.Less
+  fullName: Beryl.RHI.ComparisonMode.Less
+  type: Field
+  source:
+    id: Less
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 12
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Less = 2
+    return:
+      type: Beryl.RHI.ComparisonMode
+- uid: Beryl.RHI.ComparisonMode.Equal
+  commentId: F:Beryl.RHI.ComparisonMode.Equal
+  id: Equal
+  parent: Beryl.RHI.ComparisonMode
+  langs:
+  - csharp
+  - vb
+  name: Equal
+  nameWithType: ComparisonMode.Equal
+  fullName: Beryl.RHI.ComparisonMode.Equal
+  type: Field
+  source:
+    id: Equal
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 13
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Equal = 3
+    return:
+      type: Beryl.RHI.ComparisonMode
+- uid: Beryl.RHI.ComparisonMode.LessOrEqual
+  commentId: F:Beryl.RHI.ComparisonMode.LessOrEqual
+  id: LessOrEqual
+  parent: Beryl.RHI.ComparisonMode
+  langs:
+  - csharp
+  - vb
+  name: LessOrEqual
+  nameWithType: ComparisonMode.LessOrEqual
+  fullName: Beryl.RHI.ComparisonMode.LessOrEqual
+  type: Field
+  source:
+    id: LessOrEqual
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 14
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: LessOrEqual = 4
+    return:
+      type: Beryl.RHI.ComparisonMode
+- uid: Beryl.RHI.ComparisonMode.Greater
+  commentId: F:Beryl.RHI.ComparisonMode.Greater
+  id: Greater
+  parent: Beryl.RHI.ComparisonMode
+  langs:
+  - csharp
+  - vb
+  name: Greater
+  nameWithType: ComparisonMode.Greater
+  fullName: Beryl.RHI.ComparisonMode.Greater
+  type: Field
+  source:
+    id: Greater
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 15
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Greater = 5
+    return:
+      type: Beryl.RHI.ComparisonMode
+- uid: Beryl.RHI.ComparisonMode.NotEqual
+  commentId: F:Beryl.RHI.ComparisonMode.NotEqual
+  id: NotEqual
+  parent: Beryl.RHI.ComparisonMode
+  langs:
+  - csharp
+  - vb
+  name: NotEqual
+  nameWithType: ComparisonMode.NotEqual
+  fullName: Beryl.RHI.ComparisonMode.NotEqual
+  type: Field
+  source:
+    id: NotEqual
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 16
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: NotEqual = 6
+    return:
+      type: Beryl.RHI.ComparisonMode
+- uid: Beryl.RHI.ComparisonMode.GreaterOrEqual
+  commentId: F:Beryl.RHI.ComparisonMode.GreaterOrEqual
+  id: GreaterOrEqual
+  parent: Beryl.RHI.ComparisonMode
+  langs:
+  - csharp
+  - vb
+  name: GreaterOrEqual
+  nameWithType: ComparisonMode.GreaterOrEqual
+  fullName: Beryl.RHI.ComparisonMode.GreaterOrEqual
+  type: Field
+  source:
+    id: GreaterOrEqual
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ComparisonMode.cs
+    startLine: 17
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: GreaterOrEqual = 7
+    return:
+      type: Beryl.RHI.ComparisonMode
+references:
+- uid: Beryl.RHI
+  commentId: N:Beryl.RHI
+  href: Beryl.html
+  name: Beryl.RHI
+  nameWithType: Beryl.RHI
+  fullName: Beryl.RHI
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+- uid: Beryl.RHI.ComparisonMode
+  commentId: T:Beryl.RHI.ComparisonMode
+  parent: Beryl.RHI
+  href: Beryl.RHI.ComparisonMode.html
+  name: ComparisonMode
+  nameWithType: ComparisonMode
+  fullName: Beryl.RHI.ComparisonMode

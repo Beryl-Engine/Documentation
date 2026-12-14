@@ -42,9 +42,9 @@ items:
   - Beryl.Math.Matrix4x4.M44
   - Beryl.Math.Matrix4x4.Transform(Beryl.Math.Vector3)
   - Beryl.Math.Matrix4x4.Transpose
-  - Beryl.Math.Matrix4x4.op_Explicit(Beryl.Math.Matrix4x4)~System.Numerics.Matrix4x4
-  - Beryl.Math.Matrix4x4.op_Explicit(System.Numerics.Matrix4x4)~Beryl.Math.Matrix4x4
-  - Beryl.Math.Matrix4x4.op_Multiply(Beryl.Math.Matrix4x4,Beryl.Math.Matrix4x4)
+  - Beryl.Math.Matrix4x4.op_Explicit(Beryl.Math.Matrix4x4@)~System.Numerics.Matrix4x4
+  - Beryl.Math.Matrix4x4.op_Explicit(System.Numerics.Matrix4x4@)~Beryl.Math.Matrix4x4
+  - Beryl.Math.Matrix4x4.op_Multiply(Beryl.Math.Matrix4x4@,Beryl.Math.Matrix4x4@)
   langs:
   - csharp
   - vb
@@ -55,11 +55,12 @@ items:
   source:
     id: Matrix4x4
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 11
+    startLine: 18
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   summary: Represents a four-dimensional matrix.
+  remarks: This type utilizes SIMD.
   example: []
   syntax:
     content: 'public struct Matrix4x4 : IEquatable<Matrix4x4>'
@@ -85,7 +86,7 @@ items:
   source:
     id: M11
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 14
+    startLine: 21
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -110,7 +111,7 @@ items:
   source:
     id: M12
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 15
+    startLine: 22
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -135,7 +136,7 @@ items:
   source:
     id: M13
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 16
+    startLine: 23
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -160,7 +161,7 @@ items:
   source:
     id: M14
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 17
+    startLine: 24
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -185,7 +186,7 @@ items:
   source:
     id: M21
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 19
+    startLine: 26
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -210,7 +211,7 @@ items:
   source:
     id: M22
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 20
+    startLine: 27
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -235,7 +236,7 @@ items:
   source:
     id: M23
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 21
+    startLine: 28
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -260,7 +261,7 @@ items:
   source:
     id: M24
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 22
+    startLine: 29
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -285,7 +286,7 @@ items:
   source:
     id: M31
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 24
+    startLine: 31
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -310,7 +311,7 @@ items:
   source:
     id: M32
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 25
+    startLine: 32
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -335,7 +336,7 @@ items:
   source:
     id: M33
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 26
+    startLine: 33
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -360,7 +361,7 @@ items:
   source:
     id: M34
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 27
+    startLine: 34
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -385,7 +386,7 @@ items:
   source:
     id: M41
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 29
+    startLine: 36
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -410,7 +411,7 @@ items:
   source:
     id: M42
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 30
+    startLine: 37
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -435,7 +436,7 @@ items:
   source:
     id: M43
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 31
+    startLine: 38
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -460,7 +461,7 @@ items:
   source:
     id: M44
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 32
+    startLine: 39
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -471,6 +472,33 @@ items:
       type: System.Single
     content.vb: Public Property M44 As Single
   overload: Beryl.Math.Matrix4x4.M44*
+- uid: Beryl.Math.Matrix4x4.IsIdentity
+  commentId: P:Beryl.Math.Matrix4x4.IsIdentity
+  id: IsIdentity
+  parent: Beryl.Math.Matrix4x4
+  langs:
+  - csharp
+  - vb
+  name: IsIdentity
+  nameWithType: Matrix4x4.IsIdentity
+  fullName: Beryl.Math.Matrix4x4.IsIdentity
+  type: Property
+  source:
+    id: IsIdentity
+    path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
+    startLine: 43
+  assemblies:
+  - Beryl.Math
+  namespace: Beryl.Math
+  summary: Returns whether this matrix is the identity matrix.
+  example: []
+  syntax:
+    content: public readonly bool IsIdentity { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property IsIdentity As Boolean
+  overload: Beryl.Math.Matrix4x4.IsIdentity*
 - uid: Beryl.Math.Matrix4x4.#ctor(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)
   commentId: M:Beryl.Math.Matrix4x4.#ctor(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)
   id: '#ctor(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)'
@@ -485,7 +513,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 36
+    startLine: 51
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -545,7 +573,7 @@ items:
   source:
     id: Identity
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 61
+    startLine: 73
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -558,33 +586,6 @@ items:
       type: Beryl.Math.Matrix4x4
     content.vb: Public Shared ReadOnly Property Identity As Matrix4x4
   overload: Beryl.Math.Matrix4x4.Identity*
-- uid: Beryl.Math.Matrix4x4.IsIdentity
-  commentId: P:Beryl.Math.Matrix4x4.IsIdentity
-  id: IsIdentity
-  parent: Beryl.Math.Matrix4x4
-  langs:
-  - csharp
-  - vb
-  name: IsIdentity
-  nameWithType: Matrix4x4.IsIdentity
-  fullName: Beryl.Math.Matrix4x4.IsIdentity
-  type: Property
-  source:
-    id: IsIdentity
-    path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 67
-  assemblies:
-  - Beryl.Math
-  namespace: Beryl.Math
-  summary: Returns whether this matrix is the identity matrix.
-  example: []
-  syntax:
-    content: public bool IsIdentity { get; }
-    parameters: []
-    return:
-      type: System.Boolean
-    content.vb: Public ReadOnly Property IsIdentity As Boolean
-  overload: Beryl.Math.Matrix4x4.IsIdentity*
 - uid: Beryl.Math.Matrix4x4.CreateTRS(Beryl.Math.Vector3,Beryl.Math.Quaternion,Beryl.Math.Vector3)
   commentId: M:Beryl.Math.Matrix4x4.CreateTRS(Beryl.Math.Vector3,Beryl.Math.Quaternion,Beryl.Math.Vector3)
   id: CreateTRS(Beryl.Math.Vector3,Beryl.Math.Quaternion,Beryl.Math.Vector3)
@@ -599,7 +600,7 @@ items:
   source:
     id: CreateTRS
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 77
+    startLine: 81
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -632,7 +633,7 @@ items:
   source:
     id: CreateTranslation
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 86
+    startLine: 88
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -661,7 +662,7 @@ items:
   source:
     id: CreateTranslation
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 94
+    startLine: 96
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -697,7 +698,7 @@ items:
   source:
     id: CreateScale
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 102
+    startLine: 104
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -726,7 +727,7 @@ items:
   source:
     id: CreateScale
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 110
+    startLine: 112
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -762,7 +763,7 @@ items:
   source:
     id: CreateRotationX
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 118
+    startLine: 120
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -794,7 +795,7 @@ items:
   source:
     id: CreateRotationY
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 132
+    startLine: 134
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -826,7 +827,7 @@ items:
   source:
     id: CreateRotationZ
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 146
+    startLine: 148
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -858,7 +859,7 @@ items:
   source:
     id: CreateFromEuler
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 160
+    startLine: 162
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -887,7 +888,7 @@ items:
   source:
     id: CreateFromQuaternion
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 169
+    startLine: 171
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -916,7 +917,7 @@ items:
   source:
     id: LookAt
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 190
+    startLine: 193
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -949,14 +950,14 @@ items:
   source:
     id: Transpose
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 212
+    startLine: 215
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   summary: Returns the transposed version of this matrix.
   example: []
   syntax:
-    content: public Matrix4x4 Transpose()
+    content: public readonly Matrix4x4 Transpose()
     return:
       type: Beryl.Math.Matrix4x4
     content.vb: Public Function Transpose() As Matrix4x4
@@ -975,14 +976,14 @@ items:
   source:
     id: Determinant
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 220
+    startLine: 231
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   summary: Returns the determinant of this matrix.
   example: []
   syntax:
-    content: public float Determinant()
+    content: public readonly float Determinant()
     return:
       type: System.Single
     content.vb: Public Function Determinant() As Single
@@ -1001,14 +1002,14 @@ items:
   source:
     id: Invert
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 230
+    startLine: 246
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   summary: Returns the inverse of this matrix if invertible, otherwise the identity matrix.
   example: []
   syntax:
-    content: public Matrix4x4 Invert()
+    content: public readonly Matrix4x4 Invert()
     return:
       type: Beryl.Math.Matrix4x4
     content.vb: Public Function Invert() As Matrix4x4
@@ -1027,14 +1028,14 @@ items:
   source:
     id: Transform
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 238
+    startLine: 255
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   summary: Transforms a <xref href="Beryl.Math.Vector3" data-throw-if-not-resolved="false"></xref> by this matrix.
   example: []
   syntax:
-    content: public Vector3 Transform(Vector3 v)
+    content: public readonly Vector3 Transform(Vector3 v)
     parameters:
     - id: v
       type: Beryl.Math.Vector3
@@ -1056,14 +1057,14 @@ items:
   source:
     id: Equals
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 245
+    startLine: 262
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   summary: Indicates whether this instance and a specified object are equal.
   example: []
   syntax:
-    content: public override bool Equals(object? obj)
+    content: public override readonly bool Equals(object? obj)
     parameters:
     - id: obj
       type: System.Object
@@ -1097,14 +1098,14 @@ items:
   source:
     id: Equals
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 248
+    startLine: 265
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   summary: Indicates whether the current object is equal to another object of the same type.
   example: []
   syntax:
-    content: public bool Equals(Matrix4x4 other)
+    content: public readonly bool Equals(Matrix4x4 other)
     parameters:
     - id: other
       type: Beryl.Math.Matrix4x4
@@ -1130,40 +1131,40 @@ items:
   source:
     id: GetHashCode
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 254
+    startLine: 268
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   summary: Returns the hash code for this instance.
   example: []
   syntax:
-    content: public override int GetHashCode()
+    content: public override readonly int GetHashCode()
     return:
       type: System.Int32
       description: A 32-bit signed integer that is the hash code for this instance.
     content.vb: Public Overrides Function GetHashCode() As Integer
   overridden: System.ValueType.GetHashCode
   overload: Beryl.Math.Matrix4x4.GetHashCode*
-- uid: Beryl.Math.Matrix4x4.op_Multiply(Beryl.Math.Matrix4x4,Beryl.Math.Matrix4x4)
-  commentId: M:Beryl.Math.Matrix4x4.op_Multiply(Beryl.Math.Matrix4x4,Beryl.Math.Matrix4x4)
-  id: op_Multiply(Beryl.Math.Matrix4x4,Beryl.Math.Matrix4x4)
+- uid: Beryl.Math.Matrix4x4.op_Multiply(Beryl.Math.Matrix4x4@,Beryl.Math.Matrix4x4@)
+  commentId: M:Beryl.Math.Matrix4x4.op_Multiply(Beryl.Math.Matrix4x4@,Beryl.Math.Matrix4x4@)
+  id: op_Multiply(Beryl.Math.Matrix4x4@,Beryl.Math.Matrix4x4@)
   parent: Beryl.Math.Matrix4x4
   langs:
   - csharp
   - vb
-  name: operator *(Matrix4x4, Matrix4x4)
-  nameWithType: Matrix4x4.operator *(Matrix4x4, Matrix4x4)
-  fullName: Beryl.Math.Matrix4x4.operator *(Beryl.Math.Matrix4x4, Beryl.Math.Matrix4x4)
+  name: operator *(in Matrix4x4, in Matrix4x4)
+  nameWithType: Matrix4x4.operator *(in Matrix4x4, in Matrix4x4)
+  fullName: Beryl.Math.Matrix4x4.operator *(in Beryl.Math.Matrix4x4, in Beryl.Math.Matrix4x4)
   type: Operator
   source:
     id: op_Multiply
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 282
+    startLine: 300
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   syntax:
-    content: public static Matrix4x4 operator *(Matrix4x4 a, Matrix4x4 b)
+    content: public static Matrix4x4 operator *(in Matrix4x4 a, in Matrix4x4 b)
     parameters:
     - id: a
       type: Beryl.Math.Matrix4x4
@@ -1176,26 +1177,26 @@ items:
   nameWithType.vb: Matrix4x4.*(Matrix4x4, Matrix4x4)
   fullName.vb: Beryl.Math.Matrix4x4.*(Beryl.Math.Matrix4x4, Beryl.Math.Matrix4x4)
   name.vb: '*(Matrix4x4, Matrix4x4)'
-- uid: Beryl.Math.Matrix4x4.op_Explicit(Beryl.Math.Matrix4x4)~System.Numerics.Matrix4x4
-  commentId: M:Beryl.Math.Matrix4x4.op_Explicit(Beryl.Math.Matrix4x4)~System.Numerics.Matrix4x4
-  id: op_Explicit(Beryl.Math.Matrix4x4)~System.Numerics.Matrix4x4
+- uid: Beryl.Math.Matrix4x4.op_Explicit(Beryl.Math.Matrix4x4@)~System.Numerics.Matrix4x4
+  commentId: M:Beryl.Math.Matrix4x4.op_Explicit(Beryl.Math.Matrix4x4@)~System.Numerics.Matrix4x4
+  id: op_Explicit(Beryl.Math.Matrix4x4@)~System.Numerics.Matrix4x4
   parent: Beryl.Math.Matrix4x4
   langs:
   - csharp
   - vb
-  name: explicit operator Matrix4x4(Matrix4x4)
-  nameWithType: Matrix4x4.explicit operator Matrix4x4(Matrix4x4)
-  fullName: Beryl.Math.Matrix4x4.explicit operator System.Numerics.Matrix4x4(Beryl.Math.Matrix4x4)
+  name: explicit operator Matrix4x4(in Matrix4x4)
+  nameWithType: Matrix4x4.explicit operator Matrix4x4(in Matrix4x4)
+  fullName: Beryl.Math.Matrix4x4.explicit operator System.Numerics.Matrix4x4(in Beryl.Math.Matrix4x4)
   type: Operator
   source:
     id: op_Explicit
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 311
+    startLine: 306
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   syntax:
-    content: public static explicit operator Matrix4x4(Matrix4x4 m)
+    content: public static explicit operator Matrix4x4(in Matrix4x4 m)
     parameters:
     - id: m
       type: Beryl.Math.Matrix4x4
@@ -1206,26 +1207,26 @@ items:
   nameWithType.vb: Matrix4x4.CType(Matrix4x4)
   fullName.vb: Beryl.Math.Matrix4x4.CType(Beryl.Math.Matrix4x4)
   name.vb: CType(Matrix4x4)
-- uid: Beryl.Math.Matrix4x4.op_Explicit(System.Numerics.Matrix4x4)~Beryl.Math.Matrix4x4
-  commentId: M:Beryl.Math.Matrix4x4.op_Explicit(System.Numerics.Matrix4x4)~Beryl.Math.Matrix4x4
-  id: op_Explicit(System.Numerics.Matrix4x4)~Beryl.Math.Matrix4x4
+- uid: Beryl.Math.Matrix4x4.op_Explicit(System.Numerics.Matrix4x4@)~Beryl.Math.Matrix4x4
+  commentId: M:Beryl.Math.Matrix4x4.op_Explicit(System.Numerics.Matrix4x4@)~Beryl.Math.Matrix4x4
+  id: op_Explicit(System.Numerics.Matrix4x4@)~Beryl.Math.Matrix4x4
   parent: Beryl.Math.Matrix4x4
   langs:
   - csharp
   - vb
-  name: explicit operator Matrix4x4(Matrix4x4)
-  nameWithType: Matrix4x4.explicit operator Matrix4x4(Matrix4x4)
-  fullName: Beryl.Math.Matrix4x4.explicit operator Beryl.Math.Matrix4x4(System.Numerics.Matrix4x4)
+  name: explicit operator Matrix4x4(in Matrix4x4)
+  nameWithType: Matrix4x4.explicit operator Matrix4x4(in Matrix4x4)
+  fullName: Beryl.Math.Matrix4x4.explicit operator Beryl.Math.Matrix4x4(in System.Numerics.Matrix4x4)
   type: Operator
   source:
     id: op_Explicit
     path: E:\Beryl\Documentation\src\Beryl.Math\Matrices\Matrix4x4.cs
-    startLine: 319
+    startLine: 307
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
   syntax:
-    content: public static explicit operator Matrix4x4(Matrix4x4 m)
+    content: public static explicit operator Matrix4x4(in Matrix4x4 m)
     parameters:
     - id: m
       type: System.Numerics.Matrix4x4
@@ -1589,6 +1590,23 @@ references:
   name: M44
   nameWithType: Matrix4x4.M44
   fullName: Beryl.Math.Matrix4x4.M44
+- uid: Beryl.Math.Matrix4x4.IsIdentity*
+  commentId: Overload:Beryl.Math.Matrix4x4.IsIdentity
+  href: Beryl.Math.Matrix4x4.html#Beryl_Math_Matrix4x4_IsIdentity
+  name: IsIdentity
+  nameWithType: Matrix4x4.IsIdentity
+  fullName: Beryl.Math.Matrix4x4.IsIdentity
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
 - uid: Beryl.Math.Matrix4x4
   commentId: T:Beryl.Math.Matrix4x4
   parent: Beryl.Math
@@ -1617,23 +1635,6 @@ references:
   name: Identity
   nameWithType: Matrix4x4.Identity
   fullName: Beryl.Math.Matrix4x4.Identity
-- uid: Beryl.Math.Matrix4x4.IsIdentity*
-  commentId: Overload:Beryl.Math.Matrix4x4.IsIdentity
-  href: Beryl.Math.Matrix4x4.html#Beryl_Math_Matrix4x4_IsIdentity
-  name: IsIdentity
-  nameWithType: Matrix4x4.IsIdentity
-  fullName: Beryl.Math.Matrix4x4.IsIdentity
-- uid: System.Boolean
-  commentId: T:System.Boolean
-  parent: System
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.boolean
-  name: bool
-  nameWithType: bool
-  fullName: bool
-  nameWithType.vb: Boolean
-  fullName.vb: Boolean
-  name.vb: Boolean
 - uid: Beryl.Math.Matrix4x4.CreateTRS*
   commentId: Overload:Beryl.Math.Matrix4x4.CreateTRS
   href: Beryl.Math.Matrix4x4.html#Beryl_Math_Matrix4x4_CreateTRS_Beryl_Math_Vector3_Beryl_Math_Quaternion_Beryl_Math_Vector3_
@@ -1861,7 +1862,7 @@ references:
   name.vb: Integer
 - uid: Beryl.Math.Matrix4x4.op_Multiply*
   commentId: Overload:Beryl.Math.Matrix4x4.op_Multiply
-  href: Beryl.Math.Matrix4x4.html#Beryl_Math_Matrix4x4_op_Multiply_Beryl_Math_Matrix4x4_Beryl_Math_Matrix4x4_
+  href: Beryl.Math.Matrix4x4.html#Beryl_Math_Matrix4x4_op_Multiply_Beryl_Math_Matrix4x4__Beryl_Math_Matrix4x4__
   name: operator *
   nameWithType: Matrix4x4.operator *
   fullName: Beryl.Math.Matrix4x4.operator *
@@ -1873,7 +1874,7 @@ references:
   - name: " "
   - uid: Beryl.Math.Matrix4x4.op_Multiply*
     name: '*'
-    href: Beryl.Math.Matrix4x4.html#Beryl_Math_Matrix4x4_op_Multiply_Beryl_Math_Matrix4x4_Beryl_Math_Matrix4x4_
+    href: Beryl.Math.Matrix4x4.html#Beryl_Math_Matrix4x4_op_Multiply_Beryl_Math_Matrix4x4__Beryl_Math_Matrix4x4__
 - uid: Beryl.Math.Matrix4x4.op_Explicit*
   commentId: Overload:Beryl.Math.Matrix4x4.op_Explicit
   name: explicit operator

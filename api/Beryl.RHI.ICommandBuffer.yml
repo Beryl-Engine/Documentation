@@ -9,8 +9,11 @@ items:
   - Beryl.RHI.ICommandBuffer.ClearColor(Beryl.Math.Color)
   - Beryl.RHI.ICommandBuffer.ClearDepth(System.Single)
   - Beryl.RHI.ICommandBuffer.CurrentFramebuffer
+  - Beryl.RHI.ICommandBuffer.Dispatch(System.UInt32,System.UInt32,System.UInt32)
   - Beryl.RHI.ICommandBuffer.DrawIndexed(System.UInt32)
   - Beryl.RHI.ICommandBuffer.End
+  - Beryl.RHI.ICommandBuffer.SetComputePipeline(Beryl.RHI.Resources.IComputePipeline)
+  - Beryl.RHI.ICommandBuffer.SetComputeResourceSet(System.UInt32,Beryl.RHI.Resources.IResourceSet)
   - Beryl.RHI.ICommandBuffer.SetFrameBuffer(Beryl.RHI.Resources.IFramebuffer)
   - Beryl.RHI.ICommandBuffer.SetGraphicsResourceSet(System.UInt32,Beryl.RHI.Resources.IResourceSet)
   - Beryl.RHI.ICommandBuffer.SetIndexBuffer(Beryl.RHI.Resources.IBuffer)
@@ -167,6 +170,33 @@ items:
       type: Beryl.RHI.Resources.IPipeline
     content.vb: Sub SetPipeline(pipeline As IPipeline)
   overload: Beryl.RHI.ICommandBuffer.SetPipeline*
+- uid: Beryl.RHI.ICommandBuffer.SetComputePipeline(Beryl.RHI.Resources.IComputePipeline)
+  commentId: M:Beryl.RHI.ICommandBuffer.SetComputePipeline(Beryl.RHI.Resources.IComputePipeline)
+  id: SetComputePipeline(Beryl.RHI.Resources.IComputePipeline)
+  parent: Beryl.RHI.ICommandBuffer
+  langs:
+  - csharp
+  - vb
+  name: SetComputePipeline(IComputePipeline)
+  nameWithType: ICommandBuffer.SetComputePipeline(IComputePipeline)
+  fullName: Beryl.RHI.ICommandBuffer.SetComputePipeline(Beryl.RHI.Resources.IComputePipeline)
+  type: Method
+  source:
+    id: SetComputePipeline
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
+    startLine: 34
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  summary: Sets the active compute pipeline.
+  example: []
+  syntax:
+    content: void SetComputePipeline(IComputePipeline pipeline)
+    parameters:
+    - id: pipeline
+      type: Beryl.RHI.Resources.IComputePipeline
+    content.vb: Sub SetComputePipeline(pipeline As IComputePipeline)
+  overload: Beryl.RHI.ICommandBuffer.SetComputePipeline*
 - uid: Beryl.RHI.ICommandBuffer.SetVertexBuffer(System.UInt32,Beryl.RHI.Resources.IBuffer)
   commentId: M:Beryl.RHI.ICommandBuffer.SetVertexBuffer(System.UInt32,Beryl.RHI.Resources.IBuffer)
   id: SetVertexBuffer(System.UInt32,Beryl.RHI.Resources.IBuffer)
@@ -181,7 +211,7 @@ items:
   source:
     id: SetVertexBuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
-    startLine: 34
+    startLine: 37
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -213,7 +243,7 @@ items:
   source:
     id: SetIndexBuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
-    startLine: 37
+    startLine: 40
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -240,7 +270,7 @@ items:
   source:
     id: SetGraphicsResourceSet
     path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
-    startLine: 40
+    startLine: 43
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -258,6 +288,38 @@ items:
   nameWithType.vb: ICommandBuffer.SetGraphicsResourceSet(UInteger, IResourceSet)
   fullName.vb: Beryl.RHI.ICommandBuffer.SetGraphicsResourceSet(UInteger, Beryl.RHI.Resources.IResourceSet)
   name.vb: SetGraphicsResourceSet(UInteger, IResourceSet)
+- uid: Beryl.RHI.ICommandBuffer.SetComputeResourceSet(System.UInt32,Beryl.RHI.Resources.IResourceSet)
+  commentId: M:Beryl.RHI.ICommandBuffer.SetComputeResourceSet(System.UInt32,Beryl.RHI.Resources.IResourceSet)
+  id: SetComputeResourceSet(System.UInt32,Beryl.RHI.Resources.IResourceSet)
+  parent: Beryl.RHI.ICommandBuffer
+  langs:
+  - csharp
+  - vb
+  name: SetComputeResourceSet(uint, IResourceSet)
+  nameWithType: ICommandBuffer.SetComputeResourceSet(uint, IResourceSet)
+  fullName: Beryl.RHI.ICommandBuffer.SetComputeResourceSet(uint, Beryl.RHI.Resources.IResourceSet)
+  type: Method
+  source:
+    id: SetComputeResourceSet
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
+    startLine: 46
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  summary: Binds a compute resource set to the given slot.
+  example: []
+  syntax:
+    content: void SetComputeResourceSet(uint slot, IResourceSet resourceSet)
+    parameters:
+    - id: slot
+      type: System.UInt32
+    - id: resourceSet
+      type: Beryl.RHI.Resources.IResourceSet
+    content.vb: Sub SetComputeResourceSet(slot As UInteger, resourceSet As IResourceSet)
+  overload: Beryl.RHI.ICommandBuffer.SetComputeResourceSet*
+  nameWithType.vb: ICommandBuffer.SetComputeResourceSet(UInteger, IResourceSet)
+  fullName.vb: Beryl.RHI.ICommandBuffer.SetComputeResourceSet(UInteger, Beryl.RHI.Resources.IResourceSet)
+  name.vb: SetComputeResourceSet(UInteger, IResourceSet)
 - uid: Beryl.RHI.ICommandBuffer.UpdateBuffer(Beryl.RHI.Resources.IBuffer,System.UInt32,System.ReadOnlySpan{System.Byte})
   commentId: M:Beryl.RHI.ICommandBuffer.UpdateBuffer(Beryl.RHI.Resources.IBuffer,System.UInt32,System.ReadOnlySpan{System.Byte})
   id: UpdateBuffer(Beryl.RHI.Resources.IBuffer,System.UInt32,System.ReadOnlySpan{System.Byte})
@@ -272,7 +334,7 @@ items:
   source:
     id: UpdateBuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
-    startLine: 45
+    startLine: 51
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -306,7 +368,7 @@ items:
   source:
     id: DrawIndexed
     path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
-    startLine: 50
+    startLine: 56
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -322,6 +384,40 @@ items:
   nameWithType.vb: ICommandBuffer.DrawIndexed(UInteger)
   fullName.vb: Beryl.RHI.ICommandBuffer.DrawIndexed(UInteger)
   name.vb: DrawIndexed(UInteger)
+- uid: Beryl.RHI.ICommandBuffer.Dispatch(System.UInt32,System.UInt32,System.UInt32)
+  commentId: M:Beryl.RHI.ICommandBuffer.Dispatch(System.UInt32,System.UInt32,System.UInt32)
+  id: Dispatch(System.UInt32,System.UInt32,System.UInt32)
+  parent: Beryl.RHI.ICommandBuffer
+  langs:
+  - csharp
+  - vb
+  name: Dispatch(uint, uint, uint)
+  nameWithType: ICommandBuffer.Dispatch(uint, uint, uint)
+  fullName: Beryl.RHI.ICommandBuffer.Dispatch(uint, uint, uint)
+  type: Method
+  source:
+    id: Dispatch
+    path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
+    startLine: 61
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  summary: Dispatches a compute job.
+  example: []
+  syntax:
+    content: void Dispatch(uint x, uint y, uint z)
+    parameters:
+    - id: x
+      type: System.UInt32
+    - id: y
+      type: System.UInt32
+    - id: z
+      type: System.UInt32
+    content.vb: Sub Dispatch(x As UInteger, y As UInteger, z As UInteger)
+  overload: Beryl.RHI.ICommandBuffer.Dispatch*
+  nameWithType.vb: ICommandBuffer.Dispatch(UInteger, UInteger, UInteger)
+  fullName.vb: Beryl.RHI.ICommandBuffer.Dispatch(UInteger, UInteger, UInteger)
+  name.vb: Dispatch(UInteger, UInteger, UInteger)
 - uid: Beryl.RHI.ICommandBuffer.ClearDepth(System.Single)
   commentId: M:Beryl.RHI.ICommandBuffer.ClearDepth(System.Single)
   id: ClearDepth(System.Single)
@@ -336,7 +432,7 @@ items:
   source:
     id: ClearDepth
     path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
-    startLine: 55
+    startLine: 66
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -366,7 +462,7 @@ items:
   source:
     id: ClearColor
     path: E:\Beryl\Documentation\src\Beryl.RHI\ICommandBuffer.cs
-    startLine: 58
+    startLine: 69
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -513,6 +609,19 @@ references:
   name: IPipeline
   nameWithType: IPipeline
   fullName: Beryl.RHI.Resources.IPipeline
+- uid: Beryl.RHI.ICommandBuffer.SetComputePipeline*
+  commentId: Overload:Beryl.RHI.ICommandBuffer.SetComputePipeline
+  href: Beryl.RHI.ICommandBuffer.html#Beryl_RHI_ICommandBuffer_SetComputePipeline_Beryl_RHI_Resources_IComputePipeline_
+  name: SetComputePipeline
+  nameWithType: ICommandBuffer.SetComputePipeline
+  fullName: Beryl.RHI.ICommandBuffer.SetComputePipeline
+- uid: Beryl.RHI.Resources.IComputePipeline
+  commentId: T:Beryl.RHI.Resources.IComputePipeline
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.IComputePipeline.html
+  name: IComputePipeline
+  nameWithType: IComputePipeline
+  fullName: Beryl.RHI.Resources.IComputePipeline
 - uid: Beryl.RHI.ICommandBuffer.SetVertexBuffer*
   commentId: Overload:Beryl.RHI.ICommandBuffer.SetVertexBuffer
   href: Beryl.RHI.ICommandBuffer.html#Beryl_RHI_ICommandBuffer_SetVertexBuffer_System_UInt32_Beryl_RHI_Resources_IBuffer_
@@ -556,6 +665,12 @@ references:
   name: IResourceSet
   nameWithType: IResourceSet
   fullName: Beryl.RHI.Resources.IResourceSet
+- uid: Beryl.RHI.ICommandBuffer.SetComputeResourceSet*
+  commentId: Overload:Beryl.RHI.ICommandBuffer.SetComputeResourceSet
+  href: Beryl.RHI.ICommandBuffer.html#Beryl_RHI_ICommandBuffer_SetComputeResourceSet_System_UInt32_Beryl_RHI_Resources_IResourceSet_
+  name: SetComputeResourceSet
+  nameWithType: ICommandBuffer.SetComputeResourceSet
+  fullName: Beryl.RHI.ICommandBuffer.SetComputeResourceSet
 - uid: Beryl.RHI.ICommandBuffer.UpdateBuffer*
   commentId: Overload:Beryl.RHI.ICommandBuffer.UpdateBuffer
   href: Beryl.RHI.ICommandBuffer.html#Beryl_RHI_ICommandBuffer_UpdateBuffer_Beryl_RHI_Resources_IBuffer_System_UInt32_System_ReadOnlySpan_System_Byte__
@@ -631,6 +746,12 @@ references:
   name: DrawIndexed
   nameWithType: ICommandBuffer.DrawIndexed
   fullName: Beryl.RHI.ICommandBuffer.DrawIndexed
+- uid: Beryl.RHI.ICommandBuffer.Dispatch*
+  commentId: Overload:Beryl.RHI.ICommandBuffer.Dispatch
+  href: Beryl.RHI.ICommandBuffer.html#Beryl_RHI_ICommandBuffer_Dispatch_System_UInt32_System_UInt32_System_UInt32_
+  name: Dispatch
+  nameWithType: ICommandBuffer.Dispatch
+  fullName: Beryl.RHI.ICommandBuffer.Dispatch
 - uid: Beryl.RHI.ICommandBuffer.ClearDepth*
   commentId: Overload:Beryl.RHI.ICommandBuffer.ClearDepth
   href: Beryl.RHI.ICommandBuffer.html#Beryl_RHI_ICommandBuffer_ClearDepth_System_Single_

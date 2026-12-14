@@ -5,7 +5,8 @@ items:
   id: Application
   parent: Beryl.Common
   children:
-  - Beryl.Common.Application.Initialize(Beryl.Common.Resources.IResourceProvider)
+  - Beryl.Common.Application.Info
+  - Beryl.Common.Application.Initialize(Beryl.Common.Resources.ProjectInfo,Beryl.Common.Resources.IResourceProvider)
   - Beryl.Common.Application.OnExit
   - Beryl.Common.Application.OnRender
   - Beryl.Common.Application.OnResize
@@ -23,7 +24,7 @@ items:
   source:
     id: Application
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 12
+    startLine: 13
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -56,7 +57,7 @@ items:
   source:
     id: OnStart
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 15
+    startLine: 16
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -81,7 +82,7 @@ items:
   source:
     id: OnExit
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 18
+    startLine: 19
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -106,7 +107,7 @@ items:
   source:
     id: OnUpdate
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 21
+    startLine: 22
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -131,7 +132,7 @@ items:
   source:
     id: OnRender
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 24
+    startLine: 25
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -156,7 +157,7 @@ items:
   source:
     id: OnResize
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 27
+    startLine: 28
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -167,6 +168,33 @@ items:
     return:
       type: System.Action{Beryl.Math.Vector2}
     content.vb: Public Shared Event OnResize As Action(Of Vector2)
+- uid: Beryl.Common.Application.Info
+  commentId: P:Beryl.Common.Application.Info
+  id: Info
+  parent: Beryl.Common.Application
+  langs:
+  - csharp
+  - vb
+  name: Info
+  nameWithType: Application.Info
+  fullName: Beryl.Common.Application.Info
+  type: Property
+  source:
+    id: Info
+    path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
+    startLine: 31
+  assemblies:
+  - Beryl.Common
+  namespace: Beryl.Common
+  summary: Information and settings for the application.
+  example: []
+  syntax:
+    content: public static ProjectInfo Info { get; }
+    parameters: []
+    return:
+      type: Beryl.Common.Resources.ProjectInfo
+    content.vb: Public Shared Property Info As ProjectInfo
+  overload: Beryl.Common.Application.Info*
 - uid: Beryl.Common.Application.ResourceProvider
   commentId: P:Beryl.Common.Application.ResourceProvider
   id: ResourceProvider
@@ -181,7 +209,7 @@ items:
   source:
     id: ResourceProvider
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 30
+    startLine: 34
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -208,7 +236,7 @@ items:
   source:
     id: Window
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 33
+    startLine: 37
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
@@ -221,34 +249,36 @@ items:
       type: Beryl.Common.Window
     content.vb: Public Shared Property Window As Window
   overload: Beryl.Common.Application.Window*
-- uid: Beryl.Common.Application.Initialize(Beryl.Common.Resources.IResourceProvider)
-  commentId: M:Beryl.Common.Application.Initialize(Beryl.Common.Resources.IResourceProvider)
-  id: Initialize(Beryl.Common.Resources.IResourceProvider)
+- uid: Beryl.Common.Application.Initialize(Beryl.Common.Resources.ProjectInfo,Beryl.Common.Resources.IResourceProvider)
+  commentId: M:Beryl.Common.Application.Initialize(Beryl.Common.Resources.ProjectInfo,Beryl.Common.Resources.IResourceProvider)
+  id: Initialize(Beryl.Common.Resources.ProjectInfo,Beryl.Common.Resources.IResourceProvider)
   parent: Beryl.Common.Application
   langs:
   - csharp
   - vb
-  name: Initialize(IResourceProvider?)
-  nameWithType: Application.Initialize(IResourceProvider?)
-  fullName: Beryl.Common.Application.Initialize(Beryl.Common.Resources.IResourceProvider?)
+  name: Initialize(ProjectInfo?, IResourceProvider?)
+  nameWithType: Application.Initialize(ProjectInfo?, IResourceProvider?)
+  fullName: Beryl.Common.Application.Initialize(Beryl.Common.Resources.ProjectInfo?, Beryl.Common.Resources.IResourceProvider?)
   type: Method
   source:
     id: Initialize
     path: E:\Beryl\Documentation\src\Beryl.Common\Application.cs
-    startLine: 35
+    startLine: 39
   assemblies:
   - Beryl.Common
   namespace: Beryl.Common
   syntax:
-    content: public static void Initialize(IResourceProvider? resourceProvider = null)
+    content: public static void Initialize(ProjectInfo? projectInfo = null, IResourceProvider? resourceProvider = null)
     parameters:
+    - id: projectInfo
+      type: Beryl.Common.Resources.ProjectInfo
     - id: resourceProvider
       type: Beryl.Common.Resources.IResourceProvider
-    content.vb: Public Shared Sub Initialize(resourceProvider As IResourceProvider = Nothing)
+    content.vb: Public Shared Sub Initialize(projectInfo As ProjectInfo = Nothing, resourceProvider As IResourceProvider = Nothing)
   overload: Beryl.Common.Application.Initialize*
-  nameWithType.vb: Application.Initialize(IResourceProvider)
-  fullName.vb: Beryl.Common.Application.Initialize(Beryl.Common.Resources.IResourceProvider)
-  name.vb: Initialize(IResourceProvider)
+  nameWithType.vb: Application.Initialize(ProjectInfo, IResourceProvider)
+  fullName.vb: Beryl.Common.Application.Initialize(Beryl.Common.Resources.ProjectInfo, Beryl.Common.Resources.IResourceProvider)
+  name.vb: Initialize(ProjectInfo, IResourceProvider)
 references:
 - uid: Beryl.Common
   commentId: N:Beryl.Common
@@ -578,19 +608,19 @@ references:
   - name: " "
   - name: T
   - name: )
-- uid: Beryl.Common.Application.ResourceProvider*
-  commentId: Overload:Beryl.Common.Application.ResourceProvider
-  href: Beryl.Common.Application.html#Beryl_Common_Application_ResourceProvider
-  name: ResourceProvider
-  nameWithType: Application.ResourceProvider
-  fullName: Beryl.Common.Application.ResourceProvider
-- uid: Beryl.Common.Resources.IResourceProvider
-  commentId: T:Beryl.Common.Resources.IResourceProvider
+- uid: Beryl.Common.Application.Info*
+  commentId: Overload:Beryl.Common.Application.Info
+  href: Beryl.Common.Application.html#Beryl_Common_Application_Info
+  name: Info
+  nameWithType: Application.Info
+  fullName: Beryl.Common.Application.Info
+- uid: Beryl.Common.Resources.ProjectInfo
+  commentId: T:Beryl.Common.Resources.ProjectInfo
   parent: Beryl.Common.Resources
-  href: Beryl.Common.Resources.IResourceProvider.html
-  name: IResourceProvider
-  nameWithType: IResourceProvider
-  fullName: Beryl.Common.Resources.IResourceProvider
+  href: Beryl.Common.Resources.ProjectInfo.html
+  name: ProjectInfo
+  nameWithType: ProjectInfo
+  fullName: Beryl.Common.Resources.ProjectInfo
 - uid: Beryl.Common.Resources
   commentId: N:Beryl.Common.Resources
   href: Beryl.html
@@ -621,6 +651,19 @@ references:
   - uid: Beryl.Common.Resources
     name: Resources
     href: Beryl.Common.Resources.html
+- uid: Beryl.Common.Application.ResourceProvider*
+  commentId: Overload:Beryl.Common.Application.ResourceProvider
+  href: Beryl.Common.Application.html#Beryl_Common_Application_ResourceProvider
+  name: ResourceProvider
+  nameWithType: Application.ResourceProvider
+  fullName: Beryl.Common.Application.ResourceProvider
+- uid: Beryl.Common.Resources.IResourceProvider
+  commentId: T:Beryl.Common.Resources.IResourceProvider
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.IResourceProvider.html
+  name: IResourceProvider
+  nameWithType: IResourceProvider
+  fullName: Beryl.Common.Resources.IResourceProvider
 - uid: Beryl.Common.Application.Window*
   commentId: Overload:Beryl.Common.Application.Window
   href: Beryl.Common.Application.html#Beryl_Common_Application_Window
@@ -636,7 +679,7 @@ references:
   fullName: Beryl.Common.Window
 - uid: Beryl.Common.Application.Initialize*
   commentId: Overload:Beryl.Common.Application.Initialize
-  href: Beryl.Common.Application.html#Beryl_Common_Application_Initialize_Beryl_Common_Resources_IResourceProvider_
+  href: Beryl.Common.Application.html#Beryl_Common_Application_Initialize_Beryl_Common_Resources_ProjectInfo_Beryl_Common_Resources_IResourceProvider_
   name: Initialize
   nameWithType: Application.Initialize
   fullName: Beryl.Common.Application.Initialize

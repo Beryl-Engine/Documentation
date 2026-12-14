@@ -6,12 +6,15 @@ items:
   parent: Beryl.Math
   children:
   - Beryl.Math.Vector2.#ctor(System.Single,System.Single)
+  - Beryl.Math.Vector2.Clamp(Beryl.Math.Vector2,Beryl.Math.Vector2,Beryl.Math.Vector2)
   - Beryl.Math.Vector2.Dot(Beryl.Math.Vector2)
   - Beryl.Math.Vector2.Dot(Beryl.Math.Vector2,Beryl.Math.Vector2)
   - Beryl.Math.Vector2.Equals(Beryl.Math.Vector2)
   - Beryl.Math.Vector2.Equals(System.Object)
   - Beryl.Math.Vector2.GetHashCode
   - Beryl.Math.Vector2.Length
+  - Beryl.Math.Vector2.Max(Beryl.Math.Vector2,Beryl.Math.Vector2)
+  - Beryl.Math.Vector2.Min(Beryl.Math.Vector2,Beryl.Math.Vector2)
   - Beryl.Math.Vector2.Normalize
   - Beryl.Math.Vector2.Normalize(Beryl.Math.Vector2)
   - Beryl.Math.Vector2.One
@@ -366,6 +369,104 @@ items:
       type: Beryl.Math.Vector2
     content.vb: Public Shared Function Normalize(v As Vector2) As Vector2
   overload: Beryl.Math.Vector2.Normalize*
+- uid: Beryl.Math.Vector2.Min(Beryl.Math.Vector2,Beryl.Math.Vector2)
+  commentId: M:Beryl.Math.Vector2.Min(Beryl.Math.Vector2,Beryl.Math.Vector2)
+  id: Min(Beryl.Math.Vector2,Beryl.Math.Vector2)
+  parent: Beryl.Math.Vector2
+  langs:
+  - csharp
+  - vb
+  name: Min(Vector2, Vector2)
+  nameWithType: Vector2.Min(Vector2, Vector2)
+  fullName: Beryl.Math.Vector2.Min(Beryl.Math.Vector2, Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: Min
+    path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
+    startLine: 49
+  assemblies:
+  - Beryl.Math
+  namespace: Beryl.Math
+  summary: Returns a vector containing the component-wise minimum of the two vectors.
+  remarks: This calls into <xref href="Beryl.Math.Mathematics.Min%60%601(%60%600%2c%60%600)" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public static Vector2 Min(Vector2 a, Vector2 b)
+    parameters:
+    - id: a
+      type: Beryl.Math.Vector2
+    - id: b
+      type: Beryl.Math.Vector2
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Shared Function Min(a As Vector2, b As Vector2) As Vector2
+  overload: Beryl.Math.Vector2.Min*
+- uid: Beryl.Math.Vector2.Max(Beryl.Math.Vector2,Beryl.Math.Vector2)
+  commentId: M:Beryl.Math.Vector2.Max(Beryl.Math.Vector2,Beryl.Math.Vector2)
+  id: Max(Beryl.Math.Vector2,Beryl.Math.Vector2)
+  parent: Beryl.Math.Vector2
+  langs:
+  - csharp
+  - vb
+  name: Max(Vector2, Vector2)
+  nameWithType: Vector2.Max(Vector2, Vector2)
+  fullName: Beryl.Math.Vector2.Max(Beryl.Math.Vector2, Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: Max
+    path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
+    startLine: 53
+  assemblies:
+  - Beryl.Math
+  namespace: Beryl.Math
+  summary: Returns a vector containing the component-wise maximum of the two vectors.
+  remarks: This calls into <xref href="Beryl.Math.Mathematics.Max%60%601(%60%600%2c%60%600)" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public static Vector2 Max(Vector2 a, Vector2 b)
+    parameters:
+    - id: a
+      type: Beryl.Math.Vector2
+    - id: b
+      type: Beryl.Math.Vector2
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Shared Function Max(a As Vector2, b As Vector2) As Vector2
+  overload: Beryl.Math.Vector2.Max*
+- uid: Beryl.Math.Vector2.Clamp(Beryl.Math.Vector2,Beryl.Math.Vector2,Beryl.Math.Vector2)
+  commentId: M:Beryl.Math.Vector2.Clamp(Beryl.Math.Vector2,Beryl.Math.Vector2,Beryl.Math.Vector2)
+  id: Clamp(Beryl.Math.Vector2,Beryl.Math.Vector2,Beryl.Math.Vector2)
+  parent: Beryl.Math.Vector2
+  langs:
+  - csharp
+  - vb
+  name: Clamp(Vector2, Vector2, Vector2)
+  nameWithType: Vector2.Clamp(Vector2, Vector2, Vector2)
+  fullName: Beryl.Math.Vector2.Clamp(Beryl.Math.Vector2, Beryl.Math.Vector2, Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: Clamp
+    path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
+    startLine: 57
+  assemblies:
+  - Beryl.Math
+  namespace: Beryl.Math
+  summary: Restricts each component to the inclusive range defined by the minimum and maximum vectors.
+  remarks: This calls into <xref href="Beryl.Math.Mathematics.Clamp%60%601(%60%600%2c%60%600%2c%60%600)" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public static Vector2 Clamp(Vector2 value, Vector2 min, Vector2 max)
+    parameters:
+    - id: value
+      type: Beryl.Math.Vector2
+    - id: min
+      type: Beryl.Math.Vector2
+    - id: max
+      type: Beryl.Math.Vector2
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Shared Function Clamp(value As Vector2, min As Vector2, max As Vector2) As Vector2
+  overload: Beryl.Math.Vector2.Clamp*
 - uid: Beryl.Math.Vector2.Rotate(Beryl.Math.Vector2,System.Single)
   commentId: M:Beryl.Math.Vector2.Rotate(Beryl.Math.Vector2,System.Single)
   id: Rotate(Beryl.Math.Vector2,System.Single)
@@ -380,7 +481,7 @@ items:
   source:
     id: Rotate
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 48
+    startLine: 60
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -414,7 +515,7 @@ items:
   source:
     id: Dot
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 59
+    startLine: 71
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -443,7 +544,7 @@ items:
   source:
     id: Normalize
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 62
+    startLine: 74
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -469,7 +570,7 @@ items:
   source:
     id: Equals
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 65
+    startLine: 77
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -504,7 +605,7 @@ items:
   source:
     id: Equals
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 74
+    startLine: 86
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -535,7 +636,7 @@ items:
   source:
     id: GetHashCode
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 77
+    startLine: 89
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -563,7 +664,7 @@ items:
   source:
     id: ToString
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 80
+    startLine: 92
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -591,7 +692,7 @@ items:
   source:
     id: op_Implicit
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 84
+    startLine: 96
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -621,7 +722,7 @@ items:
   source:
     id: op_Implicit
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 85
+    startLine: 97
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -651,7 +752,7 @@ items:
   source:
     id: op_Addition
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 90
+    startLine: 102
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -683,7 +784,7 @@ items:
   source:
     id: op_Subtraction
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 93
+    startLine: 104
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -715,7 +816,7 @@ items:
   source:
     id: op_UnaryNegation
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 96
+    startLine: 106
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -745,7 +846,7 @@ items:
   source:
     id: op_Multiply
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 99
+    startLine: 108
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -777,7 +878,7 @@ items:
   source:
     id: op_Multiply
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 102
+    startLine: 110
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -809,7 +910,7 @@ items:
   source:
     id: op_Division
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 105
+    startLine: 112
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -841,7 +942,7 @@ items:
   source:
     id: op_Equality
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 108
+    startLine: 114
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -873,7 +974,7 @@ items:
   source:
     id: op_Inequality
     path: E:\Beryl\Documentation\src\Beryl.Math\Vectors\Vector2.cs
-    startLine: 111
+    startLine: 116
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -1194,6 +1295,141 @@ references:
   name: Normalize
   nameWithType: Vector2.Normalize
   fullName: Beryl.Math.Vector2.Normalize
+- uid: Beryl.Math.Mathematics.Min``1(``0,``0)
+  commentId: M:Beryl.Math.Mathematics.Min``1(``0,``0)
+  href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Min__1___0___0_
+  name: Min<T>(T, T)
+  nameWithType: Mathematics.Min<T>(T, T)
+  fullName: Beryl.Math.Mathematics.Min<T>(T, T)
+  nameWithType.vb: Mathematics.Min(Of T)(T, T)
+  fullName.vb: Beryl.Math.Mathematics.Min(Of T)(T, T)
+  name.vb: Min(Of T)(T, T)
+  spec.csharp:
+  - uid: Beryl.Math.Mathematics.Min``1(``0,``0)
+    name: Min
+    href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Min__1___0___0_
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: Beryl.Math.Mathematics.Min``1(``0,``0)
+    name: Min
+    href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Min__1___0___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+- uid: Beryl.Math.Vector2.Min*
+  commentId: Overload:Beryl.Math.Vector2.Min
+  href: Beryl.Math.Vector2.html#Beryl_Math_Vector2_Min_Beryl_Math_Vector2_Beryl_Math_Vector2_
+  name: Min
+  nameWithType: Vector2.Min
+  fullName: Beryl.Math.Vector2.Min
+- uid: Beryl.Math.Mathematics.Max``1(``0,``0)
+  commentId: M:Beryl.Math.Mathematics.Max``1(``0,``0)
+  href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Max__1___0___0_
+  name: Max<T>(T, T)
+  nameWithType: Mathematics.Max<T>(T, T)
+  fullName: Beryl.Math.Mathematics.Max<T>(T, T)
+  nameWithType.vb: Mathematics.Max(Of T)(T, T)
+  fullName.vb: Beryl.Math.Mathematics.Max(Of T)(T, T)
+  name.vb: Max(Of T)(T, T)
+  spec.csharp:
+  - uid: Beryl.Math.Mathematics.Max``1(``0,``0)
+    name: Max
+    href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Max__1___0___0_
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: Beryl.Math.Mathematics.Max``1(``0,``0)
+    name: Max
+    href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Max__1___0___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+- uid: Beryl.Math.Vector2.Max*
+  commentId: Overload:Beryl.Math.Vector2.Max
+  href: Beryl.Math.Vector2.html#Beryl_Math_Vector2_Max_Beryl_Math_Vector2_Beryl_Math_Vector2_
+  name: Max
+  nameWithType: Vector2.Max
+  fullName: Beryl.Math.Vector2.Max
+- uid: Beryl.Math.Mathematics.Clamp``1(``0,``0,``0)
+  commentId: M:Beryl.Math.Mathematics.Clamp``1(``0,``0,``0)
+  href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Clamp__1___0___0___0_
+  name: Clamp<T>(T, T, T)
+  nameWithType: Mathematics.Clamp<T>(T, T, T)
+  fullName: Beryl.Math.Mathematics.Clamp<T>(T, T, T)
+  nameWithType.vb: Mathematics.Clamp(Of T)(T, T, T)
+  fullName.vb: Beryl.Math.Mathematics.Clamp(Of T)(T, T, T)
+  name.vb: Clamp(Of T)(T, T, T)
+  spec.csharp:
+  - uid: Beryl.Math.Mathematics.Clamp``1(``0,``0,``0)
+    name: Clamp
+    href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Clamp__1___0___0___0_
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+  spec.vb:
+  - uid: Beryl.Math.Mathematics.Clamp``1(``0,``0,``0)
+    name: Clamp
+    href: Beryl.Math.Mathematics.html#Beryl_Math_Mathematics_Clamp__1___0___0___0_
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - name: T
+  - name: ','
+  - name: " "
+  - name: T
+  - name: ','
+  - name: " "
+  - name: T
+  - name: )
+- uid: Beryl.Math.Vector2.Clamp*
+  commentId: Overload:Beryl.Math.Vector2.Clamp
+  href: Beryl.Math.Vector2.html#Beryl_Math_Vector2_Clamp_Beryl_Math_Vector2_Beryl_Math_Vector2_Beryl_Math_Vector2_
+  name: Clamp
+  nameWithType: Vector2.Clamp
+  fullName: Beryl.Math.Vector2.Clamp
 - uid: Beryl.Math.Vector2.Rotate*
   commentId: Overload:Beryl.Math.Vector2.Rotate
   href: Beryl.Math.Vector2.html#Beryl_Math_Vector2_Rotate_Beryl_Math_Vector2_System_Single_

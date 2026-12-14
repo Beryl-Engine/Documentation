@@ -5,10 +5,8 @@ items:
   id: RenderPass
   parent: Beryl.Rendering.Pipelines
   children:
-  - Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
   - Beryl.Rendering.Pipelines.RenderPass.Pipeline
   - Beryl.Rendering.Pipelines.RenderPass.Render(Beryl.Rendering.RenderFrame@,Beryl.RHI.ICommandBuffer)
-  - Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
   langs:
   - csharp
   - vb
@@ -19,7 +17,7 @@ items:
   source:
     id: RenderPass
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Pipelines\RenderPass.cs
-    startLine: 11
+    startLine: 10
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Pipelines
@@ -31,6 +29,7 @@ items:
   inheritance:
   - System.Object
   derivedClasses:
+  - Beryl.Rendering.Pipelines.Forward.GUIPass
   - Beryl.Rendering.Pipelines.Forward.OpaquePass
   inheritedMembers:
   - System.Object.Equals(System.Object)
@@ -54,7 +53,7 @@ items:
   source:
     id: Pipeline
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Pipelines\RenderPass.cs
-    startLine: 14
+    startLine: 13
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Pipelines
@@ -67,36 +66,6 @@ items:
       type: Beryl.Rendering.Pipelines.RenderPipeline
     content.vb: Public Property Pipeline As RenderPipeline
   overload: Beryl.Rendering.Pipelines.RenderPass.Pipeline*
-- uid: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-  commentId: M:Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-  id: Execute(Beryl.Rendering.RenderFrame@)
-  parent: Beryl.Rendering.Pipelines.RenderPass
-  langs:
-  - csharp
-  - vb
-  name: Execute(in RenderFrame)
-  nameWithType: RenderPass.Execute(in RenderFrame)
-  fullName: Beryl.Rendering.Pipelines.RenderPass.Execute(in Beryl.Rendering.RenderFrame)
-  type: Method
-  source:
-    id: Execute
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Pipelines\RenderPass.cs
-    startLine: 17
-  assemblies:
-  - Beryl.Rendering
-  namespace: Beryl.Rendering.Pipelines
-  summary: Fully runs this <xref href="Beryl.Rendering.Pipelines.RenderPass" data-throw-if-not-resolved="false"></xref>.
-  example: []
-  syntax:
-    content: public void Execute(in RenderFrame frame)
-    parameters:
-    - id: frame
-      type: Beryl.Rendering.RenderFrame
-    content.vb: Public Sub Execute(frame As RenderFrame)
-  overload: Beryl.Rendering.Pipelines.RenderPass.Execute*
-  nameWithType.vb: RenderPass.Execute(RenderFrame)
-  fullName.vb: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame)
-  name.vb: Execute(RenderFrame)
 - uid: Beryl.Rendering.Pipelines.RenderPass.Render(Beryl.Rendering.RenderFrame@,Beryl.RHI.ICommandBuffer)
   commentId: M:Beryl.Rendering.Pipelines.RenderPass.Render(Beryl.Rendering.RenderFrame@,Beryl.RHI.ICommandBuffer)
   id: Render(Beryl.Rendering.RenderFrame@,Beryl.RHI.ICommandBuffer)
@@ -111,12 +80,12 @@ items:
   source:
     id: Render
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Pipelines\RenderPass.cs
-    startLine: 33
+    startLine: 17
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Pipelines
   summary: Performs rendering operations.
-  remarks: This method is called by <xref href="Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame%40)" data-throw-if-not-resolved="false"></xref>.
+  remarks: This method is called by RenderPass.Execute(in RenderFrame).
   example: []
   syntax:
     content: public abstract void Render(in RenderFrame frame, ICommandBuffer buffer)
@@ -130,33 +99,6 @@ items:
   nameWithType.vb: RenderPass.Render(RenderFrame, ICommandBuffer)
   fullName.vb: Beryl.Rendering.Pipelines.RenderPass.Render(Beryl.Rendering.RenderFrame, Beryl.RHI.ICommandBuffer)
   name.vb: Render(RenderFrame, ICommandBuffer)
-- uid: Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
-  commentId: P:Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
-  id: TargetBuffer
-  parent: Beryl.Rendering.Pipelines.RenderPass
-  langs:
-  - csharp
-  - vb
-  name: TargetBuffer
-  nameWithType: RenderPass.TargetBuffer
-  fullName: Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
-  type: Property
-  source:
-    id: TargetBuffer
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Pipelines\RenderPass.cs
-    startLine: 36
-  assemblies:
-  - Beryl.Rendering
-  namespace: Beryl.Rendering.Pipelines
-  summary: The target <xref href="Beryl.RHI.Resources.IFramebuffer" data-throw-if-not-resolved="false"></xref> this pass is rendering to.
-  example: []
-  syntax:
-    content: protected virtual IFramebuffer TargetBuffer { get; }
-    parameters: []
-    return:
-      type: Beryl.RHI.Resources.IFramebuffer
-    content.vb: Protected Overridable ReadOnly Property TargetBuffer As IFramebuffer
-  overload: Beryl.Rendering.Pipelines.RenderPass.TargetBuffer*
 references:
 - uid: Beryl.Rendering.Pipelines
   commentId: N:Beryl.Rendering.Pipelines
@@ -445,12 +387,12 @@ references:
   name: Pipeline
   nameWithType: RenderPass.Pipeline
   fullName: Beryl.Rendering.Pipelines.RenderPass.Pipeline
-- uid: Beryl.Rendering.Pipelines.RenderPass.Execute*
-  commentId: Overload:Beryl.Rendering.Pipelines.RenderPass.Execute
-  href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Execute_Beryl_Rendering_RenderFrame__
-  name: Execute
-  nameWithType: RenderPass.Execute
-  fullName: Beryl.Rendering.Pipelines.RenderPass.Execute
+- uid: Beryl.Rendering.Pipelines.RenderPass.Render*
+  commentId: Overload:Beryl.Rendering.Pipelines.RenderPass.Render
+  href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Render_Beryl_Rendering_RenderFrame__Beryl_RHI_ICommandBuffer_
+  name: Render
+  nameWithType: RenderPass.Render
+  fullName: Beryl.Rendering.Pipelines.RenderPass.Render
 - uid: Beryl.Rendering.RenderFrame
   commentId: T:Beryl.Rendering.RenderFrame
   parent: Beryl.Rendering
@@ -458,6 +400,13 @@ references:
   name: RenderFrame
   nameWithType: RenderFrame
   fullName: Beryl.Rendering.RenderFrame
+- uid: Beryl.RHI.ICommandBuffer
+  commentId: T:Beryl.RHI.ICommandBuffer
+  parent: Beryl.RHI
+  href: Beryl.RHI.ICommandBuffer.html
+  name: ICommandBuffer
+  nameWithType: ICommandBuffer
+  fullName: Beryl.RHI.ICommandBuffer
 - uid: Beryl.Rendering
   commentId: N:Beryl.Rendering
   href: Beryl.html
@@ -480,49 +429,6 @@ references:
   - uid: Beryl.Rendering
     name: Rendering
     href: Beryl.Rendering.html
-- uid: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-  commentId: M:Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-  parent: Beryl.Rendering.Pipelines.RenderPass
-  href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Execute_Beryl_Rendering_RenderFrame__
-  name: Execute(in RenderFrame)
-  nameWithType: RenderPass.Execute(in RenderFrame)
-  fullName: Beryl.Rendering.Pipelines.RenderPass.Execute(in Beryl.Rendering.RenderFrame)
-  nameWithType.vb: RenderPass.Execute(RenderFrame)
-  fullName.vb: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame)
-  name.vb: Execute(RenderFrame)
-  spec.csharp:
-  - uid: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-    name: Execute
-    href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Execute_Beryl_Rendering_RenderFrame__
-  - name: (
-  - name: in
-  - name: " "
-  - uid: Beryl.Rendering.RenderFrame
-    name: RenderFrame
-    href: Beryl.Rendering.RenderFrame.html
-  - name: )
-  spec.vb:
-  - uid: Beryl.Rendering.Pipelines.RenderPass.Execute(Beryl.Rendering.RenderFrame@)
-    name: Execute
-    href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Execute_Beryl_Rendering_RenderFrame__
-  - name: (
-  - uid: Beryl.Rendering.RenderFrame
-    name: RenderFrame
-    href: Beryl.Rendering.RenderFrame.html
-  - name: )
-- uid: Beryl.Rendering.Pipelines.RenderPass.Render*
-  commentId: Overload:Beryl.Rendering.Pipelines.RenderPass.Render
-  href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_Render_Beryl_Rendering_RenderFrame__Beryl_RHI_ICommandBuffer_
-  name: Render
-  nameWithType: RenderPass.Render
-  fullName: Beryl.Rendering.Pipelines.RenderPass.Render
-- uid: Beryl.RHI.ICommandBuffer
-  commentId: T:Beryl.RHI.ICommandBuffer
-  parent: Beryl.RHI
-  href: Beryl.RHI.ICommandBuffer.html
-  name: ICommandBuffer
-  nameWithType: ICommandBuffer
-  fullName: Beryl.RHI.ICommandBuffer
 - uid: Beryl.RHI
   commentId: N:Beryl.RHI
   href: Beryl.html
@@ -545,46 +451,3 @@ references:
   - uid: Beryl.RHI
     name: RHI
     href: Beryl.RHI.html
-- uid: Beryl.RHI.Resources.IFramebuffer
-  commentId: T:Beryl.RHI.Resources.IFramebuffer
-  parent: Beryl.RHI.Resources
-  href: Beryl.RHI.Resources.IFramebuffer.html
-  name: IFramebuffer
-  nameWithType: IFramebuffer
-  fullName: Beryl.RHI.Resources.IFramebuffer
-- uid: Beryl.Rendering.Pipelines.RenderPass.TargetBuffer*
-  commentId: Overload:Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
-  href: Beryl.Rendering.Pipelines.RenderPass.html#Beryl_Rendering_Pipelines_RenderPass_TargetBuffer
-  name: TargetBuffer
-  nameWithType: RenderPass.TargetBuffer
-  fullName: Beryl.Rendering.Pipelines.RenderPass.TargetBuffer
-- uid: Beryl.RHI.Resources
-  commentId: N:Beryl.RHI.Resources
-  href: Beryl.html
-  name: Beryl.RHI.Resources
-  nameWithType: Beryl.RHI.Resources
-  fullName: Beryl.RHI.Resources
-  spec.csharp:
-  - uid: Beryl
-    name: Beryl
-    href: Beryl.html
-  - name: .
-  - uid: Beryl.RHI
-    name: RHI
-    href: Beryl.RHI.html
-  - name: .
-  - uid: Beryl.RHI.Resources
-    name: Resources
-    href: Beryl.RHI.Resources.html
-  spec.vb:
-  - uid: Beryl
-    name: Beryl
-    href: Beryl.html
-  - name: .
-  - uid: Beryl.RHI
-    name: RHI
-    href: Beryl.RHI.html
-  - name: .
-  - uid: Beryl.RHI.Resources
-    name: Resources
-    href: Beryl.RHI.Resources.html

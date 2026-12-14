@@ -5,6 +5,8 @@ items:
   id: ShaderBaker
   parent: Beryl.Rendering
   children:
+  - Beryl.Rendering.ShaderBaker.SlangProfile
+  - Beryl.Rendering.ShaderBaker.SlangTarget
   - Beryl.Rendering.ShaderBaker.SlangToSpirV(System.String,System.String)
   langs:
   - csharp
@@ -35,6 +37,60 @@ items:
   - System.Object.MemberwiseClone
   - System.Object.ReferenceEquals(System.Object,System.Object)
   - System.Object.ToString
+- uid: Beryl.Rendering.ShaderBaker.SlangTarget
+  commentId: P:Beryl.Rendering.ShaderBaker.SlangTarget
+  id: SlangTarget
+  parent: Beryl.Rendering.ShaderBaker
+  langs:
+  - csharp
+  - vb
+  name: SlangTarget
+  nameWithType: ShaderBaker.SlangTarget
+  fullName: Beryl.Rendering.ShaderBaker.SlangTarget
+  type: Property
+  source:
+    id: SlangTarget
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
+    startLine: 13
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering
+  summary: The <xref href="SlangShaderSharp.SlangCompileTarget" data-throw-if-not-resolved="false"></xref> for the current rendering backend.
+  example: []
+  syntax:
+    content: public static SlangCompileTarget SlangTarget { get; }
+    parameters: []
+    return:
+      type: SlangShaderSharp.SlangCompileTarget
+    content.vb: Public Shared ReadOnly Property SlangTarget As SlangCompileTarget
+  overload: Beryl.Rendering.ShaderBaker.SlangTarget*
+- uid: Beryl.Rendering.ShaderBaker.SlangProfile
+  commentId: P:Beryl.Rendering.ShaderBaker.SlangProfile
+  id: SlangProfile
+  parent: Beryl.Rendering.ShaderBaker
+  langs:
+  - csharp
+  - vb
+  name: SlangProfile
+  nameWithType: ShaderBaker.SlangProfile
+  fullName: Beryl.Rendering.ShaderBaker.SlangProfile
+  type: Property
+  source:
+    id: SlangProfile
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
+    startLine: 17
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering
+  summary: The <xref href="SlangShaderSharp.SlangProfileID" data-throw-if-not-resolved="false"></xref> for the current rendering backend.
+  example: []
+  syntax:
+    content: public static SlangProfileID SlangProfile { get; }
+    parameters: []
+    return:
+      type: SlangShaderSharp.SlangProfileID
+    content.vb: Public Shared ReadOnly Property SlangProfile As SlangProfileID
+  overload: Beryl.Rendering.ShaderBaker.SlangProfile*
 - uid: Beryl.Rendering.ShaderBaker.SlangToSpirV(System.String,System.String)
   commentId: M:Beryl.Rendering.ShaderBaker.SlangToSpirV(System.String,System.String)
   id: SlangToSpirV(System.String,System.String)
@@ -49,7 +105,7 @@ items:
   source:
     id: SlangToSpirV
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\ShaderBaker.cs
-    startLine: 48
+    startLine: 55
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -338,6 +394,38 @@ references:
   name: System
   nameWithType: System
   fullName: System
+- uid: SlangShaderSharp.SlangCompileTarget
+  commentId: T:SlangShaderSharp.SlangCompileTarget
+  parent: SlangShaderSharp
+  isExternal: true
+  name: SlangCompileTarget
+  nameWithType: SlangCompileTarget
+  fullName: SlangShaderSharp.SlangCompileTarget
+- uid: Beryl.Rendering.ShaderBaker.SlangTarget*
+  commentId: Overload:Beryl.Rendering.ShaderBaker.SlangTarget
+  href: Beryl.Rendering.ShaderBaker.html#Beryl_Rendering_ShaderBaker_SlangTarget
+  name: SlangTarget
+  nameWithType: ShaderBaker.SlangTarget
+  fullName: Beryl.Rendering.ShaderBaker.SlangTarget
+- uid: SlangShaderSharp
+  commentId: N:SlangShaderSharp
+  isExternal: true
+  name: SlangShaderSharp
+  nameWithType: SlangShaderSharp
+  fullName: SlangShaderSharp
+- uid: SlangShaderSharp.SlangProfileID
+  commentId: T:SlangShaderSharp.SlangProfileID
+  parent: SlangShaderSharp
+  isExternal: true
+  name: SlangProfileID
+  nameWithType: SlangProfileID
+  fullName: SlangShaderSharp.SlangProfileID
+- uid: Beryl.Rendering.ShaderBaker.SlangProfile*
+  commentId: Overload:Beryl.Rendering.ShaderBaker.SlangProfile
+  href: Beryl.Rendering.ShaderBaker.html#Beryl_Rendering_ShaderBaker_SlangProfile
+  name: SlangProfile
+  nameWithType: ShaderBaker.SlangProfile
+  fullName: Beryl.Rendering.ShaderBaker.SlangProfile
 - uid: Beryl.Rendering.ShaderBaker.SlangToSpirV*
   commentId: Overload:Beryl.Rendering.ShaderBaker.SlangToSpirV
   href: Beryl.Rendering.ShaderBaker.html#Beryl_Rendering_ShaderBaker_SlangToSpirV_System_String_System_String_

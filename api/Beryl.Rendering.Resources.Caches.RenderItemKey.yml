@@ -5,10 +5,11 @@ items:
   id: RenderItemKey
   parent: Beryl.Rendering.Resources.Caches
   children:
-  - Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor(System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector2},System.ReadOnlySpan{System.UInt32},Beryl.RHI.Resources.PipelineDescriptor)
+  - Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor(System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector2},System.ReadOnlySpan{System.UInt32},Beryl.RHI.Resources.PipelineDescriptor,System.Nullable{System.Guid})
   - Beryl.Rendering.Resources.Caches.RenderItemKey.GetHashCode
   - Beryl.Rendering.Resources.Caches.RenderItemKey.Indices
   - Beryl.Rendering.Resources.Caches.RenderItemKey.Pipeline
+  - Beryl.Rendering.Resources.Caches.RenderItemKey.ResourceID
   - Beryl.Rendering.Resources.Caches.RenderItemKey.VertexNormals
   - Beryl.Rendering.Resources.Caches.RenderItemKey.VertexPositions
   - Beryl.Rendering.Resources.Caches.RenderItemKey.VertexUVs
@@ -22,7 +23,7 @@ items:
   source:
     id: RenderItemKey
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
-    startLine: 43
+    startLine: 44
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -37,26 +38,26 @@ items:
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetType
   - System.Object.ReferenceEquals(System.Object,System.Object)
-- uid: Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor(System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector2},System.ReadOnlySpan{System.UInt32},Beryl.RHI.Resources.PipelineDescriptor)
-  commentId: M:Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor(System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector2},System.ReadOnlySpan{System.UInt32},Beryl.RHI.Resources.PipelineDescriptor)
-  id: '#ctor(System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector2},System.ReadOnlySpan{System.UInt32},Beryl.RHI.Resources.PipelineDescriptor)'
+- uid: Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor(System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector2},System.ReadOnlySpan{System.UInt32},Beryl.RHI.Resources.PipelineDescriptor,System.Nullable{System.Guid})
+  commentId: M:Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor(System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector2},System.ReadOnlySpan{System.UInt32},Beryl.RHI.Resources.PipelineDescriptor,System.Nullable{System.Guid})
+  id: '#ctor(System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector3},System.ReadOnlySpan{Beryl.Math.Vector2},System.ReadOnlySpan{System.UInt32},Beryl.RHI.Resources.PipelineDescriptor,System.Nullable{System.Guid})'
   parent: Beryl.Rendering.Resources.Caches.RenderItemKey
   langs:
   - csharp
   - vb
-  name: RenderItemKey(ReadOnlySpan<Vector3>, ReadOnlySpan<Vector3>, ReadOnlySpan<Vector2>, ReadOnlySpan<uint>, PipelineDescriptor)
-  nameWithType: RenderItemKey.RenderItemKey(ReadOnlySpan<Vector3>, ReadOnlySpan<Vector3>, ReadOnlySpan<Vector2>, ReadOnlySpan<uint>, PipelineDescriptor)
-  fullName: Beryl.Rendering.Resources.Caches.RenderItemKey.RenderItemKey(System.ReadOnlySpan<Beryl.Math.Vector3>, System.ReadOnlySpan<Beryl.Math.Vector3>, System.ReadOnlySpan<Beryl.Math.Vector2>, System.ReadOnlySpan<uint>, Beryl.RHI.Resources.PipelineDescriptor)
+  name: RenderItemKey(ReadOnlySpan<Vector3>, ReadOnlySpan<Vector3>, ReadOnlySpan<Vector2>, ReadOnlySpan<uint>, PipelineDescriptor, Guid?)
+  nameWithType: RenderItemKey.RenderItemKey(ReadOnlySpan<Vector3>, ReadOnlySpan<Vector3>, ReadOnlySpan<Vector2>, ReadOnlySpan<uint>, PipelineDescriptor, Guid?)
+  fullName: Beryl.Rendering.Resources.Caches.RenderItemKey.RenderItemKey(System.ReadOnlySpan<Beryl.Math.Vector3>, System.ReadOnlySpan<Beryl.Math.Vector3>, System.ReadOnlySpan<Beryl.Math.Vector2>, System.ReadOnlySpan<uint>, Beryl.RHI.Resources.PipelineDescriptor, System.Guid?)
   type: Constructor
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
-    startLine: 43
+    startLine: 44
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
   syntax:
-    content: public RenderItemKey(ReadOnlySpan<Vector3> vertexPositions, ReadOnlySpan<Vector3> vertexNormals, ReadOnlySpan<Vector2> vertexUVs, ReadOnlySpan<uint> indices, PipelineDescriptor pipeline)
+    content: public RenderItemKey(ReadOnlySpan<Vector3> vertexPositions, ReadOnlySpan<Vector3> vertexNormals, ReadOnlySpan<Vector2> vertexUVs, ReadOnlySpan<uint> indices, PipelineDescriptor pipeline, Guid? resourceID = null)
     parameters:
     - id: vertexPositions
       type: System.ReadOnlySpan{Beryl.Math.Vector3}
@@ -68,11 +69,36 @@ items:
       type: System.ReadOnlySpan{System.UInt32}
     - id: pipeline
       type: Beryl.RHI.Resources.PipelineDescriptor
-    content.vb: Public Sub New(vertexPositions As ReadOnlySpan(Of Vector3), vertexNormals As ReadOnlySpan(Of Vector3), vertexUVs As ReadOnlySpan(Of Vector2), indices As ReadOnlySpan(Of UInteger), pipeline As PipelineDescriptor)
+    - id: resourceID
+      type: System.Nullable{System.Guid}
+    content.vb: Public Sub New(vertexPositions As ReadOnlySpan(Of Vector3), vertexNormals As ReadOnlySpan(Of Vector3), vertexUVs As ReadOnlySpan(Of Vector2), indices As ReadOnlySpan(Of UInteger), pipeline As PipelineDescriptor, resourceID As Guid? = Nothing)
   overload: Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor*
-  nameWithType.vb: RenderItemKey.New(ReadOnlySpan(Of Vector3), ReadOnlySpan(Of Vector3), ReadOnlySpan(Of Vector2), ReadOnlySpan(Of UInteger), PipelineDescriptor)
-  fullName.vb: Beryl.Rendering.Resources.Caches.RenderItemKey.New(System.ReadOnlySpan(Of Beryl.Math.Vector3), System.ReadOnlySpan(Of Beryl.Math.Vector3), System.ReadOnlySpan(Of Beryl.Math.Vector2), System.ReadOnlySpan(Of UInteger), Beryl.RHI.Resources.PipelineDescriptor)
-  name.vb: New(ReadOnlySpan(Of Vector3), ReadOnlySpan(Of Vector3), ReadOnlySpan(Of Vector2), ReadOnlySpan(Of UInteger), PipelineDescriptor)
+  nameWithType.vb: RenderItemKey.New(ReadOnlySpan(Of Vector3), ReadOnlySpan(Of Vector3), ReadOnlySpan(Of Vector2), ReadOnlySpan(Of UInteger), PipelineDescriptor, Guid?)
+  fullName.vb: Beryl.Rendering.Resources.Caches.RenderItemKey.New(System.ReadOnlySpan(Of Beryl.Math.Vector3), System.ReadOnlySpan(Of Beryl.Math.Vector3), System.ReadOnlySpan(Of Beryl.Math.Vector2), System.ReadOnlySpan(Of UInteger), Beryl.RHI.Resources.PipelineDescriptor, System.Guid?)
+  name.vb: New(ReadOnlySpan(Of Vector3), ReadOnlySpan(Of Vector3), ReadOnlySpan(Of Vector2), ReadOnlySpan(Of UInteger), PipelineDescriptor, Guid?)
+- uid: Beryl.Rendering.Resources.Caches.RenderItemKey.ResourceID
+  commentId: F:Beryl.Rendering.Resources.Caches.RenderItemKey.ResourceID
+  id: ResourceID
+  parent: Beryl.Rendering.Resources.Caches.RenderItemKey
+  langs:
+  - csharp
+  - vb
+  name: ResourceID
+  nameWithType: RenderItemKey.ResourceID
+  fullName: Beryl.Rendering.Resources.Caches.RenderItemKey.ResourceID
+  type: Field
+  source:
+    id: ResourceID
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
+    startLine: 46
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources.Caches
+  syntax:
+    content: public readonly Guid? ResourceID
+    return:
+      type: System.Nullable{System.Guid}
+    content.vb: Public ReadOnly ResourceID As Guid?
 - uid: Beryl.Rendering.Resources.Caches.RenderItemKey.VertexPositions
   commentId: F:Beryl.Rendering.Resources.Caches.RenderItemKey.VertexPositions
   id: VertexPositions
@@ -87,7 +113,7 @@ items:
   source:
     id: VertexPositions
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
-    startLine: 45
+    startLine: 48
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -110,7 +136,7 @@ items:
   source:
     id: VertexNormals
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
-    startLine: 46
+    startLine: 49
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -133,7 +159,7 @@ items:
   source:
     id: VertexUVs
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
-    startLine: 47
+    startLine: 50
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -156,7 +182,7 @@ items:
   source:
     id: Indices
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
-    startLine: 48
+    startLine: 51
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -179,7 +205,7 @@ items:
   source:
     id: Pipeline
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
-    startLine: 49
+    startLine: 52
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -202,7 +228,7 @@ items:
   source:
     id: GetHashCode
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\RenderItemCache.cs
-    startLine: 52
+    startLine: 55
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -491,7 +517,7 @@ references:
   fullName: System
 - uid: Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor*
   commentId: Overload:Beryl.Rendering.Resources.Caches.RenderItemKey.#ctor
-  href: Beryl.Rendering.Resources.Caches.RenderItemKey.html#Beryl_Rendering_Resources_Caches_RenderItemKey__ctor_System_ReadOnlySpan_Beryl_Math_Vector3__System_ReadOnlySpan_Beryl_Math_Vector3__System_ReadOnlySpan_Beryl_Math_Vector2__System_ReadOnlySpan_System_UInt32__Beryl_RHI_Resources_PipelineDescriptor_
+  href: Beryl.Rendering.Resources.Caches.RenderItemKey.html#Beryl_Rendering_Resources_Caches_RenderItemKey__ctor_System_ReadOnlySpan_Beryl_Math_Vector3__System_ReadOnlySpan_Beryl_Math_Vector3__System_ReadOnlySpan_Beryl_Math_Vector2__System_ReadOnlySpan_System_UInt32__Beryl_RHI_Resources_PipelineDescriptor_System_Nullable_System_Guid__
   name: RenderItemKey
   nameWithType: RenderItemKey.RenderItemKey
   fullName: Beryl.Rendering.Resources.Caches.RenderItemKey.RenderItemKey
@@ -606,6 +632,26 @@ references:
   name: PipelineDescriptor
   nameWithType: PipelineDescriptor
   fullName: Beryl.RHI.Resources.PipelineDescriptor
+- uid: System.Nullable{System.Guid}
+  commentId: T:System.Nullable{System.Guid}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.guid
+  name: Guid?
+  nameWithType: Guid?
+  fullName: System.Guid?
+  spec.csharp:
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: '?'
+  spec.vb:
+  - uid: System.Guid
+    name: Guid
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.guid
+  - name: '?'
 - uid: System.ReadOnlySpan`1
   commentId: T:System.ReadOnlySpan`1
   isExternal: true
@@ -664,6 +710,34 @@ references:
   - uid: Beryl.RHI.Resources
     name: Resources
     href: Beryl.RHI.Resources.html
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
 - uid: System.ValueType.GetHashCode
   commentId: M:System.ValueType.GetHashCode
   parent: System.ValueType

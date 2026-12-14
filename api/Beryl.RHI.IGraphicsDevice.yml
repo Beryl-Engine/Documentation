@@ -5,9 +5,9 @@ items:
   id: IGraphicsDevice
   parent: Beryl.RHI
   children:
-  - Beryl.RHI.IGraphicsDevice.CurrentFrame
   - Beryl.RHI.IGraphicsDevice.Features
   - Beryl.RHI.IGraphicsDevice.Initialize(Silk.NET.Windowing.IWindow)
+  - Beryl.RHI.IGraphicsDevice.ReadBufferAsync(Beryl.RHI.Resources.IBuffer,System.UInt32,System.UInt32)
   - Beryl.RHI.IGraphicsDevice.ResizeSwapchain(System.UInt32,System.UInt32)
   - Beryl.RHI.IGraphicsDevice.ResourceFactory
   - Beryl.RHI.IGraphicsDevice.SubmitCommands(Beryl.RHI.ICommandBuffer)
@@ -63,33 +63,6 @@ items:
       type: System.Nullable{Beryl.RHI.VulkanInfo}
     content.vb: ReadOnly Property VulkanInfo As VulkanInfo?
   overload: Beryl.RHI.IGraphicsDevice.VulkanInfo*
-- uid: Beryl.RHI.IGraphicsDevice.CurrentFrame
-  commentId: P:Beryl.RHI.IGraphicsDevice.CurrentFrame
-  id: CurrentFrame
-  parent: Beryl.RHI.IGraphicsDevice
-  langs:
-  - csharp
-  - vb
-  name: CurrentFrame
-  nameWithType: IGraphicsDevice.CurrentFrame
-  fullName: Beryl.RHI.IGraphicsDevice.CurrentFrame
-  type: Property
-  source:
-    id: CurrentFrame
-    path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 19
-  assemblies:
-  - Beryl.RHI
-  namespace: Beryl.RHI
-  summary: The current frame.
-  example: []
-  syntax:
-    content: ulong CurrentFrame { get; set; }
-    parameters: []
-    return:
-      type: System.UInt64
-    content.vb: Property CurrentFrame As ULong
-  overload: Beryl.RHI.IGraphicsDevice.CurrentFrame*
 - uid: Beryl.RHI.IGraphicsDevice.Features
   commentId: P:Beryl.RHI.IGraphicsDevice.Features
   id: Features
@@ -104,7 +77,7 @@ items:
   source:
     id: Features
     path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 22
+    startLine: 19
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -131,7 +104,7 @@ items:
   source:
     id: SwapchainFramebuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 25
+    startLine: 22
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -158,7 +131,7 @@ items:
   source:
     id: ResourceFactory
     path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 28
+    startLine: 25
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -185,7 +158,7 @@ items:
   source:
     id: Initialize
     path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 31
+    startLine: 28
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -212,7 +185,7 @@ items:
   source:
     id: SubmitCommands
     path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 34
+    startLine: 31
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -239,7 +212,7 @@ items:
   source:
     id: SwapBuffers
     path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 37
+    startLine: 34
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -263,7 +236,7 @@ items:
   source:
     id: ResizeSwapchain
     path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 40
+    startLine: 37
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -295,7 +268,7 @@ items:
   source:
     id: UpdateBuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
-    startLine: 43
+    startLine: 40
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI
@@ -317,6 +290,42 @@ items:
   nameWithType.vb: IGraphicsDevice.UpdateBuffer(Of T)(IBuffer, UInteger, ReadOnlySpan(Of T))
   fullName.vb: Beryl.RHI.IGraphicsDevice.UpdateBuffer(Of T)(Beryl.RHI.Resources.IBuffer, UInteger, System.ReadOnlySpan(Of T))
   name.vb: UpdateBuffer(Of T)(IBuffer, UInteger, ReadOnlySpan(Of T))
+- uid: Beryl.RHI.IGraphicsDevice.ReadBufferAsync(Beryl.RHI.Resources.IBuffer,System.UInt32,System.UInt32)
+  commentId: M:Beryl.RHI.IGraphicsDevice.ReadBufferAsync(Beryl.RHI.Resources.IBuffer,System.UInt32,System.UInt32)
+  id: ReadBufferAsync(Beryl.RHI.Resources.IBuffer,System.UInt32,System.UInt32)
+  parent: Beryl.RHI.IGraphicsDevice
+  langs:
+  - csharp
+  - vb
+  name: ReadBufferAsync(IBuffer, uint, uint)
+  nameWithType: IGraphicsDevice.ReadBufferAsync(IBuffer, uint, uint)
+  fullName: Beryl.RHI.IGraphicsDevice.ReadBufferAsync(Beryl.RHI.Resources.IBuffer, uint, uint)
+  type: Method
+  source:
+    id: ReadBufferAsync
+    path: E:\Beryl\Documentation\src\Beryl.RHI\IGraphicsDevice.cs
+    startLine: 43
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  summary: Asynchronously reads <code class="paramref">size</code> bytes from <code class="paramref">buffer</code> starting at <code class="paramref">offset</code>.
+  example: []
+  syntax:
+    content: Task<byte[]> ReadBufferAsync(IBuffer buffer, uint offset, uint size)
+    parameters:
+    - id: buffer
+      type: Beryl.RHI.Resources.IBuffer
+    - id: offset
+      type: System.UInt32
+    - id: size
+      type: System.UInt32
+    return:
+      type: System.Threading.Tasks.Task{System.Byte[]}
+    content.vb: Function ReadBufferAsync(buffer As IBuffer, offset As UInteger, size As UInteger) As Task(Of Byte())
+  overload: Beryl.RHI.IGraphicsDevice.ReadBufferAsync*
+  nameWithType.vb: IGraphicsDevice.ReadBufferAsync(IBuffer, UInteger, UInteger)
+  fullName.vb: Beryl.RHI.IGraphicsDevice.ReadBufferAsync(Beryl.RHI.Resources.IBuffer, UInteger, UInteger)
+  name.vb: ReadBufferAsync(IBuffer, UInteger, UInteger)
 references:
 - uid: Beryl.RHI
   commentId: N:Beryl.RHI
@@ -429,23 +438,6 @@ references:
   - name: " "
   - name: T
   - name: )
-- uid: Beryl.RHI.IGraphicsDevice.CurrentFrame*
-  commentId: Overload:Beryl.RHI.IGraphicsDevice.CurrentFrame
-  href: Beryl.RHI.IGraphicsDevice.html#Beryl_RHI_IGraphicsDevice_CurrentFrame
-  name: CurrentFrame
-  nameWithType: IGraphicsDevice.CurrentFrame
-  fullName: Beryl.RHI.IGraphicsDevice.CurrentFrame
-- uid: System.UInt64
-  commentId: T:System.UInt64
-  parent: System
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.uint64
-  name: ulong
-  nameWithType: ulong
-  fullName: ulong
-  nameWithType.vb: ULong
-  fullName.vb: ULong
-  name.vb: ULong
 - uid: Beryl.RHI.IGraphicsDevice
   commentId: T:Beryl.RHI.IGraphicsDevice
   parent: Beryl.RHI
@@ -671,3 +663,113 @@ references:
   - name: " "
   - name: T
   - name: )
+- uid: Beryl.RHI.IGraphicsDevice.ReadBufferAsync*
+  commentId: Overload:Beryl.RHI.IGraphicsDevice.ReadBufferAsync
+  href: Beryl.RHI.IGraphicsDevice.html#Beryl_RHI_IGraphicsDevice_ReadBufferAsync_Beryl_RHI_Resources_IBuffer_System_UInt32_System_UInt32_
+  name: ReadBufferAsync
+  nameWithType: IGraphicsDevice.ReadBufferAsync
+  fullName: Beryl.RHI.IGraphicsDevice.ReadBufferAsync
+- uid: System.Threading.Tasks.Task{System.Byte[]}
+  commentId: T:System.Threading.Tasks.Task{System.Byte[]}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<byte[]>
+  nameWithType: Task<byte[]>
+  fullName: System.Threading.Tasks.Task<byte[]>
+  nameWithType.vb: Task(Of Byte())
+  fullName.vb: System.Threading.Tasks.Task(Of Byte())
+  name.vb: Task(Of Byte())
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Byte
+    name: byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: '['
+  - name: ']'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Byte
+    name: Byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: (
+  - name: )
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks

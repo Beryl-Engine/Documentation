@@ -1,0 +1,55 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Input
+  commentId: N:Beryl.GUI.Input
+  id: Input
+  parent: Beryl.GUI
+  children:
+  - Beryl.GUI.Input.ICursorProvider
+  langs:
+  - csharp
+  - vb
+  name: Beryl.GUI.Input
+  nameWithType: Beryl.GUI.Input
+  fullName: Beryl.GUI.Input
+  type: Namespace
+  assemblies:
+  - Beryl.GUI
+references:
+- uid: Beryl.GUI.Input.ICursorProvider
+  commentId: T:Beryl.GUI.Input.ICursorProvider
+  parent: Beryl.GUI.Input
+  href: Beryl.GUI.Input.ICursorProvider.html
+  name: ICursorProvider
+  nameWithType: ICursorProvider
+  fullName: Beryl.GUI.Input.ICursorProvider
+- uid: Beryl.GUI.Input
+  commentId: N:Beryl.GUI.Input
+  href: Beryl.html
+  name: Beryl.GUI.Input
+  nameWithType: Beryl.GUI.Input
+  fullName: Beryl.GUI.Input
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Input
+    name: Input
+    href: Beryl.GUI.Input.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Input
+    name: Input
+    href: Beryl.GUI.Input.html

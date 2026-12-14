@@ -6,6 +6,7 @@ items:
   - Beryl.Assemblies
   - Beryl.Audio
   - Beryl.Common
+  - Beryl.Editor.UI
   - Beryl.GUI
   - Beryl.Input
   - Beryl.Math
@@ -285,3 +286,33 @@ references:
   - uid: Beryl.VirtualReality
     name: VirtualReality
     href: Beryl.VirtualReality.html
+- uid: Beryl.Editor.UI
+  commentId: N:Beryl.Editor.UI
+  href: Beryl.html
+  name: Beryl.Editor.UI
+  nameWithType: Beryl.Editor.UI
+  fullName: Beryl.Editor.UI
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Editor
+    name: Editor
+    href: Beryl.Editor.html
+  - name: .
+  - uid: Beryl.Editor.UI
+    name: UI
+    href: Beryl.Editor.UI.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Editor
+    name: Editor
+    href: Beryl.Editor.html
+  - name: .
+  - uid: Beryl.Editor.UI
+    name: UI
+    href: Beryl.Editor.UI.html

@@ -28,7 +28,6 @@ items:
   inheritance:
   - System.Object
   derivedClasses:
-  - Beryl.Assemblies.AssemblyModule
   - Beryl.Audio.AudioModule
   - Beryl.GUI.GUIModule
   - Beryl.Input.InputModule

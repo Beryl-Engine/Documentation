@@ -26,7 +26,7 @@ items:
   source:
     id: AudioModule
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 12
+    startLine: 11
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -64,7 +64,7 @@ items:
   source:
     id: CreateSource
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 19
+    startLine: 16
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -93,7 +93,7 @@ items:
   source:
     id: DestroySource
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 22
+    startLine: 19
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -123,7 +123,7 @@ items:
   source:
     id: CreateListener
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 25
+    startLine: 22
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -152,7 +152,7 @@ items:
   source:
     id: DestroyListener
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 28
+    startLine: 25
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -182,7 +182,7 @@ items:
   source:
     id: SetListener
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 31
+    startLine: 28
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -215,7 +215,7 @@ items:
   source:
     id: SetDistanceModel
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 34
+    startLine: 31
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -245,7 +245,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 38
+    startLine: 35
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -276,7 +276,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 41
+    startLine: 38
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -303,7 +303,7 @@ items:
   source:
     id: Initialize
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 44
+    startLine: 41
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -328,7 +328,7 @@ items:
   source:
     id: Dispose
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 47
+    startLine: 44
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio
@@ -354,7 +354,7 @@ items:
   source:
     id: Update
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\AudioModule.cs
-    startLine: 54
+    startLine: 51
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio

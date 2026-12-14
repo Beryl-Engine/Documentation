@@ -17,7 +17,7 @@ items:
   source:
     id: TextureWrapMode
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 26
+    startLine: 27
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -40,7 +40,7 @@ items:
   source:
     id: Repeat
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 28
+    startLine: 29
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -62,7 +62,7 @@ items:
   source:
     id: Clamp
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 29
+    startLine: 30
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources

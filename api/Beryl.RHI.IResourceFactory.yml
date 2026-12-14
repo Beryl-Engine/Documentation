@@ -7,6 +7,7 @@ items:
   children:
   - Beryl.RHI.IResourceFactory.CreateBuffer(Beryl.RHI.Resources.BufferDescriptor)
   - Beryl.RHI.IResourceFactory.CreateCommandBuffer
+  - Beryl.RHI.IResourceFactory.CreateComputePipeline(Beryl.RHI.Resources.ComputePipelineDescriptor)
   - Beryl.RHI.IResourceFactory.CreateGraphicsPipeline(Beryl.RHI.Resources.PipelineDescriptor)
   - Beryl.RHI.IResourceFactory.CreateResourceLayout(Beryl.RHI.Resources.ResourceLayoutDescriptor)
   - Beryl.RHI.IResourceFactory.CreateResourceSet(Beryl.RHI.Resources.ResourceDescriptor)
@@ -291,6 +292,35 @@ items:
       type: Beryl.RHI.Resources.IPipeline
     content.vb: Function CreateGraphicsPipeline(key As PipelineDescriptor) As IPipeline
   overload: Beryl.RHI.IResourceFactory.CreateGraphicsPipeline*
+- uid: Beryl.RHI.IResourceFactory.CreateComputePipeline(Beryl.RHI.Resources.ComputePipelineDescriptor)
+  commentId: M:Beryl.RHI.IResourceFactory.CreateComputePipeline(Beryl.RHI.Resources.ComputePipelineDescriptor)
+  id: CreateComputePipeline(Beryl.RHI.Resources.ComputePipelineDescriptor)
+  parent: Beryl.RHI.IResourceFactory
+  langs:
+  - csharp
+  - vb
+  name: CreateComputePipeline(ComputePipelineDescriptor)
+  nameWithType: IResourceFactory.CreateComputePipeline(ComputePipelineDescriptor)
+  fullName: Beryl.RHI.IResourceFactory.CreateComputePipeline(Beryl.RHI.Resources.ComputePipelineDescriptor)
+  type: Method
+  source:
+    id: CreateComputePipeline
+    path: E:\Beryl\Documentation\src\Beryl.RHI\IResourceFactory.cs
+    startLine: 40
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  summary: Creates a new <xref href="Beryl.RHI.Resources.IComputePipeline" data-throw-if-not-resolved="false"></xref> using the given <xref href="Beryl.RHI.Resources.ComputePipelineDescriptor" data-throw-if-not-resolved="false"></xref> information.
+  example: []
+  syntax:
+    content: IComputePipeline CreateComputePipeline(ComputePipelineDescriptor key)
+    parameters:
+    - id: key
+      type: Beryl.RHI.Resources.ComputePipelineDescriptor
+    return:
+      type: Beryl.RHI.Resources.IComputePipeline
+    content.vb: Function CreateComputePipeline(key As ComputePipelineDescriptor) As IComputePipeline
+  overload: Beryl.RHI.IResourceFactory.CreateComputePipeline*
 references:
 - uid: Beryl.RHI.IGraphicsDevice
   commentId: T:Beryl.RHI.IGraphicsDevice
@@ -524,3 +554,23 @@ references:
   name: CreateGraphicsPipeline
   nameWithType: IResourceFactory.CreateGraphicsPipeline
   fullName: Beryl.RHI.IResourceFactory.CreateGraphicsPipeline
+- uid: Beryl.RHI.Resources.IComputePipeline
+  commentId: T:Beryl.RHI.Resources.IComputePipeline
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.IComputePipeline.html
+  name: IComputePipeline
+  nameWithType: IComputePipeline
+  fullName: Beryl.RHI.Resources.IComputePipeline
+- uid: Beryl.RHI.Resources.ComputePipelineDescriptor
+  commentId: T:Beryl.RHI.Resources.ComputePipelineDescriptor
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.ComputePipelineDescriptor.html
+  name: ComputePipelineDescriptor
+  nameWithType: ComputePipelineDescriptor
+  fullName: Beryl.RHI.Resources.ComputePipelineDescriptor
+- uid: Beryl.RHI.IResourceFactory.CreateComputePipeline*
+  commentId: Overload:Beryl.RHI.IResourceFactory.CreateComputePipeline
+  href: Beryl.RHI.IResourceFactory.html#Beryl_RHI_IResourceFactory_CreateComputePipeline_Beryl_RHI_Resources_ComputePipelineDescriptor_
+  name: CreateComputePipeline
+  nameWithType: IResourceFactory.CreateComputePipeline
+  fullName: Beryl.RHI.IResourceFactory.CreateComputePipeline

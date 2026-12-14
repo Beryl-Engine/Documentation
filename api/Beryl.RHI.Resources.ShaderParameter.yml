@@ -5,7 +5,7 @@ items:
   id: ShaderParameter
   parent: Beryl.RHI.Resources
   children:
-  - Beryl.RHI.Resources.ShaderParameter.#ctor(System.String,Beryl.RHI.Resources.ShaderParameter.ParamType,System.Object)
+  - Beryl.RHI.Resources.ShaderParameter.#ctor(System.String,Beryl.RHI.Resources.ShaderParameter.ParamType,Beryl.RHI.Resources.ShaderValue)
   - Beryl.RHI.Resources.ShaderParameter.DefaultValue
   - Beryl.RHI.Resources.ShaderParameter.Name
   - Beryl.RHI.Resources.ShaderParameter.Type
@@ -19,7 +19,7 @@ items:
   source:
     id: ShaderParameter
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 10
+    startLine: 24
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -51,7 +51,7 @@ items:
   source:
     id: Name
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 22
+    startLine: 37
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -76,7 +76,7 @@ items:
   source:
     id: Type
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 23
+    startLine: 38
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -101,49 +101,51 @@ items:
   source:
     id: DefaultValue
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 24
+    startLine: 41
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
+  summary: The specified default value of the parameter or null if it has no default value.
+  example: []
   syntax:
-    content: public object? DefaultValue { get; }
+    content: public ShaderValue? DefaultValue { get; }
     parameters: []
     return:
-      type: System.Object
-    content.vb: Public ReadOnly Property DefaultValue As Object
+      type: Beryl.RHI.Resources.ShaderValue
+    content.vb: Public ReadOnly Property DefaultValue As ShaderValue
   overload: Beryl.RHI.Resources.ShaderParameter.DefaultValue*
-- uid: Beryl.RHI.Resources.ShaderParameter.#ctor(System.String,Beryl.RHI.Resources.ShaderParameter.ParamType,System.Object)
-  commentId: M:Beryl.RHI.Resources.ShaderParameter.#ctor(System.String,Beryl.RHI.Resources.ShaderParameter.ParamType,System.Object)
-  id: '#ctor(System.String,Beryl.RHI.Resources.ShaderParameter.ParamType,System.Object)'
+- uid: Beryl.RHI.Resources.ShaderParameter.#ctor(System.String,Beryl.RHI.Resources.ShaderParameter.ParamType,Beryl.RHI.Resources.ShaderValue)
+  commentId: M:Beryl.RHI.Resources.ShaderParameter.#ctor(System.String,Beryl.RHI.Resources.ShaderParameter.ParamType,Beryl.RHI.Resources.ShaderValue)
+  id: '#ctor(System.String,Beryl.RHI.Resources.ShaderParameter.ParamType,Beryl.RHI.Resources.ShaderValue)'
   parent: Beryl.RHI.Resources.ShaderParameter
   langs:
   - csharp
   - vb
-  name: ShaderParameter(string, ParamType, object?)
-  nameWithType: ShaderParameter.ShaderParameter(string, ShaderParameter.ParamType, object?)
-  fullName: Beryl.RHI.Resources.ShaderParameter.ShaderParameter(string, Beryl.RHI.Resources.ShaderParameter.ParamType, object?)
+  name: ShaderParameter(string, ParamType, ShaderValue?)
+  nameWithType: ShaderParameter.ShaderParameter(string, ShaderParameter.ParamType, ShaderValue?)
+  fullName: Beryl.RHI.Resources.ShaderParameter.ShaderParameter(string, Beryl.RHI.Resources.ShaderParameter.ParamType, Beryl.RHI.Resources.ShaderValue?)
   type: Constructor
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 26
+    startLine: 43
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
   syntax:
-    content: public ShaderParameter(string name, ShaderParameter.ParamType type, object? defaultValue = null)
+    content: public ShaderParameter(string name, ShaderParameter.ParamType type, ShaderValue? defaultValue = null)
     parameters:
     - id: name
       type: System.String
     - id: type
       type: Beryl.RHI.Resources.ShaderParameter.ParamType
     - id: defaultValue
-      type: System.Object
-    content.vb: Public Sub New(name As String, type As ShaderParameter.ParamType, defaultValue As Object = Nothing)
+      type: Beryl.RHI.Resources.ShaderValue
+    content.vb: Public Sub New(name As String, type As ShaderParameter.ParamType, defaultValue As ShaderValue = Nothing)
   overload: Beryl.RHI.Resources.ShaderParameter.#ctor*
-  nameWithType.vb: ShaderParameter.New(String, ShaderParameter.ParamType, Object)
-  fullName.vb: Beryl.RHI.Resources.ShaderParameter.New(String, Beryl.RHI.Resources.ShaderParameter.ParamType, Object)
-  name.vb: New(String, ParamType, Object)
+  nameWithType.vb: ShaderParameter.New(String, ShaderParameter.ParamType, ShaderValue)
+  fullName.vb: Beryl.RHI.Resources.ShaderParameter.New(String, Beryl.RHI.Resources.ShaderParameter.ParamType, Beryl.RHI.Resources.ShaderValue)
+  name.vb: New(String, ParamType, ShaderValue)
 references:
 - uid: Beryl.RHI.Resources
   commentId: N:Beryl.RHI.Resources
@@ -440,9 +442,16 @@ references:
   name: DefaultValue
   nameWithType: ShaderParameter.DefaultValue
   fullName: Beryl.RHI.Resources.ShaderParameter.DefaultValue
+- uid: Beryl.RHI.Resources.ShaderValue
+  commentId: T:Beryl.RHI.Resources.ShaderValue
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.ShaderValue.html
+  name: ShaderValue
+  nameWithType: ShaderValue
+  fullName: Beryl.RHI.Resources.ShaderValue
 - uid: Beryl.RHI.Resources.ShaderParameter.#ctor*
   commentId: Overload:Beryl.RHI.Resources.ShaderParameter.#ctor
-  href: Beryl.RHI.Resources.ShaderParameter.html#Beryl_RHI_Resources_ShaderParameter__ctor_System_String_Beryl_RHI_Resources_ShaderParameter_ParamType_System_Object_
+  href: Beryl.RHI.Resources.ShaderParameter.html#Beryl_RHI_Resources_ShaderParameter__ctor_System_String_Beryl_RHI_Resources_ShaderParameter_ParamType_Beryl_RHI_Resources_ShaderValue_
   name: ShaderParameter
   nameWithType: ShaderParameter.ShaderParameter
   fullName: Beryl.RHI.Resources.ShaderParameter.ShaderParameter

@@ -15,7 +15,7 @@ items:
   source:
     id: IBindableResource
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 57
+    startLine: 62
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources

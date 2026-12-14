@@ -5,12 +5,17 @@ items:
   id: RenderingModule
   parent: Beryl.Rendering
   children:
+  - Beryl.Rendering.RenderingModule.Backend
+  - Beryl.Rendering.RenderingModule.CurrentFrame
+  - Beryl.Rendering.RenderingModule.Device
   - Beryl.Rendering.RenderingModule.Dispose
   - Beryl.Rendering.RenderingModule.Initialize
   - Beryl.Rendering.RenderingModule.OnResize(System.Int32,System.Int32)
   - Beryl.Rendering.RenderingModule.Pipeline
+  - Beryl.Rendering.RenderingModule.Present
   - Beryl.Rendering.RenderingModule.QueueObject(Beryl.Rendering.IClientRenderable,Beryl.Math.Matrix4x4)
   - Beryl.Rendering.RenderingModule.Render
+  - Beryl.Rendering.RenderingModule.SubmitCommandBuffer(Beryl.RHI.ICommandBuffer)
   langs:
   - csharp
   - vb
@@ -21,7 +26,7 @@ items:
   source:
     id: RenderingModule
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
-    startLine: 18
+    startLine: 20
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -58,7 +63,7 @@ items:
   source:
     id: Pipeline
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
-    startLine: 24
+    startLine: 26
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -71,6 +76,87 @@ items:
       type: Beryl.Rendering.Pipelines.RenderPipeline
     content.vb: Public Property Pipeline As RenderPipeline
   overload: Beryl.Rendering.RenderingModule.Pipeline*
+- uid: Beryl.Rendering.RenderingModule.Backend
+  commentId: P:Beryl.Rendering.RenderingModule.Backend
+  id: Backend
+  parent: Beryl.Rendering.RenderingModule
+  langs:
+  - csharp
+  - vb
+  name: Backend
+  nameWithType: RenderingModule.Backend
+  fullName: Beryl.Rendering.RenderingModule.Backend
+  type: Property
+  source:
+    id: Backend
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
+    startLine: 29
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering
+  summary: The renderer backend in use.
+  example: []
+  syntax:
+    content: public RendererBackend Backend { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.RendererBackend
+    content.vb: Public Property Backend As RendererBackend
+  overload: Beryl.Rendering.RenderingModule.Backend*
+- uid: Beryl.Rendering.RenderingModule.Device
+  commentId: P:Beryl.Rendering.RenderingModule.Device
+  id: Device
+  parent: Beryl.Rendering.RenderingModule
+  langs:
+  - csharp
+  - vb
+  name: Device
+  nameWithType: RenderingModule.Device
+  fullName: Beryl.Rendering.RenderingModule.Device
+  type: Property
+  source:
+    id: Device
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
+    startLine: 32
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering
+  summary: The lower-level <xref href="Beryl.RHI.IGraphicsDevice" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public IGraphicsDevice Device { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.IGraphicsDevice
+    content.vb: Public Property Device As IGraphicsDevice
+  overload: Beryl.Rendering.RenderingModule.Device*
+- uid: Beryl.Rendering.RenderingModule.CurrentFrame
+  commentId: P:Beryl.Rendering.RenderingModule.CurrentFrame
+  id: CurrentFrame
+  parent: Beryl.Rendering.RenderingModule
+  langs:
+  - csharp
+  - vb
+  name: CurrentFrame
+  nameWithType: RenderingModule.CurrentFrame
+  fullName: Beryl.Rendering.RenderingModule.CurrentFrame
+  type: Property
+  source:
+    id: CurrentFrame
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
+    startLine: 35
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering
+  summary: Incremented every rendered frame.
+  example: []
+  syntax:
+    content: public ulong CurrentFrame { get; }
+    parameters: []
+    return:
+      type: System.UInt64
+    content.vb: Public Property CurrentFrame As ULong
+  overload: Beryl.Rendering.RenderingModule.CurrentFrame*
 - uid: Beryl.Rendering.RenderingModule.Initialize
   commentId: M:Beryl.Rendering.RenderingModule.Initialize
   id: Initialize
@@ -85,7 +171,7 @@ items:
   source:
     id: Initialize
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
-    startLine: 27
+    startLine: 38
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -110,7 +196,7 @@ items:
   source:
     id: Render
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
-    startLine: 39
+    startLine: 47
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -118,6 +204,30 @@ items:
     content: public void Render()
     content.vb: Public Sub Render()
   overload: Beryl.Rendering.RenderingModule.Render*
+- uid: Beryl.Rendering.RenderingModule.Present
+  commentId: M:Beryl.Rendering.RenderingModule.Present
+  id: Present
+  parent: Beryl.Rendering.RenderingModule
+  langs:
+  - csharp
+  - vb
+  name: Present()
+  nameWithType: RenderingModule.Present()
+  fullName: Beryl.Rendering.RenderingModule.Present()
+  type: Method
+  source:
+    id: Present
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
+    startLine: 72
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering
+  summary: Presents the current frame.
+  example: []
+  syntax:
+    content: public void Present()
+    content.vb: Public Sub Present()
+  overload: Beryl.Rendering.RenderingModule.Present*
 - uid: Beryl.Rendering.RenderingModule.Dispose
   commentId: M:Beryl.Rendering.RenderingModule.Dispose
   id: Dispose
@@ -132,7 +242,7 @@ items:
   source:
     id: Dispose
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
-    startLine: 64
+    startLine: 81
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -158,7 +268,7 @@ items:
   source:
     id: QueueObject
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
-    startLine: 77
+    startLine: 94
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -189,7 +299,7 @@ items:
   source:
     id: OnResize
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
-    startLine: 79
+    startLine: 96
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -205,6 +315,33 @@ items:
   nameWithType.vb: RenderingModule.OnResize(Integer, Integer)
   fullName.vb: Beryl.Rendering.RenderingModule.OnResize(Integer, Integer)
   name.vb: OnResize(Integer, Integer)
+- uid: Beryl.Rendering.RenderingModule.SubmitCommandBuffer(Beryl.RHI.ICommandBuffer)
+  commentId: M:Beryl.Rendering.RenderingModule.SubmitCommandBuffer(Beryl.RHI.ICommandBuffer)
+  id: SubmitCommandBuffer(Beryl.RHI.ICommandBuffer)
+  parent: Beryl.Rendering.RenderingModule
+  langs:
+  - csharp
+  - vb
+  name: SubmitCommandBuffer(ICommandBuffer)
+  nameWithType: RenderingModule.SubmitCommandBuffer(ICommandBuffer)
+  fullName: Beryl.Rendering.RenderingModule.SubmitCommandBuffer(Beryl.RHI.ICommandBuffer)
+  type: Method
+  source:
+    id: SubmitCommandBuffer
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\RenderingModule.cs
+    startLine: 99
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering
+  summary: Submits the given <xref href="Beryl.RHI.ICommandBuffer" data-throw-if-not-resolved="false"></xref> to be ran.
+  example: []
+  syntax:
+    content: public void SubmitCommandBuffer(ICommandBuffer commandBuffer)
+    parameters:
+    - id: commandBuffer
+      type: Beryl.RHI.ICommandBuffer
+    content.vb: Public Sub SubmitCommandBuffer(commandBuffer As ICommandBuffer)
+  overload: Beryl.Rendering.RenderingModule.SubmitCommandBuffer*
 references:
 - uid: Beryl.Rendering
   commentId: N:Beryl.Rendering
@@ -552,6 +689,71 @@ references:
   - uid: Beryl.Rendering.Pipelines
     name: Pipelines
     href: Beryl.Rendering.Pipelines.html
+- uid: Beryl.Rendering.RenderingModule.Backend*
+  commentId: Overload:Beryl.Rendering.RenderingModule.Backend
+  href: Beryl.Rendering.RenderingModule.html#Beryl_Rendering_RenderingModule_Backend
+  name: Backend
+  nameWithType: RenderingModule.Backend
+  fullName: Beryl.Rendering.RenderingModule.Backend
+- uid: Beryl.RHI.RendererBackend
+  commentId: T:Beryl.RHI.RendererBackend
+  parent: Beryl.RHI
+  href: Beryl.RHI.RendererBackend.html
+  name: RendererBackend
+  nameWithType: RendererBackend
+  fullName: Beryl.RHI.RendererBackend
+- uid: Beryl.RHI
+  commentId: N:Beryl.RHI
+  href: Beryl.html
+  name: Beryl.RHI
+  nameWithType: Beryl.RHI
+  fullName: Beryl.RHI
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+- uid: Beryl.RHI.IGraphicsDevice
+  commentId: T:Beryl.RHI.IGraphicsDevice
+  parent: Beryl.RHI
+  href: Beryl.RHI.IGraphicsDevice.html
+  name: IGraphicsDevice
+  nameWithType: IGraphicsDevice
+  fullName: Beryl.RHI.IGraphicsDevice
+- uid: Beryl.Rendering.RenderingModule.Device*
+  commentId: Overload:Beryl.Rendering.RenderingModule.Device
+  href: Beryl.Rendering.RenderingModule.html#Beryl_Rendering_RenderingModule_Device
+  name: Device
+  nameWithType: RenderingModule.Device
+  fullName: Beryl.Rendering.RenderingModule.Device
+- uid: Beryl.Rendering.RenderingModule.CurrentFrame*
+  commentId: Overload:Beryl.Rendering.RenderingModule.CurrentFrame
+  href: Beryl.Rendering.RenderingModule.html#Beryl_Rendering_RenderingModule_CurrentFrame
+  name: CurrentFrame
+  nameWithType: RenderingModule.CurrentFrame
+  fullName: Beryl.Rendering.RenderingModule.CurrentFrame
+- uid: System.UInt64
+  commentId: T:System.UInt64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.uint64
+  name: ulong
+  nameWithType: ulong
+  fullName: ulong
+  nameWithType.vb: ULong
+  fullName.vb: ULong
+  name.vb: ULong
 - uid: Beryl.Common.ModuleManager.InitializeAll
   commentId: M:Beryl.Common.ModuleManager.InitializeAll
   href: Beryl.Common.ModuleManager.html#Beryl_Common_ModuleManager_InitializeAll
@@ -601,6 +803,12 @@ references:
   name: Render
   nameWithType: RenderingModule.Render
   fullName: Beryl.Rendering.RenderingModule.Render
+- uid: Beryl.Rendering.RenderingModule.Present*
+  commentId: Overload:Beryl.Rendering.RenderingModule.Present
+  href: Beryl.Rendering.RenderingModule.html#Beryl_Rendering_RenderingModule_Present
+  name: Present
+  nameWithType: RenderingModule.Present
+  fullName: Beryl.Rendering.RenderingModule.Present
 - uid: Beryl.Common.ModuleManager.DisposeAll
   commentId: M:Beryl.Common.ModuleManager.DisposeAll
   href: Beryl.Common.ModuleManager.html#Beryl_Common_ModuleManager_DisposeAll
@@ -709,3 +917,16 @@ references:
   nameWithType.vb: Integer
   fullName.vb: Integer
   name.vb: Integer
+- uid: Beryl.RHI.ICommandBuffer
+  commentId: T:Beryl.RHI.ICommandBuffer
+  parent: Beryl.RHI
+  href: Beryl.RHI.ICommandBuffer.html
+  name: ICommandBuffer
+  nameWithType: ICommandBuffer
+  fullName: Beryl.RHI.ICommandBuffer
+- uid: Beryl.Rendering.RenderingModule.SubmitCommandBuffer*
+  commentId: Overload:Beryl.Rendering.RenderingModule.SubmitCommandBuffer
+  href: Beryl.Rendering.RenderingModule.html#Beryl_Rendering_RenderingModule_SubmitCommandBuffer_Beryl_RHI_ICommandBuffer_
+  name: SubmitCommandBuffer
+  nameWithType: RenderingModule.SubmitCommandBuffer
+  fullName: Beryl.Rendering.RenderingModule.SubmitCommandBuffer

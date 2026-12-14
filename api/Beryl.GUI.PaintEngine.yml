@@ -5,7 +5,16 @@ items:
   id: PaintEngine
   parent: Beryl.GUI
   children:
+  - Beryl.GUI.PaintEngine.CoordinateScale
   - Beryl.GUI.PaintEngine.DrawRect(Beryl.Math.Rect,Beryl.Math.Color)
+  - Beryl.GUI.PaintEngine.DrawRectOutline(Beryl.Math.Rect,Beryl.Math.Color,System.Single)
+  - Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners)
+  - Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners,Beryl.Math.Color,System.Single)
+  - Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,System.Single)
+  - Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners,System.Single)
+  - Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect,Beryl.Math.Color,System.Single,System.Single)
+  - Beryl.GUI.PaintEngine.DrawText(System.String,Beryl.Math.Vector2,Beryl.Math.Color,Beryl.GUI.Font,System.Nullable{System.Single},Beryl.GUI.Styles.FontWeight)
+  - Beryl.GUI.PaintEngine.DrawTexture(Beryl.Math.Rect,Beryl.Rendering.Resources.Texture)
   langs:
   - csharp
   - vb
@@ -16,7 +25,7 @@ items:
   source:
     id: PaintEngine
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
-    startLine: 10
+    startLine: 17
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI
@@ -35,6 +44,33 @@ items:
   - System.Object.MemberwiseClone
   - System.Object.ReferenceEquals(System.Object,System.Object)
   - System.Object.ToString
+- uid: Beryl.GUI.PaintEngine.CoordinateScale
+  commentId: P:Beryl.GUI.PaintEngine.CoordinateScale
+  id: CoordinateScale
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: CoordinateScale
+  nameWithType: PaintEngine.CoordinateScale
+  fullName: Beryl.GUI.PaintEngine.CoordinateScale
+  type: Property
+  source:
+    id: CoordinateScale
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 20
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Framebuffer pixels per logical unit.
+  example: []
+  syntax:
+    content: public Vector2 CoordinateScale { get; set; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public Property CoordinateScale As Vector2
+  overload: Beryl.GUI.PaintEngine.CoordinateScale*
 - uid: Beryl.GUI.PaintEngine.DrawRect(Beryl.Math.Rect,Beryl.Math.Color)
   commentId: M:Beryl.GUI.PaintEngine.DrawRect(Beryl.Math.Rect,Beryl.Math.Color)
   id: DrawRect(Beryl.Math.Rect,Beryl.Math.Color)
@@ -49,11 +85,11 @@ items:
   source:
     id: DrawRect
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
-    startLine: 13
+    startLine: 27
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI
-  summary: Draws the given <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> with the given <xref href="Beryl.Math.Color" data-throw-if-not-resolved="false"></xref> on the frame this was called from.
+  summary: Queues the given <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> to be drawn with the specified <xref href="Beryl.Math.Color" data-throw-if-not-resolved="false"></xref>.
   example: []
   syntax:
     content: public void DrawRect(Rect rect, Color color)
@@ -64,6 +100,284 @@ items:
       type: Beryl.Math.Color
     content.vb: Public Sub DrawRect(rect As Rect, color As Color)
   overload: Beryl.GUI.PaintEngine.DrawRect*
+- uid: Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,System.Single)
+  commentId: M:Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,System.Single)
+  id: DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,System.Single)
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: DrawRoundedRect(Rect, Color, float)
+  nameWithType: PaintEngine.DrawRoundedRect(Rect, Color, float)
+  fullName: Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect, Beryl.Math.Color, float)
+  type: Method
+  source:
+    id: DrawRoundedRect
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 30
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Queues the given <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> to be drawn with rounded edges.
+  example: []
+  syntax:
+    content: public void DrawRoundedRect(Rect rect, Color color, float radius)
+    parameters:
+    - id: rect
+      type: Beryl.Math.Rect
+    - id: color
+      type: Beryl.Math.Color
+    - id: radius
+      type: System.Single
+    content.vb: Public Sub DrawRoundedRect(rect As Rect, color As Color, radius As Single)
+  overload: Beryl.GUI.PaintEngine.DrawRoundedRect*
+  nameWithType.vb: PaintEngine.DrawRoundedRect(Rect, Color, Single)
+  fullName.vb: Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect, Beryl.Math.Color, Single)
+  name.vb: DrawRoundedRect(Rect, Color, Single)
+- uid: Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners)
+  commentId: M:Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners)
+  id: DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners)
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: DrawRoundedRect(Rect, Color, Corners)
+  nameWithType: PaintEngine.DrawRoundedRect(Rect, Color, Corners)
+  fullName: Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect, Beryl.Math.Color, Beryl.GUI.Styles.Corners)
+  type: Method
+  source:
+    id: DrawRoundedRect
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 33
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Queues the given <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> to be drawn with rounded edges.
+  example: []
+  syntax:
+    content: public void DrawRoundedRect(Rect rect, Color color, Corners radius)
+    parameters:
+    - id: rect
+      type: Beryl.Math.Rect
+    - id: color
+      type: Beryl.Math.Color
+    - id: radius
+      type: Beryl.GUI.Styles.Corners
+    content.vb: Public Sub DrawRoundedRect(rect As Rect, color As Color, radius As Corners)
+  overload: Beryl.GUI.PaintEngine.DrawRoundedRect*
+- uid: Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners,Beryl.Math.Color,System.Single)
+  commentId: M:Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners,Beryl.Math.Color,System.Single)
+  id: DrawRoundedRect(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners,Beryl.Math.Color,System.Single)
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: DrawRoundedRect(Rect, Color, Corners, Color, float)
+  nameWithType: PaintEngine.DrawRoundedRect(Rect, Color, Corners, Color, float)
+  fullName: Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect, Beryl.Math.Color, Beryl.GUI.Styles.Corners, Beryl.Math.Color, float)
+  type: Method
+  source:
+    id: DrawRoundedRect
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 36
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Queues the given <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> to be drawn with rounded edges.
+  example: []
+  syntax:
+    content: public void DrawRoundedRect(Rect rect, Color color, Corners radius, Color outlineColor, float outlineWidth)
+    parameters:
+    - id: rect
+      type: Beryl.Math.Rect
+    - id: color
+      type: Beryl.Math.Color
+    - id: radius
+      type: Beryl.GUI.Styles.Corners
+    - id: outlineColor
+      type: Beryl.Math.Color
+    - id: outlineWidth
+      type: System.Single
+    content.vb: Public Sub DrawRoundedRect(rect As Rect, color As Color, radius As Corners, outlineColor As Color, outlineWidth As Single)
+  overload: Beryl.GUI.PaintEngine.DrawRoundedRect*
+  nameWithType.vb: PaintEngine.DrawRoundedRect(Rect, Color, Corners, Color, Single)
+  fullName.vb: Beryl.GUI.PaintEngine.DrawRoundedRect(Beryl.Math.Rect, Beryl.Math.Color, Beryl.GUI.Styles.Corners, Beryl.Math.Color, Single)
+  name.vb: DrawRoundedRect(Rect, Color, Corners, Color, Single)
+- uid: Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners,System.Single)
+  commentId: M:Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners,System.Single)
+  id: DrawRoundedRectOutline(Beryl.Math.Rect,Beryl.Math.Color,Beryl.GUI.Styles.Corners,System.Single)
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: DrawRoundedRectOutline(Rect, Color, Corners, float)
+  nameWithType: PaintEngine.DrawRoundedRectOutline(Rect, Color, Corners, float)
+  fullName: Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect, Beryl.Math.Color, Beryl.GUI.Styles.Corners, float)
+  type: Method
+  source:
+    id: DrawRoundedRectOutline
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 71
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Queues the given <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> to be drawn with rounded edges and a solid outline.
+  example: []
+  syntax:
+    content: public void DrawRoundedRectOutline(Rect rect, Color color, Corners radius, float width)
+    parameters:
+    - id: rect
+      type: Beryl.Math.Rect
+    - id: color
+      type: Beryl.Math.Color
+    - id: radius
+      type: Beryl.GUI.Styles.Corners
+    - id: width
+      type: System.Single
+    content.vb: Public Sub DrawRoundedRectOutline(rect As Rect, color As Color, radius As Corners, width As Single)
+  overload: Beryl.GUI.PaintEngine.DrawRoundedRectOutline*
+  nameWithType.vb: PaintEngine.DrawRoundedRectOutline(Rect, Color, Corners, Single)
+  fullName.vb: Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect, Beryl.Math.Color, Beryl.GUI.Styles.Corners, Single)
+  name.vb: DrawRoundedRectOutline(Rect, Color, Corners, Single)
+- uid: Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect,Beryl.Math.Color,System.Single,System.Single)
+  commentId: M:Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect,Beryl.Math.Color,System.Single,System.Single)
+  id: DrawRoundedRectOutline(Beryl.Math.Rect,Beryl.Math.Color,System.Single,System.Single)
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: DrawRoundedRectOutline(Rect, Color, float, float)
+  nameWithType: PaintEngine.DrawRoundedRectOutline(Rect, Color, float, float)
+  fullName: Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect, Beryl.Math.Color, float, float)
+  type: Method
+  source:
+    id: DrawRoundedRectOutline
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 74
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Queues the given <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> to be drawn with rounded edges and a solid outline.
+  example: []
+  syntax:
+    content: public void DrawRoundedRectOutline(Rect rect, Color color, float radius, float width)
+    parameters:
+    - id: rect
+      type: Beryl.Math.Rect
+    - id: color
+      type: Beryl.Math.Color
+    - id: radius
+      type: System.Single
+    - id: width
+      type: System.Single
+    content.vb: Public Sub DrawRoundedRectOutline(rect As Rect, color As Color, radius As Single, width As Single)
+  overload: Beryl.GUI.PaintEngine.DrawRoundedRectOutline*
+  nameWithType.vb: PaintEngine.DrawRoundedRectOutline(Rect, Color, Single, Single)
+  fullName.vb: Beryl.GUI.PaintEngine.DrawRoundedRectOutline(Beryl.Math.Rect, Beryl.Math.Color, Single, Single)
+  name.vb: DrawRoundedRectOutline(Rect, Color, Single, Single)
+- uid: Beryl.GUI.PaintEngine.DrawRectOutline(Beryl.Math.Rect,Beryl.Math.Color,System.Single)
+  commentId: M:Beryl.GUI.PaintEngine.DrawRectOutline(Beryl.Math.Rect,Beryl.Math.Color,System.Single)
+  id: DrawRectOutline(Beryl.Math.Rect,Beryl.Math.Color,System.Single)
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: DrawRectOutline(Rect, Color, float)
+  nameWithType: PaintEngine.DrawRectOutline(Rect, Color, float)
+  fullName: Beryl.GUI.PaintEngine.DrawRectOutline(Beryl.Math.Rect, Beryl.Math.Color, float)
+  type: Method
+  source:
+    id: DrawRectOutline
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 77
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Queues the given <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> to be drawn with a solid outline.
+  example: []
+  syntax:
+    content: public void DrawRectOutline(Rect rect, Color color, float width)
+    parameters:
+    - id: rect
+      type: Beryl.Math.Rect
+    - id: color
+      type: Beryl.Math.Color
+    - id: width
+      type: System.Single
+    content.vb: Public Sub DrawRectOutline(rect As Rect, color As Color, width As Single)
+  overload: Beryl.GUI.PaintEngine.DrawRectOutline*
+  nameWithType.vb: PaintEngine.DrawRectOutline(Rect, Color, Single)
+  fullName.vb: Beryl.GUI.PaintEngine.DrawRectOutline(Beryl.Math.Rect, Beryl.Math.Color, Single)
+  name.vb: DrawRectOutline(Rect, Color, Single)
+- uid: Beryl.GUI.PaintEngine.DrawTexture(Beryl.Math.Rect,Beryl.Rendering.Resources.Texture)
+  commentId: M:Beryl.GUI.PaintEngine.DrawTexture(Beryl.Math.Rect,Beryl.Rendering.Resources.Texture)
+  id: DrawTexture(Beryl.Math.Rect,Beryl.Rendering.Resources.Texture)
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: DrawTexture(Rect, Texture)
+  nameWithType: PaintEngine.DrawTexture(Rect, Texture)
+  fullName: Beryl.GUI.PaintEngine.DrawTexture(Beryl.Math.Rect, Beryl.Rendering.Resources.Texture)
+  type: Method
+  source:
+    id: DrawTexture
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 80
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Queues the given <xref href="Beryl.Rendering.Resources.Texture" data-throw-if-not-resolved="false"></xref> to be drawn within the specified <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public void DrawTexture(Rect rect, Texture texture)
+    parameters:
+    - id: rect
+      type: Beryl.Math.Rect
+    - id: texture
+      type: Beryl.Rendering.Resources.Texture
+    content.vb: Public Sub DrawTexture(rect As Rect, texture As Texture)
+  overload: Beryl.GUI.PaintEngine.DrawTexture*
+- uid: Beryl.GUI.PaintEngine.DrawText(System.String,Beryl.Math.Vector2,Beryl.Math.Color,Beryl.GUI.Font,System.Nullable{System.Single},Beryl.GUI.Styles.FontWeight)
+  commentId: M:Beryl.GUI.PaintEngine.DrawText(System.String,Beryl.Math.Vector2,Beryl.Math.Color,Beryl.GUI.Font,System.Nullable{System.Single},Beryl.GUI.Styles.FontWeight)
+  id: DrawText(System.String,Beryl.Math.Vector2,Beryl.Math.Color,Beryl.GUI.Font,System.Nullable{System.Single},Beryl.GUI.Styles.FontWeight)
+  parent: Beryl.GUI.PaintEngine
+  langs:
+  - csharp
+  - vb
+  name: DrawText(string, Vector2, Color, Font, float?, FontWeight)
+  nameWithType: PaintEngine.DrawText(string, Vector2, Color, Font, float?, FontWeight)
+  fullName: Beryl.GUI.PaintEngine.DrawText(string, Beryl.Math.Vector2, Beryl.Math.Color, Beryl.GUI.Font, float?, Beryl.GUI.Styles.FontWeight)
+  type: Method
+  source:
+    id: DrawText
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\PaintEngine.cs
+    startLine: 107
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Queues the given text to be drawn with the specified <xref href="Beryl.GUI.Font" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public void DrawText(string text, Vector2 position, Color color, Font font, float? size = null, FontWeight weight = FontWeight.Normal)
+    parameters:
+    - id: text
+      type: System.String
+    - id: position
+      type: Beryl.Math.Vector2
+    - id: color
+      type: Beryl.Math.Color
+    - id: font
+      type: Beryl.GUI.Font
+    - id: size
+      type: System.Nullable{System.Single}
+    - id: weight
+      type: Beryl.GUI.Styles.FontWeight
+    content.vb: Public Sub DrawText(text As String, position As Vector2, color As Color, font As Font, size As Single? = Nothing, weight As FontWeight = FontWeight.Normal)
+  overload: Beryl.GUI.PaintEngine.DrawText*
+  nameWithType.vb: PaintEngine.DrawText(String, Vector2, Color, Font, Single?, FontWeight)
+  fullName.vb: Beryl.GUI.PaintEngine.DrawText(String, Beryl.Math.Vector2, Beryl.Math.Color, Beryl.GUI.Font, Single?, Beryl.GUI.Styles.FontWeight)
+  name.vb: DrawText(String, Vector2, Color, Font, Single?, FontWeight)
 references:
 - uid: Beryl.GUI
   commentId: N:Beryl.GUI
@@ -324,26 +638,19 @@ references:
   name: System
   nameWithType: System
   fullName: System
-- uid: Beryl.Math.Rect
-  commentId: T:Beryl.Math.Rect
+- uid: Beryl.GUI.PaintEngine.CoordinateScale*
+  commentId: Overload:Beryl.GUI.PaintEngine.CoordinateScale
+  href: Beryl.GUI.PaintEngine.html#Beryl_GUI_PaintEngine_CoordinateScale
+  name: CoordinateScale
+  nameWithType: PaintEngine.CoordinateScale
+  fullName: Beryl.GUI.PaintEngine.CoordinateScale
+- uid: Beryl.Math.Vector2
+  commentId: T:Beryl.Math.Vector2
   parent: Beryl.Math
-  href: Beryl.Math.Rect.html
-  name: Rect
-  nameWithType: Rect
-  fullName: Beryl.Math.Rect
-- uid: Beryl.Math.Color
-  commentId: T:Beryl.Math.Color
-  parent: Beryl.Math
-  href: Beryl.Math.Color.html
-  name: Color
-  nameWithType: Color
-  fullName: Beryl.Math.Color
-- uid: Beryl.GUI.PaintEngine.DrawRect*
-  commentId: Overload:Beryl.GUI.PaintEngine.DrawRect
-  href: Beryl.GUI.PaintEngine.html#Beryl_GUI_PaintEngine_DrawRect_Beryl_Math_Rect_Beryl_Math_Color_
-  name: DrawRect
-  nameWithType: PaintEngine.DrawRect
-  fullName: Beryl.GUI.PaintEngine.DrawRect
+  href: Beryl.Math.Vector2.html
+  name: Vector2
+  nameWithType: Vector2
+  fullName: Beryl.Math.Vector2
 - uid: Beryl.Math
   commentId: N:Beryl.Math
   href: Beryl.html
@@ -366,3 +673,214 @@ references:
   - uid: Beryl.Math
     name: Math
     href: Beryl.Math.html
+- uid: Beryl.Math.Rect
+  commentId: T:Beryl.Math.Rect
+  parent: Beryl.Math
+  href: Beryl.Math.Rect.html
+  name: Rect
+  nameWithType: Rect
+  fullName: Beryl.Math.Rect
+- uid: Beryl.Math.Color
+  commentId: T:Beryl.Math.Color
+  parent: Beryl.Math
+  href: Beryl.Math.Color.html
+  name: Color
+  nameWithType: Color
+  fullName: Beryl.Math.Color
+- uid: Beryl.GUI.PaintEngine.DrawRect*
+  commentId: Overload:Beryl.GUI.PaintEngine.DrawRect
+  href: Beryl.GUI.PaintEngine.html#Beryl_GUI_PaintEngine_DrawRect_Beryl_Math_Rect_Beryl_Math_Color_
+  name: DrawRect
+  nameWithType: PaintEngine.DrawRect
+  fullName: Beryl.GUI.PaintEngine.DrawRect
+- uid: Beryl.GUI.PaintEngine.DrawRoundedRect*
+  commentId: Overload:Beryl.GUI.PaintEngine.DrawRoundedRect
+  href: Beryl.GUI.PaintEngine.html#Beryl_GUI_PaintEngine_DrawRoundedRect_Beryl_Math_Rect_Beryl_Math_Color_System_Single_
+  name: DrawRoundedRect
+  nameWithType: PaintEngine.DrawRoundedRect
+  fullName: Beryl.GUI.PaintEngine.DrawRoundedRect
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Beryl.GUI.Styles.Corners
+  commentId: T:Beryl.GUI.Styles.Corners
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Corners.html
+  name: Corners
+  nameWithType: Corners
+  fullName: Beryl.GUI.Styles.Corners
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+- uid: Beryl.GUI.PaintEngine.DrawRoundedRectOutline*
+  commentId: Overload:Beryl.GUI.PaintEngine.DrawRoundedRectOutline
+  href: Beryl.GUI.PaintEngine.html#Beryl_GUI_PaintEngine_DrawRoundedRectOutline_Beryl_Math_Rect_Beryl_Math_Color_Beryl_GUI_Styles_Corners_System_Single_
+  name: DrawRoundedRectOutline
+  nameWithType: PaintEngine.DrawRoundedRectOutline
+  fullName: Beryl.GUI.PaintEngine.DrawRoundedRectOutline
+- uid: Beryl.GUI.PaintEngine.DrawRectOutline*
+  commentId: Overload:Beryl.GUI.PaintEngine.DrawRectOutline
+  href: Beryl.GUI.PaintEngine.html#Beryl_GUI_PaintEngine_DrawRectOutline_Beryl_Math_Rect_Beryl_Math_Color_System_Single_
+  name: DrawRectOutline
+  nameWithType: PaintEngine.DrawRectOutline
+  fullName: Beryl.GUI.PaintEngine.DrawRectOutline
+- uid: Beryl.Rendering.Resources.Texture
+  commentId: T:Beryl.Rendering.Resources.Texture
+  parent: Beryl.Rendering.Resources
+  href: Beryl.Rendering.Resources.Texture.html
+  name: Texture
+  nameWithType: Texture
+  fullName: Beryl.Rendering.Resources.Texture
+- uid: Beryl.GUI.PaintEngine.DrawTexture*
+  commentId: Overload:Beryl.GUI.PaintEngine.DrawTexture
+  href: Beryl.GUI.PaintEngine.html#Beryl_GUI_PaintEngine_DrawTexture_Beryl_Math_Rect_Beryl_Rendering_Resources_Texture_
+  name: DrawTexture
+  nameWithType: PaintEngine.DrawTexture
+  fullName: Beryl.GUI.PaintEngine.DrawTexture
+- uid: Beryl.Rendering.Resources
+  commentId: N:Beryl.Rendering.Resources
+  href: Beryl.html
+  name: Beryl.Rendering.Resources
+  nameWithType: Beryl.Rendering.Resources
+  fullName: Beryl.Rendering.Resources
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Rendering
+    name: Rendering
+    href: Beryl.Rendering.html
+  - name: .
+  - uid: Beryl.Rendering.Resources
+    name: Resources
+    href: Beryl.Rendering.Resources.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Rendering
+    name: Rendering
+    href: Beryl.Rendering.html
+  - name: .
+  - uid: Beryl.Rendering.Resources
+    name: Resources
+    href: Beryl.Rendering.Resources.html
+- uid: Beryl.GUI.Font
+  commentId: T:Beryl.GUI.Font
+  parent: Beryl.GUI
+  href: Beryl.GUI.Font.html
+  name: Font
+  nameWithType: Font
+  fullName: Beryl.GUI.Font
+- uid: Beryl.GUI.PaintEngine.DrawText*
+  commentId: Overload:Beryl.GUI.PaintEngine.DrawText
+  href: Beryl.GUI.PaintEngine.html#Beryl_GUI_PaintEngine_DrawText_System_String_Beryl_Math_Vector2_Beryl_Math_Color_Beryl_GUI_Font_System_Nullable_System_Single__Beryl_GUI_Styles_FontWeight_
+  name: DrawText
+  nameWithType: PaintEngine.DrawText
+  fullName: Beryl.GUI.PaintEngine.DrawText
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Nullable{System.Single}
+  commentId: T:System.Nullable{System.Single}
+  parent: System
+  definition: System.Nullable`1
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float?
+  nameWithType: float?
+  fullName: float?
+  nameWithType.vb: Single?
+  fullName.vb: Single?
+  name.vb: Single?
+  spec.csharp:
+  - uid: System.Single
+    name: float
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.single
+  - name: '?'
+  spec.vb:
+  - uid: System.Single
+    name: Single
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.single
+  - name: '?'
+- uid: Beryl.GUI.Styles.FontWeight
+  commentId: T:Beryl.GUI.Styles.FontWeight
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.FontWeight.html
+  name: FontWeight
+  nameWithType: FontWeight
+  fullName: Beryl.GUI.Styles.FontWeight
+- uid: System.Nullable`1
+  commentId: T:System.Nullable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  name: Nullable<T>
+  nameWithType: Nullable<T>
+  fullName: System.Nullable<T>
+  nameWithType.vb: Nullable(Of T)
+  fullName.vb: System.Nullable(Of T)
+  name.vb: Nullable(Of T)
+  spec.csharp:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Nullable`1
+    name: Nullable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.nullable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )

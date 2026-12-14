@@ -18,7 +18,7 @@ items:
   source:
     id: IShaderDefaultsProvider
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IShaderDefaultsProvider.cs
-    startLine: 13
+    startLine: 15
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -43,7 +43,7 @@ items:
   source:
     id: GetCameraBuffer
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IShaderDefaultsProvider.cs
-    startLine: 16
+    startLine: 18
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -72,7 +72,7 @@ items:
   source:
     id: GetObjectBuffer
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IShaderDefaultsProvider.cs
-    startLine: 19
+    startLine: 21
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -101,7 +101,7 @@ items:
   source:
     id: GetMaterialBuffer
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\IShaderDefaultsProvider.cs
-    startLine: 22
+    startLine: 24
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering

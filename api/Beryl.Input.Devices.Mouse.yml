@@ -9,6 +9,7 @@ items:
   - Beryl.Input.Devices.Mouse.CursorLocked
   - Beryl.Input.Devices.Mouse.IsButtonDown(Beryl.Input.Devices.Mouse.Button)
   - Beryl.Input.Devices.Mouse.MouseDelta
+  - Beryl.Input.Devices.Mouse.MousePosition
   - Beryl.Input.Devices.Mouse.Update
   langs:
   - csharp
@@ -92,6 +93,33 @@ items:
       type: Beryl.Math.Vector2
     content.vb: Public Property MouseDelta As Vector2
   overload: Beryl.Input.Devices.Mouse.MouseDelta*
+- uid: Beryl.Input.Devices.Mouse.MousePosition
+  commentId: P:Beryl.Input.Devices.Mouse.MousePosition
+  id: MousePosition
+  parent: Beryl.Input.Devices.Mouse
+  langs:
+  - csharp
+  - vb
+  name: MousePosition
+  nameWithType: Mouse.MousePosition
+  fullName: Beryl.Input.Devices.Mouse.MousePosition
+  type: Property
+  source:
+    id: MousePosition
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Input\Devices\Mouse.cs
+    startLine: 45
+  assemblies:
+  - Beryl.Input
+  namespace: Beryl.Input.Devices
+  summary: The current mouse position.
+  example: []
+  syntax:
+    content: public Vector2 MousePosition { get; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: Public ReadOnly Property MousePosition As Vector2
+  overload: Beryl.Input.Devices.Mouse.MousePosition*
 - uid: Beryl.Input.Devices.Mouse.#ctor(Silk.NET.Input.IMouse)
   commentId: M:Beryl.Input.Devices.Mouse.#ctor(Silk.NET.Input.IMouse)
   id: '#ctor(Silk.NET.Input.IMouse)'
@@ -106,7 +134,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Input\Devices\Mouse.cs
-    startLine: 45
+    startLine: 49
   assemblies:
   - Beryl.Input
   namespace: Beryl.Input.Devices
@@ -134,7 +162,7 @@ items:
   source:
     id: IsButtonDown
     path: E:\Beryl\Documentation\src\Modules\Beryl.Input\Devices\Mouse.cs
-    startLine: 48
+    startLine: 52
   assemblies:
   - Beryl.Input
   namespace: Beryl.Input.Devices
@@ -163,7 +191,7 @@ items:
   source:
     id: Update
     path: E:\Beryl\Documentation\src\Modules\Beryl.Input\Devices\Mouse.cs
-    startLine: 51
+    startLine: 55
   assemblies:
   - Beryl.Input
   namespace: Beryl.Input.Devices
@@ -478,6 +506,12 @@ references:
   - uid: Beryl.Math
     name: Math
     href: Beryl.Math.html
+- uid: Beryl.Input.Devices.Mouse.MousePosition*
+  commentId: Overload:Beryl.Input.Devices.Mouse.MousePosition
+  href: Beryl.Input.Devices.Mouse.html#Beryl_Input_Devices_Mouse_MousePosition
+  name: MousePosition
+  nameWithType: Mouse.MousePosition
+  fullName: Beryl.Input.Devices.Mouse.MousePosition
 - uid: Beryl.Input.Devices.Mouse.#ctor*
   commentId: Overload:Beryl.Input.Devices.Mouse.#ctor
   href: Beryl.Input.Devices.Mouse.html#Beryl_Input_Devices_Mouse__ctor_Silk_NET_Input_IMouse_

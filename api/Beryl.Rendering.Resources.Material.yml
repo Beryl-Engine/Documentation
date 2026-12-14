@@ -10,6 +10,7 @@ items:
   - Beryl.Rendering.Resources.Material.GetProperty``1(System.String)
   - Beryl.Rendering.Resources.Material.SetProperty``1(System.String,``0)
   - Beryl.Rendering.Resources.Material.Shader
+  - Beryl.Rendering.Resources.Material.TryGetProperty(System.String,System.Object@)
   langs:
   - csharp
   - vb
@@ -20,7 +21,7 @@ items:
   source:
     id: Material
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Material.cs
-    startLine: 11
+    startLine: 12
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -30,11 +31,13 @@ items:
     and its associated parameters, such as textures, colors, and numerical values.
   example: []
   syntax:
-    content: public class Material
-    content.vb: Public Class Material
+    content: 'public class Material : Resource'
+    content.vb: Public Class Material Inherits Resource
   inheritance:
   - System.Object
+  - Beryl.Common.Resources.Resource
   inheritedMembers:
+  - Beryl.Common.Resources.Resource.ID
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetHashCode
@@ -56,7 +59,7 @@ items:
   source:
     id: Shader
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Material.cs
-    startLine: 14
+    startLine: 15
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -83,7 +86,7 @@ items:
   source:
     id: Default
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Material.cs
-    startLine: 17
+    startLine: 18
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -110,7 +113,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Material.cs
-    startLine: 22
+    startLine: 23
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -140,7 +143,7 @@ items:
   source:
     id: SetProperty
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Material.cs
-    startLine: 40
+    startLine: 41
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -174,7 +177,7 @@ items:
   source:
     id: GetProperty
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Material.cs
-    startLine: 49
+    startLine: 50
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -194,6 +197,40 @@ items:
   nameWithType.vb: Material.GetProperty(Of T)(String)
   fullName.vb: Beryl.Rendering.Resources.Material.GetProperty(Of T)(String)
   name.vb: GetProperty(Of T)(String)
+- uid: Beryl.Rendering.Resources.Material.TryGetProperty(System.String,System.Object@)
+  commentId: M:Beryl.Rendering.Resources.Material.TryGetProperty(System.String,System.Object@)
+  id: TryGetProperty(System.String,System.Object@)
+  parent: Beryl.Rendering.Resources.Material
+  langs:
+  - csharp
+  - vb
+  name: TryGetProperty(string, out object?)
+  nameWithType: Material.TryGetProperty(string, out object?)
+  fullName: Beryl.Rendering.Resources.Material.TryGetProperty(string, out object?)
+  type: Method
+  source:
+    id: TryGetProperty
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Material.cs
+    startLine: 61
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Tries to get the value of a property from the material's shader.
+  example: []
+  syntax:
+    content: public bool TryGetProperty(string name, out object? value)
+    parameters:
+    - id: name
+      type: System.String
+    - id: value
+      type: System.Object
+    return:
+      type: System.Boolean
+    content.vb: Public Function TryGetProperty(name As String, value As Object) As Boolean
+  overload: Beryl.Rendering.Resources.Material.TryGetProperty*
+  nameWithType.vb: Material.TryGetProperty(String, Object)
+  fullName.vb: Beryl.Rendering.Resources.Material.TryGetProperty(String, Object)
+  name.vb: TryGetProperty(String, Object)
 references:
 - uid: Beryl.Rendering.Resources.Shader
   commentId: T:Beryl.Rendering.Resources.Shader
@@ -243,6 +280,20 @@ references:
   nameWithType.vb: Object
   fullName.vb: Object
   name.vb: Object
+- uid: Beryl.Common.Resources.Resource
+  commentId: T:Beryl.Common.Resources.Resource
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.Resource.html
+  name: Resource
+  nameWithType: Resource
+  fullName: Beryl.Common.Resources.Resource
+- uid: Beryl.Common.Resources.Resource.ID
+  commentId: P:Beryl.Common.Resources.Resource.ID
+  parent: Beryl.Common.Resources.Resource
+  href: Beryl.Common.Resources.Resource.html#Beryl_Common_Resources_Resource_ID
+  name: ID
+  nameWithType: Resource.ID
+  fullName: Beryl.Common.Resources.Resource.ID
 - uid: System.Object.Equals(System.Object)
   commentId: M:System.Object.Equals(System.Object)
   parent: System.Object
@@ -469,6 +520,36 @@ references:
   name: System
   nameWithType: System
   fullName: System
+- uid: Beryl.Common.Resources
+  commentId: N:Beryl.Common.Resources
+  href: Beryl.html
+  name: Beryl.Common.Resources
+  nameWithType: Beryl.Common.Resources
+  fullName: Beryl.Common.Resources
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
 - uid: Beryl.Rendering.Resources.Material.Shader*
   commentId: Overload:Beryl.Rendering.Resources.Material.Shader
   href: Beryl.Rendering.Resources.Material.html#Beryl_Rendering_Resources_Material_Shader
@@ -530,3 +611,20 @@ references:
   name: GetProperty
   nameWithType: Material.GetProperty
   fullName: Beryl.Rendering.Resources.Material.GetProperty
+- uid: Beryl.Rendering.Resources.Material.TryGetProperty*
+  commentId: Overload:Beryl.Rendering.Resources.Material.TryGetProperty
+  href: Beryl.Rendering.Resources.Material.html#Beryl_Rendering_Resources_Material_TryGetProperty_System_String_System_Object__
+  name: TryGetProperty
+  nameWithType: Material.TryGetProperty
+  fullName: Beryl.Rendering.Resources.Material.TryGetProperty
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean

@@ -8,8 +8,8 @@ items:
     name: Assemblies
     type: Namespace
     items:
-    - uid: Beryl.Assemblies.AssemblyModule
-      name: AssemblyModule
+    - uid: Beryl.Assemblies.Assemblies
+      name: Assemblies
       type: Class
     - uid: Beryl.Assemblies.BerylAssembly
       name: BerylAssembly
@@ -60,9 +60,6 @@ items:
     - uid: Beryl.Audio.AudioModule
       name: AudioModule
       type: Class
-    - uid: Beryl.Audio.AudioPhysics
-      name: AudioPhysics
-      type: Class
     - uid: Beryl.Audio.IAudioContext
       name: IAudioContext
       type: Interface
@@ -103,6 +100,15 @@ items:
       - uid: Beryl.Common.Resources.IResourceProvider
         name: IResourceProvider
         type: Interface
+      - uid: Beryl.Common.Resources.ProjectInfo
+        name: ProjectInfo
+        type: Class
+      - uid: Beryl.Common.Resources.Resource
+        name: Resource
+        type: Class
+      - uid: Beryl.Common.Resources.WindowInfo
+        name: WindowInfo
+        type: Struct
     - uid: Beryl.Common.Standard
       name: Standard
       type: Namespace
@@ -141,17 +147,108 @@ items:
     - uid: Beryl.Common.Window
       name: Window
       type: Class
+  - uid: Beryl.Editor.UI
+    name: Editor.UI
+    type: Namespace
+    items:
+    - uid: Beryl.Editor.UI.DockableWindow
+      name: DockableWindow
+      type: Class
+    - uid: Beryl.Editor.UI.Icons
+      name: Icons
+      type: Class
   - uid: Beryl.GUI
     name: GUI
     type: Namespace
     items:
+    - uid: Beryl.GUI.Input
+      name: Input
+      type: Namespace
+      items:
+      - uid: Beryl.GUI.Input.ICursorProvider
+        name: ICursorProvider
+        type: Interface
+    - uid: Beryl.GUI.Layouts
+      name: Layouts
+      type: Namespace
+      items:
+      - uid: Beryl.GUI.Layouts.AnchorLayout
+        name: AnchorLayout
+        type: Class
+      - uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+        name: AnchorLayout.AnchorPoint
+        type: Enum
+      - uid: Beryl.GUI.Layouts.Layout
+        name: Layout
+        type: Class
+      - uid: Beryl.GUI.Layouts.ListLayout
+        name: ListLayout
+        type: Class
+      - uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+        name: ListLayout.AxisAlignment
+        type: Enum
+      - uid: Beryl.GUI.Layouts.ListLayout.ListDirection
+        name: ListLayout.ListDirection
+        type: Enum
+      - uid: Beryl.GUI.Layouts.SizePolicy
+        name: SizePolicy
+        type: Enum
+      - uid: Beryl.GUI.Layouts.SizeRequest
+        name: SizeRequest
+        type: Struct
+    - uid: Beryl.GUI.Styles
+      name: Styles
+      type: Namespace
+      items:
+      - uid: Beryl.GUI.Styles.Corners
+        name: Corners
+        type: Struct
+      - uid: Beryl.GUI.Styles.FontWeight
+        name: FontWeight
+        type: Enum
+      - uid: Beryl.GUI.Styles.Style
+        name: Style
+        type: Class
+      - uid: Beryl.GUI.Styles.StyleRule
+        name: StyleRule
+        type: Struct
+      - uid: Beryl.GUI.Styles.StyleSheet
+        name: StyleSheet
+        type: Class
+      - uid: Beryl.GUI.Styles.TextAlign
+        name: TextAlign
+        type: Enum
+      - uid: Beryl.GUI.Styles.Thickness
+        name: Thickness
+        type: Struct
     - uid: Beryl.GUI.Widgets
       name: Widgets
       type: Namespace
       items:
+      - uid: Beryl.GUI.Widgets.Button
+        name: Button
+        type: Class
+      - uid: Beryl.GUI.Widgets.Checkbox
+        name: Checkbox
+        type: Class
+      - uid: Beryl.GUI.Widgets.Label
+        name: Label
+        type: Class
+      - uid: Beryl.GUI.Widgets.TextureDisplay
+        name: TextureDisplay
+        type: Class
       - uid: Beryl.GUI.Widgets.Widget
         name: Widget
         type: Class
+      - uid: Beryl.GUI.Widgets.WidgetCollection
+        name: WidgetCollection
+        type: Class
+    - uid: Beryl.GUI.Font
+      name: Font
+      type: Class
+    - uid: Beryl.GUI.FontGlyph
+      name: FontGlyph
+      type: Struct
     - uid: Beryl.GUI.GUIModule
       name: GUIModule
       type: Class
@@ -200,8 +297,8 @@ items:
     - uid: Beryl.Math.Color
       name: Color
       type: Struct
-    - uid: Beryl.Math.Math
-      name: Math
+    - uid: Beryl.Math.Mathematics
+      name: Mathematics
       type: Class
     - uid: Beryl.Math.Matrix4x4
       name: Matrix4x4
@@ -212,6 +309,9 @@ items:
     - uid: Beryl.Math.Rect
       name: Rect
       type: Struct
+    - uid: Beryl.Math.RectI
+      name: RectI
+      type: Struct
     - uid: Beryl.Math.Vector2
       name: Vector2
       type: Struct
@@ -220,6 +320,9 @@ items:
       type: Struct
     - uid: Beryl.Math.Vector3
       name: Vector3
+      type: Struct
+    - uid: Beryl.Math.Vector3I
+      name: Vector3I
       type: Struct
     - uid: Beryl.Math.Vector4
       name: Vector4
@@ -238,13 +341,13 @@ items:
         items:
         - uid: Beryl.Physics.Components.Colliders.BoxCollider
           name: BoxCollider
-          type: Class
-        - uid: Beryl.Physics.Components.Colliders.Collider
-          name: Collider
-          type: Class
+          type: Struct
+        - uid: Beryl.Physics.Components.Colliders.ICollider
+          name: ICollider
+          type: Interface
         - uid: Beryl.Physics.Components.Colliders.SphereCollider
           name: SphereCollider
-          type: Class
+          type: Struct
       - uid: Beryl.Physics.Components.RigidBody
         name: RigidBody
         type: Class
@@ -278,17 +381,29 @@ items:
       name: Resources
       type: Namespace
       items:
+      - uid: Beryl.RHI.Resources.BlendInfo
+        name: BlendInfo
+        type: Struct
       - uid: Beryl.RHI.Resources.BufferDescriptor
         name: BufferDescriptor
         type: Struct
       - uid: Beryl.RHI.Resources.BufferUsage
         name: BufferUsage
         type: Enum
+      - uid: Beryl.RHI.Resources.ComputePipelineDescriptor
+        name: ComputePipelineDescriptor
+        type: Struct
+      - uid: Beryl.RHI.Resources.DepthInfo
+        name: DepthInfo
+        type: Struct
       - uid: Beryl.RHI.Resources.IBindableResource
         name: IBindableResource
         type: Interface
       - uid: Beryl.RHI.Resources.IBuffer
         name: IBuffer
+        type: Interface
+      - uid: Beryl.RHI.Resources.IComputePipeline
+        name: IComputePipeline
         type: Interface
       - uid: Beryl.RHI.Resources.IFramebuffer
         name: IFramebuffer
@@ -362,6 +477,24 @@ items:
       - uid: Beryl.RHI.Resources.ShaderStages
         name: ShaderStages
         type: Enum
+      - uid: Beryl.RHI.Resources.ShaderValue
+        name: ShaderValue
+        type: Class
+      - uid: Beryl.RHI.Resources.ShaderValue.Float
+        name: ShaderValue.Float
+        type: Class
+      - uid: Beryl.RHI.Resources.ShaderValue.Int
+        name: ShaderValue.Int
+        type: Class
+      - uid: Beryl.RHI.Resources.ShaderValue.Matrix
+        name: ShaderValue.Matrix
+        type: Class
+      - uid: Beryl.RHI.Resources.ShaderValue.SampledTexture2D
+        name: ShaderValue.SampledTexture2D
+        type: Class
+      - uid: Beryl.RHI.Resources.ShaderValue.Vector
+        name: ShaderValue.Vector
+        type: Class
       - uid: Beryl.RHI.Resources.TextureDescriptor
         name: TextureDescriptor
         type: Struct
@@ -374,6 +507,15 @@ items:
       - uid: Beryl.RHI.Resources.TextureWrapMode
         name: TextureWrapMode
         type: Enum
+    - uid: Beryl.RHI.BlendFactor
+      name: BlendFactor
+      type: Enum
+    - uid: Beryl.RHI.BlendOperation
+      name: BlendOperation
+      type: Enum
+    - uid: Beryl.RHI.ComparisonMode
+      name: ComparisonMode
+      type: Enum
     - uid: Beryl.RHI.CullingMode
       name: CullingMode
       type: Enum
@@ -422,6 +564,15 @@ items:
       - uid: Beryl.Rendering.Entities.FlyController
         name: FlyController
         type: Class
+      - uid: Beryl.Rendering.Entities.Prop
+        name: Prop
+        type: Class
+      - uid: Beryl.Rendering.Entities.PropPhysicsMode
+        name: PropPhysicsMode
+        type: Enum
+      - uid: Beryl.Rendering.Entities.Skybox
+        name: Skybox
+        type: Class
     - uid: Beryl.Rendering.Pipelines
       name: Pipelines
       type: Namespace
@@ -432,6 +583,9 @@ items:
         items:
         - uid: Beryl.Rendering.Pipelines.Forward.ForwardRenderPipeline
           name: ForwardRenderPipeline
+          type: Class
+        - uid: Beryl.Rendering.Pipelines.Forward.GUIPass
+          name: GUIPass
           type: Class
         - uid: Beryl.Rendering.Pipelines.Forward.OpaquePass
           name: OpaquePass
@@ -450,6 +604,9 @@ items:
         name: Caches
         type: Namespace
         items:
+        - uid: Beryl.Rendering.Resources.Caches.ComputePipelineCache
+          name: ComputePipelineCache
+          type: Class
         - uid: Beryl.Rendering.Resources.Caches.NamedBufferCache
           name: NamedBufferCache
           type: Class
@@ -480,6 +637,9 @@ items:
         - uid: Beryl.Rendering.Resources.Caches.TextureViewCache
           name: TextureViewCache
           type: Class
+      - uid: Beryl.Rendering.Resources.BufferReadback`1
+        name: BufferReadback<T>
+        type: Class
       - uid: Beryl.Rendering.Resources.FrameCountedResource`1
         name: FrameCountedResource<T>
         type: Class
@@ -524,12 +684,6 @@ items:
       type: Interface
     - uid: Beryl.Rendering.RenderFrame
       name: RenderFrame
-      type: Struct
-    - uid: Beryl.Rendering.Renderer
-      name: Renderer
-      type: Class
-    - uid: Beryl.Rendering.RendererOptions
-      name: RendererOptions
       type: Struct
     - uid: Beryl.Rendering.RenderingModule
       name: RenderingModule

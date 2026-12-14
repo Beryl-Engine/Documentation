@@ -9,7 +9,9 @@ items:
   - Beryl.GUI.GUIModule.Initialize
   - Beryl.GUI.GUIModule.PaintEngine
   - Beryl.GUI.GUIModule.RootWidget
+  - Beryl.GUI.GUIModule.UIScale
   - Beryl.GUI.GUIModule.Update
+  - Beryl.GUI.GUIModule.UpdateLayout(Beryl.Math.Vector2)
   langs:
   - csharp
   - vb
@@ -20,7 +22,7 @@ items:
   source:
     id: GUIModule
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\GUIModule.cs
-    startLine: 11
+    startLine: 15
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI
@@ -57,10 +59,12 @@ items:
   source:
     id: PaintEngine
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\GUIModule.cs
-    startLine: 13
+    startLine: 18
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI
+  summary: The <xref href="Beryl.GUI.PaintEngine" data-throw-if-not-resolved="false"></xref> used to render <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>s.
+  example: []
   syntax:
     content: public PaintEngine PaintEngine { get; set; }
     parameters: []
@@ -82,10 +86,13 @@ items:
   source:
     id: RootWidget
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\GUIModule.cs
-    startLine: 15
+    startLine: 22
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI
+  summary: The root widget.
+  remarks: This is invisible and fills the entire viewport.
+  example: []
   syntax:
     content: public Widget RootWidget { get; set; }
     parameters: []
@@ -93,6 +100,60 @@ items:
       type: Beryl.GUI.Widgets.Widget
     content.vb: Public Property RootWidget As Widget
   overload: Beryl.GUI.GUIModule.RootWidget*
+- uid: Beryl.GUI.GUIModule.UIScale
+  commentId: P:Beryl.GUI.GUIModule.UIScale
+  id: UIScale
+  parent: Beryl.GUI.GUIModule
+  langs:
+  - csharp
+  - vb
+  name: UIScale
+  nameWithType: GUIModule.UIScale
+  fullName: Beryl.GUI.GUIModule.UIScale
+  type: Property
+  source:
+    id: UIScale
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\GUIModule.cs
+    startLine: 30
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: User scale applied in addition to the window's DPI scaling.
+  example: []
+  syntax:
+    content: public float UIScale { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property UIScale As Single
+  overload: Beryl.GUI.GUIModule.UIScale*
+- uid: Beryl.GUI.GUIModule.UpdateLayout(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.GUIModule.UpdateLayout(Beryl.Math.Vector2)
+  id: UpdateLayout(Beryl.Math.Vector2)
+  parent: Beryl.GUI.GUIModule
+  langs:
+  - csharp
+  - vb
+  name: UpdateLayout(Vector2)
+  nameWithType: GUIModule.UpdateLayout(Vector2)
+  fullName: Beryl.GUI.GUIModule.UpdateLayout(Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: UpdateLayout
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\GUIModule.cs
+    startLine: 33
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  summary: Measures and arranges the tree.
+  example: []
+  syntax:
+    content: public void UpdateLayout(Vector2 logicalViewport)
+    parameters:
+    - id: logicalViewport
+      type: Beryl.Math.Vector2
+    content.vb: Public Sub UpdateLayout(logicalViewport As Vector2)
+  overload: Beryl.GUI.GUIModule.UpdateLayout*
 - uid: Beryl.GUI.GUIModule.Initialize
   commentId: M:Beryl.GUI.GUIModule.Initialize
   id: Initialize
@@ -107,7 +168,7 @@ items:
   source:
     id: Initialize
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\GUIModule.cs
-    startLine: 18
+    startLine: 44
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI
@@ -132,7 +193,7 @@ items:
   source:
     id: Dispose
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\GUIModule.cs
-    startLine: 21
+    startLine: 57
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI
@@ -158,7 +219,7 @@ items:
   source:
     id: Update
     path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\GUIModule.cs
-    startLine: 28
+    startLine: 63
   assemblies:
   - Beryl.GUI
   namespace: Beryl.GUI
@@ -470,12 +531,6 @@ references:
   - uid: Beryl.Common
     name: Common
     href: Beryl.Common.html
-- uid: Beryl.GUI.GUIModule.PaintEngine*
-  commentId: Overload:Beryl.GUI.GUIModule.PaintEngine
-  href: Beryl.GUI.GUIModule.html#Beryl_GUI_GUIModule_PaintEngine
-  name: PaintEngine
-  nameWithType: GUIModule.PaintEngine
-  fullName: Beryl.GUI.GUIModule.PaintEngine
 - uid: Beryl.GUI.PaintEngine
   commentId: T:Beryl.GUI.PaintEngine
   parent: Beryl.GUI
@@ -483,12 +538,6 @@ references:
   name: PaintEngine
   nameWithType: PaintEngine
   fullName: Beryl.GUI.PaintEngine
-- uid: Beryl.GUI.GUIModule.RootWidget*
-  commentId: Overload:Beryl.GUI.GUIModule.RootWidget
-  href: Beryl.GUI.GUIModule.html#Beryl_GUI_GUIModule_RootWidget
-  name: RootWidget
-  nameWithType: GUIModule.RootWidget
-  fullName: Beryl.GUI.GUIModule.RootWidget
 - uid: Beryl.GUI.Widgets.Widget
   commentId: T:Beryl.GUI.Widgets.Widget
   parent: Beryl.GUI.Widgets
@@ -496,6 +545,12 @@ references:
   name: Widget
   nameWithType: Widget
   fullName: Beryl.GUI.Widgets.Widget
+- uid: Beryl.GUI.GUIModule.PaintEngine*
+  commentId: Overload:Beryl.GUI.GUIModule.PaintEngine
+  href: Beryl.GUI.GUIModule.html#Beryl_GUI_GUIModule_PaintEngine
+  name: PaintEngine
+  nameWithType: GUIModule.PaintEngine
+  fullName: Beryl.GUI.GUIModule.PaintEngine
 - uid: Beryl.GUI.Widgets
   commentId: N:Beryl.GUI.Widgets
   href: Beryl.html
@@ -526,6 +581,64 @@ references:
   - uid: Beryl.GUI.Widgets
     name: Widgets
     href: Beryl.GUI.Widgets.html
+- uid: Beryl.GUI.GUIModule.RootWidget*
+  commentId: Overload:Beryl.GUI.GUIModule.RootWidget
+  href: Beryl.GUI.GUIModule.html#Beryl_GUI_GUIModule_RootWidget
+  name: RootWidget
+  nameWithType: GUIModule.RootWidget
+  fullName: Beryl.GUI.GUIModule.RootWidget
+- uid: Beryl.GUI.GUIModule.UIScale*
+  commentId: Overload:Beryl.GUI.GUIModule.UIScale
+  href: Beryl.GUI.GUIModule.html#Beryl_GUI_GUIModule_UIScale
+  name: UIScale
+  nameWithType: GUIModule.UIScale
+  fullName: Beryl.GUI.GUIModule.UIScale
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Beryl.GUI.GUIModule.UpdateLayout*
+  commentId: Overload:Beryl.GUI.GUIModule.UpdateLayout
+  href: Beryl.GUI.GUIModule.html#Beryl_GUI_GUIModule_UpdateLayout_Beryl_Math_Vector2_
+  name: UpdateLayout
+  nameWithType: GUIModule.UpdateLayout
+  fullName: Beryl.GUI.GUIModule.UpdateLayout
+- uid: Beryl.Math.Vector2
+  commentId: T:Beryl.Math.Vector2
+  parent: Beryl.Math
+  href: Beryl.Math.Vector2.html
+  name: Vector2
+  nameWithType: Vector2
+  fullName: Beryl.Math.Vector2
+- uid: Beryl.Math
+  commentId: N:Beryl.Math
+  href: Beryl.html
+  name: Beryl.Math
+  nameWithType: Beryl.Math
+  fullName: Beryl.Math
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
 - uid: Beryl.Common.ModuleManager.InitializeAll
   commentId: M:Beryl.Common.ModuleManager.InitializeAll
   href: Beryl.Common.ModuleManager.html#Beryl_Common_ModuleManager_InitializeAll

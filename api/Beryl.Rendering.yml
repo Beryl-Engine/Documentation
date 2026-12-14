@@ -16,8 +16,6 @@ items:
   - Beryl.Rendering.IShaderDefaultsProvider
   - Beryl.Rendering.Pipelines
   - Beryl.Rendering.RenderFrame
-  - Beryl.Rendering.Renderer
-  - Beryl.Rendering.RendererOptions
   - Beryl.Rendering.RenderingModule
   - Beryl.Rendering.Resources
   - Beryl.Rendering.ShaderBaker
@@ -222,19 +220,6 @@ references:
   name: RenderFrame
   nameWithType: RenderFrame
   fullName: Beryl.Rendering.RenderFrame
-- uid: Beryl.Rendering.Renderer
-  commentId: T:Beryl.Rendering.Renderer
-  href: Beryl.Rendering.Renderer.html
-  name: Renderer
-  nameWithType: Renderer
-  fullName: Beryl.Rendering.Renderer
-- uid: Beryl.Rendering.RendererOptions
-  commentId: T:Beryl.Rendering.RendererOptions
-  parent: Beryl.Rendering
-  href: Beryl.Rendering.RendererOptions.html
-  name: RendererOptions
-  nameWithType: RendererOptions
-  fullName: Beryl.Rendering.RendererOptions
 - uid: Beryl.Rendering.RenderingModule
   commentId: T:Beryl.Rendering.RenderingModule
   href: Beryl.Rendering.RenderingModule.html

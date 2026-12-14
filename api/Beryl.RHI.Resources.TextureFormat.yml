@@ -5,6 +5,7 @@ items:
   id: TextureFormat
   parent: Beryl.RHI.Resources
   children:
+  - Beryl.RHI.Resources.TextureFormat.R8
   - Beryl.RHI.Resources.TextureFormat.RGB8
   - Beryl.RHI.Resources.TextureFormat.RGBA8
   langs:
@@ -68,6 +69,28 @@ items:
   namespace: Beryl.RHI.Resources
   syntax:
     content: RGB8 = 1
+    return:
+      type: Beryl.RHI.Resources.TextureFormat
+- uid: Beryl.RHI.Resources.TextureFormat.R8
+  commentId: F:Beryl.RHI.Resources.TextureFormat.R8
+  id: R8
+  parent: Beryl.RHI.Resources.TextureFormat
+  langs:
+  - csharp
+  - vb
+  name: R8
+  nameWithType: TextureFormat.R8
+  fullName: Beryl.RHI.Resources.TextureFormat.R8
+  type: Field
+  source:
+    id: R8
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
+    startLine: 12
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: R8 = 2
     return:
       type: Beryl.RHI.Resources.TextureFormat
 references:

@@ -5,21 +5,19 @@ items:
   id: RigidBody
   parent: Beryl.Physics.Components
   children:
-  - Beryl.Physics.Components.RigidBody.AddBoxCollider(System.Single,System.Single,System.Single)
+  - Beryl.Physics.Components.RigidBody.#ctor
   - Beryl.Physics.Components.RigidBody.AddForce(Beryl.Math.Vector3)
-  - Beryl.Physics.Components.RigidBody.AddSphereCollider(System.Single)
   - Beryl.Physics.Components.RigidBody.AffectedByGravity
   - Beryl.Physics.Components.RigidBody.AngularVelocity
+  - Beryl.Physics.Components.RigidBody.Colliders
   - Beryl.Physics.Components.RigidBody.Damping
   - Beryl.Physics.Components.RigidBody.Destroy
   - Beryl.Physics.Components.RigidBody.Friction
   - Beryl.Physics.Components.RigidBody.IsStatic
   - Beryl.Physics.Components.RigidBody.Mass
-  - Beryl.Physics.Components.RigidBody.OnCollisionEnter
-  - Beryl.Physics.Components.RigidBody.OnCollisionExit
+  - Beryl.Physics.Components.RigidBody.MovePosition(Beryl.Math.Vector3)
   - Beryl.Physics.Components.RigidBody.Orientation
   - Beryl.Physics.Components.RigidBody.Position
-  - Beryl.Physics.Components.RigidBody.RemoveCollider(System.Int32)
   - Beryl.Physics.Components.RigidBody.Restitution
   - Beryl.Physics.Components.RigidBody.Start
   - Beryl.Physics.Components.RigidBody.Update
@@ -34,7 +32,7 @@ items:
   source:
     id: RigidBody
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 13
+    startLine: 16
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -56,6 +54,33 @@ items:
   - System.Object.MemberwiseClone
   - System.Object.ReferenceEquals(System.Object,System.Object)
   - System.Object.ToString
+- uid: Beryl.Physics.Components.RigidBody.Colliders
+  commentId: P:Beryl.Physics.Components.RigidBody.Colliders
+  id: Colliders
+  parent: Beryl.Physics.Components.RigidBody
+  langs:
+  - csharp
+  - vb
+  name: Colliders
+  nameWithType: RigidBody.Colliders
+  fullName: Beryl.Physics.Components.RigidBody.Colliders
+  type: Property
+  source:
+    id: Colliders
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
+    startLine: 21
+  assemblies:
+  - Beryl.Physics
+  namespace: Beryl.Physics.Components
+  summary: All <xref href="Beryl.Physics.Components.Colliders.ICollider" data-throw-if-not-resolved="false"></xref>s that define the shape of this <xref href="Beryl.Physics.Components.RigidBody" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public ObservableCollection<ICollider> Colliders { get; }
+    parameters: []
+    return:
+      type: System.Collections.ObjectModel.ObservableCollection{Beryl.Physics.Components.Colliders.ICollider}
+    content.vb: Public ReadOnly Property Colliders As ObservableCollection(Of ICollider)
+  overload: Beryl.Physics.Components.RigidBody.Colliders*
 - uid: Beryl.Physics.Components.RigidBody.IsStatic
   commentId: P:Beryl.Physics.Components.RigidBody.IsStatic
   id: IsStatic
@@ -70,7 +95,7 @@ items:
   source:
     id: IsStatic
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 18
+    startLine: 24
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -96,7 +121,7 @@ items:
   source:
     id: AffectedByGravity
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 25
+    startLine: 27
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -122,7 +147,7 @@ items:
   source:
     id: Mass
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 32
+    startLine: 30
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -148,7 +173,7 @@ items:
   source:
     id: Friction
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 39
+    startLine: 33
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -174,7 +199,7 @@ items:
   source:
     id: Restitution
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 46
+    startLine: 36
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -200,7 +225,7 @@ items:
   source:
     id: Position
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 53
+    startLine: 39
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -226,7 +251,7 @@ items:
   source:
     id: Orientation
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 60
+    startLine: 42
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -252,7 +277,7 @@ items:
   source:
     id: Velocity
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 67
+    startLine: 45
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -278,7 +303,7 @@ items:
   source:
     id: AngularVelocity
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 74
+    startLine: 48
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -304,7 +329,7 @@ items:
   source:
     id: Damping
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 81
+    startLine: 51
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -316,6 +341,31 @@ items:
       type: Beryl.Math.Vector2
     content.vb: Public Property Damping As Vector2
   overload: Beryl.Physics.Components.RigidBody.Damping*
+- uid: Beryl.Physics.Components.RigidBody.#ctor
+  commentId: M:Beryl.Physics.Components.RigidBody.#ctor
+  id: '#ctor'
+  parent: Beryl.Physics.Components.RigidBody
+  langs:
+  - csharp
+  - vb
+  name: RigidBody()
+  nameWithType: RigidBody.RigidBody()
+  fullName: Beryl.Physics.Components.RigidBody.RigidBody()
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
+    startLine: 53
+  assemblies:
+  - Beryl.Physics
+  namespace: Beryl.Physics.Components
+  syntax:
+    content: public RigidBody()
+    content.vb: Public Sub New()
+  overload: Beryl.Physics.Components.RigidBody.#ctor*
+  nameWithType.vb: RigidBody.New()
+  fullName.vb: Beryl.Physics.Components.RigidBody.New()
+  name.vb: New()
 - uid: Beryl.Physics.Components.RigidBody.Start
   commentId: M:Beryl.Physics.Components.RigidBody.Start
   id: Start
@@ -330,7 +380,7 @@ items:
   source:
     id: Start
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 88
+    startLine: 62
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -355,7 +405,7 @@ items:
   source:
     id: Update
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 98
+    startLine: 70
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
@@ -380,112 +430,17 @@ items:
   source:
     id: Destroy
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 108
+    startLine: 82
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
-  summary: Called when the component is destroyed.
+  summary: Called when <xref href="Beryl.Scenes.Components.Component.Entity" data-throw-if-not-resolved="false"></xref> requests this component is destroyed.
   example: []
   syntax:
     content: public override void Destroy()
     content.vb: Public Overrides Sub Destroy()
   overridden: Beryl.Scenes.Components.Component.Destroy
   overload: Beryl.Physics.Components.RigidBody.Destroy*
-- uid: Beryl.Physics.Components.RigidBody.AddBoxCollider(System.Single,System.Single,System.Single)
-  commentId: M:Beryl.Physics.Components.RigidBody.AddBoxCollider(System.Single,System.Single,System.Single)
-  id: AddBoxCollider(System.Single,System.Single,System.Single)
-  parent: Beryl.Physics.Components.RigidBody
-  langs:
-  - csharp
-  - vb
-  name: AddBoxCollider(float, float, float)
-  nameWithType: RigidBody.AddBoxCollider(float, float, float)
-  fullName: Beryl.Physics.Components.RigidBody.AddBoxCollider(float, float, float)
-  type: Method
-  source:
-    id: AddBoxCollider
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 118
-  assemblies:
-  - Beryl.Physics
-  namespace: Beryl.Physics.Components
-  example: []
-  syntax:
-    content: public int AddBoxCollider(float width, float height, float depth)
-    parameters:
-    - id: width
-      type: System.Single
-    - id: height
-      type: System.Single
-    - id: depth
-      type: System.Single
-    return:
-      type: System.Int32
-    content.vb: Public Function AddBoxCollider(width As Single, height As Single, depth As Single) As Integer
-  overload: Beryl.Physics.Components.RigidBody.AddBoxCollider*
-  nameWithType.vb: RigidBody.AddBoxCollider(Single, Single, Single)
-  fullName.vb: Beryl.Physics.Components.RigidBody.AddBoxCollider(Single, Single, Single)
-  name.vb: AddBoxCollider(Single, Single, Single)
-- uid: Beryl.Physics.Components.RigidBody.AddSphereCollider(System.Single)
-  commentId: M:Beryl.Physics.Components.RigidBody.AddSphereCollider(System.Single)
-  id: AddSphereCollider(System.Single)
-  parent: Beryl.Physics.Components.RigidBody
-  langs:
-  - csharp
-  - vb
-  name: AddSphereCollider(float)
-  nameWithType: RigidBody.AddSphereCollider(float)
-  fullName: Beryl.Physics.Components.RigidBody.AddSphereCollider(float)
-  type: Method
-  source:
-    id: AddSphereCollider
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 132
-  assemblies:
-  - Beryl.Physics
-  namespace: Beryl.Physics.Components
-  example: []
-  syntax:
-    content: public int AddSphereCollider(float radius)
-    parameters:
-    - id: radius
-      type: System.Single
-    return:
-      type: System.Int32
-    content.vb: Public Function AddSphereCollider(radius As Single) As Integer
-  overload: Beryl.Physics.Components.RigidBody.AddSphereCollider*
-  nameWithType.vb: RigidBody.AddSphereCollider(Single)
-  fullName.vb: Beryl.Physics.Components.RigidBody.AddSphereCollider(Single)
-  name.vb: AddSphereCollider(Single)
-- uid: Beryl.Physics.Components.RigidBody.RemoveCollider(System.Int32)
-  commentId: M:Beryl.Physics.Components.RigidBody.RemoveCollider(System.Int32)
-  id: RemoveCollider(System.Int32)
-  parent: Beryl.Physics.Components.RigidBody
-  langs:
-  - csharp
-  - vb
-  name: RemoveCollider(int)
-  nameWithType: RigidBody.RemoveCollider(int)
-  fullName: Beryl.Physics.Components.RigidBody.RemoveCollider(int)
-  type: Method
-  source:
-    id: RemoveCollider
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 146
-  assemblies:
-  - Beryl.Physics
-  namespace: Beryl.Physics.Components
-  example: []
-  syntax:
-    content: public void RemoveCollider(int id)
-    parameters:
-    - id: id
-      type: System.Int32
-    content.vb: Public Sub RemoveCollider(id As Integer)
-  overload: Beryl.Physics.Components.RigidBody.RemoveCollider*
-  nameWithType.vb: RigidBody.RemoveCollider(Integer)
-  fullName.vb: Beryl.Physics.Components.RigidBody.RemoveCollider(Integer)
-  name.vb: RemoveCollider(Integer)
 - uid: Beryl.Physics.Components.RigidBody.AddForce(Beryl.Math.Vector3)
   commentId: M:Beryl.Physics.Components.RigidBody.AddForce(Beryl.Math.Vector3)
   id: AddForce(Beryl.Math.Vector3)
@@ -500,11 +455,10 @@ items:
   source:
     id: AddForce
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 149
+    startLine: 97
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
-  example: []
   syntax:
     content: public void AddForce(Vector3 force)
     parameters:
@@ -512,54 +466,31 @@ items:
       type: Beryl.Math.Vector3
     content.vb: Public Sub AddForce(force As Vector3)
   overload: Beryl.Physics.Components.RigidBody.AddForce*
-- uid: Beryl.Physics.Components.RigidBody.OnCollisionEnter
-  commentId: E:Beryl.Physics.Components.RigidBody.OnCollisionEnter
-  id: OnCollisionEnter
+- uid: Beryl.Physics.Components.RigidBody.MovePosition(Beryl.Math.Vector3)
+  commentId: M:Beryl.Physics.Components.RigidBody.MovePosition(Beryl.Math.Vector3)
+  id: MovePosition(Beryl.Math.Vector3)
   parent: Beryl.Physics.Components.RigidBody
   langs:
   - csharp
   - vb
-  name: OnCollisionEnter
-  nameWithType: RigidBody.OnCollisionEnter
-  fullName: Beryl.Physics.Components.RigidBody.OnCollisionEnter
-  type: Event
+  name: MovePosition(Vector3)
+  nameWithType: RigidBody.MovePosition(Vector3)
+  fullName: Beryl.Physics.Components.RigidBody.MovePosition(Beryl.Math.Vector3)
+  type: Method
   source:
-    id: OnCollisionEnter
+    id: MovePosition
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 152
+    startLine: 99
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Components
-  example: []
   syntax:
-    content: public event Action<IPhysicsBody>? OnCollisionEnter
-    return:
-      type: System.Action{Beryl.Physics.IPhysicsBody}
-    content.vb: Public Event OnCollisionEnter As Action(Of IPhysicsBody)
-- uid: Beryl.Physics.Components.RigidBody.OnCollisionExit
-  commentId: E:Beryl.Physics.Components.RigidBody.OnCollisionExit
-  id: OnCollisionExit
-  parent: Beryl.Physics.Components.RigidBody
-  langs:
-  - csharp
-  - vb
-  name: OnCollisionExit
-  nameWithType: RigidBody.OnCollisionExit
-  fullName: Beryl.Physics.Components.RigidBody.OnCollisionExit
-  type: Event
-  source:
-    id: OnCollisionExit
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Components\RigidBody.cs
-    startLine: 159
-  assemblies:
-  - Beryl.Physics
-  namespace: Beryl.Physics.Components
-  example: []
-  syntax:
-    content: public event Action<IPhysicsBody>? OnCollisionExit
-    return:
-      type: System.Action{Beryl.Physics.IPhysicsBody}
-    content.vb: Public Event OnCollisionExit As Action(Of IPhysicsBody)
+    content: public void MovePosition(Vector3 position)
+    parameters:
+    - id: position
+      type: Beryl.Math.Vector3
+    content.vb: Public Sub MovePosition(position As Vector3)
+  overload: Beryl.Physics.Components.RigidBody.MovePosition*
 references:
 - uid: Beryl.Scenes.Entities.Entity
   commentId: T:Beryl.Scenes.Entities.Entity
@@ -916,6 +847,162 @@ references:
   - uid: Beryl.Scenes.Components
     name: Components
     href: Beryl.Scenes.Components.html
+- uid: Beryl.Physics.Components.Colliders.ICollider
+  commentId: T:Beryl.Physics.Components.Colliders.ICollider
+  parent: Beryl.Physics.Components.Colliders
+  href: Beryl.Physics.Components.Colliders.ICollider.html
+  name: ICollider
+  nameWithType: ICollider
+  fullName: Beryl.Physics.Components.Colliders.ICollider
+- uid: Beryl.Physics.Components.RigidBody
+  commentId: T:Beryl.Physics.Components.RigidBody
+  parent: Beryl.Physics.Components
+  href: Beryl.Physics.Components.RigidBody.html
+  name: RigidBody
+  nameWithType: RigidBody
+  fullName: Beryl.Physics.Components.RigidBody
+- uid: Beryl.Physics.Components.RigidBody.Colliders*
+  commentId: Overload:Beryl.Physics.Components.RigidBody.Colliders
+  href: Beryl.Physics.Components.RigidBody.html#Beryl_Physics_Components_RigidBody_Colliders
+  name: Colliders
+  nameWithType: RigidBody.Colliders
+  fullName: Beryl.Physics.Components.RigidBody.Colliders
+- uid: System.Collections.ObjectModel.ObservableCollection{Beryl.Physics.Components.Colliders.ICollider}
+  commentId: T:System.Collections.ObjectModel.ObservableCollection{Beryl.Physics.Components.Colliders.ICollider}
+  parent: System.Collections.ObjectModel
+  definition: System.Collections.ObjectModel.ObservableCollection`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1
+  name: ObservableCollection<ICollider>
+  nameWithType: ObservableCollection<ICollider>
+  fullName: System.Collections.ObjectModel.ObservableCollection<Beryl.Physics.Components.Colliders.ICollider>
+  nameWithType.vb: ObservableCollection(Of ICollider)
+  fullName.vb: System.Collections.ObjectModel.ObservableCollection(Of Beryl.Physics.Components.Colliders.ICollider)
+  name.vb: ObservableCollection(Of ICollider)
+  spec.csharp:
+  - uid: System.Collections.ObjectModel.ObservableCollection`1
+    name: ObservableCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1
+  - name: <
+  - uid: Beryl.Physics.Components.Colliders.ICollider
+    name: ICollider
+    href: Beryl.Physics.Components.Colliders.ICollider.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.ObjectModel.ObservableCollection`1
+    name: ObservableCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Beryl.Physics.Components.Colliders.ICollider
+    name: ICollider
+    href: Beryl.Physics.Components.Colliders.ICollider.html
+  - name: )
+- uid: Beryl.Physics.Components.Colliders
+  commentId: N:Beryl.Physics.Components.Colliders
+  href: Beryl.html
+  name: Beryl.Physics.Components.Colliders
+  nameWithType: Beryl.Physics.Components.Colliders
+  fullName: Beryl.Physics.Components.Colliders
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Physics
+    name: Physics
+    href: Beryl.Physics.html
+  - name: .
+  - uid: Beryl.Physics.Components
+    name: Components
+    href: Beryl.Physics.Components.html
+  - name: .
+  - uid: Beryl.Physics.Components.Colliders
+    name: Colliders
+    href: Beryl.Physics.Components.Colliders.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Physics
+    name: Physics
+    href: Beryl.Physics.html
+  - name: .
+  - uid: Beryl.Physics.Components
+    name: Components
+    href: Beryl.Physics.Components.html
+  - name: .
+  - uid: Beryl.Physics.Components.Colliders
+    name: Colliders
+    href: Beryl.Physics.Components.Colliders.html
+- uid: System.Collections.ObjectModel.ObservableCollection`1
+  commentId: T:System.Collections.ObjectModel.ObservableCollection`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1
+  name: ObservableCollection<T>
+  nameWithType: ObservableCollection<T>
+  fullName: System.Collections.ObjectModel.ObservableCollection<T>
+  nameWithType.vb: ObservableCollection(Of T)
+  fullName.vb: System.Collections.ObjectModel.ObservableCollection(Of T)
+  name.vb: ObservableCollection(Of T)
+  spec.csharp:
+  - uid: System.Collections.ObjectModel.ObservableCollection`1
+    name: ObservableCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.ObjectModel.ObservableCollection`1
+    name: ObservableCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.objectmodel.observablecollection-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.ObjectModel
+  commentId: N:System.Collections.ObjectModel
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.ObjectModel
+  nameWithType: System.Collections.ObjectModel
+  fullName: System.Collections.ObjectModel
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.ObjectModel
+    name: ObjectModel
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.objectmodel
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.ObjectModel
+    name: ObjectModel
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.objectmodel
 - uid: Beryl.Physics.Components.RigidBody.IsStatic*
   commentId: Overload:Beryl.Physics.Components.RigidBody.IsStatic
   href: Beryl.Physics.Components.RigidBody.html#Beryl_Physics_Components_RigidBody_IsStatic
@@ -1041,6 +1128,15 @@ references:
   name: Vector2
   nameWithType: Vector2
   fullName: Beryl.Math.Vector2
+- uid: Beryl.Physics.Components.RigidBody.#ctor*
+  commentId: Overload:Beryl.Physics.Components.RigidBody.#ctor
+  href: Beryl.Physics.Components.RigidBody.html#Beryl_Physics_Components_RigidBody__ctor
+  name: RigidBody
+  nameWithType: RigidBody.RigidBody
+  fullName: Beryl.Physics.Components.RigidBody.RigidBody
+  nameWithType.vb: RigidBody.New
+  fullName.vb: Beryl.Physics.Components.RigidBody.New
+  name.vb: New
 - uid: Beryl.Scenes.Components.Component.Start
   commentId: M:Beryl.Scenes.Components.Component.Start
   parent: Beryl.Scenes.Components.Component
@@ -1116,99 +1212,15 @@ references:
   name: Destroy
   nameWithType: RigidBody.Destroy
   fullName: Beryl.Physics.Components.RigidBody.Destroy
-- uid: Beryl.Physics.Components.RigidBody.AddBoxCollider*
-  commentId: Overload:Beryl.Physics.Components.RigidBody.AddBoxCollider
-  href: Beryl.Physics.Components.RigidBody.html#Beryl_Physics_Components_RigidBody_AddBoxCollider_System_Single_System_Single_System_Single_
-  name: AddBoxCollider
-  nameWithType: RigidBody.AddBoxCollider
-  fullName: Beryl.Physics.Components.RigidBody.AddBoxCollider
-- uid: System.Int32
-  commentId: T:System.Int32
-  parent: System
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.int32
-  name: int
-  nameWithType: int
-  fullName: int
-  nameWithType.vb: Integer
-  fullName.vb: Integer
-  name.vb: Integer
-- uid: Beryl.Physics.Components.RigidBody.AddSphereCollider*
-  commentId: Overload:Beryl.Physics.Components.RigidBody.AddSphereCollider
-  href: Beryl.Physics.Components.RigidBody.html#Beryl_Physics_Components_RigidBody_AddSphereCollider_System_Single_
-  name: AddSphereCollider
-  nameWithType: RigidBody.AddSphereCollider
-  fullName: Beryl.Physics.Components.RigidBody.AddSphereCollider
-- uid: Beryl.Physics.Components.RigidBody.RemoveCollider*
-  commentId: Overload:Beryl.Physics.Components.RigidBody.RemoveCollider
-  href: Beryl.Physics.Components.RigidBody.html#Beryl_Physics_Components_RigidBody_RemoveCollider_System_Int32_
-  name: RemoveCollider
-  nameWithType: RigidBody.RemoveCollider
-  fullName: Beryl.Physics.Components.RigidBody.RemoveCollider
 - uid: Beryl.Physics.Components.RigidBody.AddForce*
   commentId: Overload:Beryl.Physics.Components.RigidBody.AddForce
   href: Beryl.Physics.Components.RigidBody.html#Beryl_Physics_Components_RigidBody_AddForce_Beryl_Math_Vector3_
   name: AddForce
   nameWithType: RigidBody.AddForce
   fullName: Beryl.Physics.Components.RigidBody.AddForce
-- uid: System.Action{Beryl.Physics.IPhysicsBody}
-  commentId: T:System.Action{Beryl.Physics.IPhysicsBody}
-  parent: System
-  definition: System.Action`1
-  href: https://learn.microsoft.com/dotnet/api/system.action-1
-  name: Action<IPhysicsBody>
-  nameWithType: Action<IPhysicsBody>
-  fullName: System.Action<Beryl.Physics.IPhysicsBody>
-  nameWithType.vb: Action(Of IPhysicsBody)
-  fullName.vb: System.Action(Of Beryl.Physics.IPhysicsBody)
-  name.vb: Action(Of IPhysicsBody)
-  spec.csharp:
-  - uid: System.Action`1
-    name: Action
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.action-1
-  - name: <
-  - uid: Beryl.Physics.IPhysicsBody
-    name: IPhysicsBody
-    href: Beryl.Physics.IPhysicsBody.html
-  - name: '>'
-  spec.vb:
-  - uid: System.Action`1
-    name: Action
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.action-1
-  - name: (
-  - name: Of
-  - name: " "
-  - uid: Beryl.Physics.IPhysicsBody
-    name: IPhysicsBody
-    href: Beryl.Physics.IPhysicsBody.html
-  - name: )
-- uid: System.Action`1
-  commentId: T:System.Action`1
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.action-1
-  name: Action<T>
-  nameWithType: Action<T>
-  fullName: System.Action<T>
-  nameWithType.vb: Action(Of T)
-  fullName.vb: System.Action(Of T)
-  name.vb: Action(Of T)
-  spec.csharp:
-  - uid: System.Action`1
-    name: Action
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.action-1
-  - name: <
-  - name: T
-  - name: '>'
-  spec.vb:
-  - uid: System.Action`1
-    name: Action
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.action-1
-  - name: (
-  - name: Of
-  - name: " "
-  - name: T
-  - name: )
+- uid: Beryl.Physics.Components.RigidBody.MovePosition*
+  commentId: Overload:Beryl.Physics.Components.RigidBody.MovePosition
+  href: Beryl.Physics.Components.RigidBody.html#Beryl_Physics_Components_RigidBody_MovePosition_Beryl_Math_Vector3_
+  name: MovePosition
+  nameWithType: RigidBody.MovePosition
+  fullName: Beryl.Physics.Components.RigidBody.MovePosition

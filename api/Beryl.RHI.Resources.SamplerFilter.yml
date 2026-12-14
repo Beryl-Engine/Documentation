@@ -5,7 +5,7 @@ items:
   id: SamplerFilter
   parent: Beryl.RHI.Resources
   children:
-  - Beryl.RHI.Resources.SamplerFilter.Linear
+  - Beryl.RHI.Resources.SamplerFilter.Bilinear
   - Beryl.RHI.Resources.SamplerFilter.Nearest
   langs:
   - csharp
@@ -17,7 +17,7 @@ items:
   source:
     id: SamplerFilter
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 17
+    startLine: 18
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -40,7 +40,7 @@ items:
   source:
     id: Nearest
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 19
+    startLine: 20
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -48,26 +48,26 @@ items:
     content: Nearest = 0
     return:
       type: Beryl.RHI.Resources.SamplerFilter
-- uid: Beryl.RHI.Resources.SamplerFilter.Linear
-  commentId: F:Beryl.RHI.Resources.SamplerFilter.Linear
-  id: Linear
+- uid: Beryl.RHI.Resources.SamplerFilter.Bilinear
+  commentId: F:Beryl.RHI.Resources.SamplerFilter.Bilinear
+  id: Bilinear
   parent: Beryl.RHI.Resources.SamplerFilter
   langs:
   - csharp
   - vb
-  name: Linear
-  nameWithType: SamplerFilter.Linear
-  fullName: Beryl.RHI.Resources.SamplerFilter.Linear
+  name: Bilinear
+  nameWithType: SamplerFilter.Bilinear
+  fullName: Beryl.RHI.Resources.SamplerFilter.Bilinear
   type: Field
   source:
-    id: Linear
+    id: Bilinear
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 20
+    startLine: 21
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
   syntax:
-    content: Linear = 1
+    content: Bilinear = 1
     return:
       type: Beryl.RHI.Resources.SamplerFilter
 references:

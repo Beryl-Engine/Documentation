@@ -28,6 +28,7 @@ items:
     content.vb: Public Interface IAlwaysHashable
   derivedClasses:
   - Beryl.RHI.Resources.BufferDescriptor
+  - Beryl.RHI.Resources.ComputePipelineDescriptor
   - Beryl.RHI.Resources.NamedBufferDescriptor
   - Beryl.RHI.Resources.PipelineDescriptor
   - Beryl.RHI.Resources.ResourceDescriptor

@@ -13,6 +13,7 @@ items:
   - Beryl.Math.Color.Equals(Beryl.Math.Color)
   - Beryl.Math.Color.Equals(System.Object)
   - Beryl.Math.Color.From255(System.Int32,System.Int32,System.Int32,System.Int32)
+  - Beryl.Math.Color.FromHex(System.String)
   - Beryl.Math.Color.G
   - Beryl.Math.Color.GetHashCode
   - Beryl.Math.Color.Green
@@ -35,7 +36,7 @@ items:
   source:
     id: Color
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 8
+    startLine: 10
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -65,7 +66,7 @@ items:
   source:
     id: R
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 11
+    startLine: 13
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -92,7 +93,7 @@ items:
   source:
     id: G
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 14
+    startLine: 16
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -119,7 +120,7 @@ items:
   source:
     id: B
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 17
+    startLine: 19
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -146,7 +147,7 @@ items:
   source:
     id: A
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 20
+    startLine: 22
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -173,7 +174,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 23
+    startLine: 25
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -209,7 +210,7 @@ items:
   source:
     id: Transparent
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 25
+    startLine: 27
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -234,7 +235,7 @@ items:
   source:
     id: White
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 26
+    startLine: 28
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -259,7 +260,7 @@ items:
   source:
     id: Black
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 27
+    startLine: 29
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -284,7 +285,7 @@ items:
   source:
     id: Red
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 28
+    startLine: 30
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -309,7 +310,7 @@ items:
   source:
     id: Green
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 29
+    startLine: 31
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -334,7 +335,7 @@ items:
   source:
     id: Blue
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 30
+    startLine: 32
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -359,7 +360,7 @@ items:
   source:
     id: Equals
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 33
+    startLine: 35
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -394,7 +395,7 @@ items:
   source:
     id: Equals
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 41
+    startLine: 43
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -427,7 +428,7 @@ items:
   source:
     id: GetHashCode
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 43
+    startLine: 45
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -455,7 +456,7 @@ items:
   source:
     id: From255
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 46
+    startLine: 48
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -479,6 +480,39 @@ items:
   nameWithType.vb: Color.From255(Integer, Integer, Integer, Integer)
   fullName.vb: Beryl.Math.Color.From255(Integer, Integer, Integer, Integer)
   name.vb: From255(Integer, Integer, Integer, Integer)
+- uid: Beryl.Math.Color.FromHex(System.String)
+  commentId: M:Beryl.Math.Color.FromHex(System.String)
+  id: FromHex(System.String)
+  parent: Beryl.Math.Color
+  langs:
+  - csharp
+  - vb
+  name: FromHex(string)
+  nameWithType: Color.FromHex(string)
+  fullName: Beryl.Math.Color.FromHex(string)
+  type: Method
+  source:
+    id: FromHex
+    path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
+    startLine: 52
+  assemblies:
+  - Beryl.Math
+  namespace: Beryl.Math
+  summary: Creates a <xref href="Beryl.Math.Color" data-throw-if-not-resolved="false"></xref> from hex values.
+  remarks: If the given hex is malformed, it will return a transparent color.
+  example: []
+  syntax:
+    content: public static Color FromHex(string value)
+    parameters:
+    - id: value
+      type: System.String
+    return:
+      type: Beryl.Math.Color
+    content.vb: Public Shared Function FromHex(value As String) As Color
+  overload: Beryl.Math.Color.FromHex*
+  nameWithType.vb: Color.FromHex(String)
+  fullName.vb: Beryl.Math.Color.FromHex(String)
+  name.vb: FromHex(String)
 - uid: Beryl.Math.Color.op_Explicit(Beryl.Math.Color)~Beryl.Math.Vector4
   commentId: M:Beryl.Math.Color.op_Explicit(Beryl.Math.Color)~Beryl.Math.Vector4
   id: op_Explicit(Beryl.Math.Color)~Beryl.Math.Vector4
@@ -493,7 +527,7 @@ items:
   source:
     id: op_Explicit
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 48
+    startLine: 73
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -523,7 +557,7 @@ items:
   source:
     id: op_Multiply
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 50
+    startLine: 75
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -555,7 +589,7 @@ items:
   source:
     id: op_Division
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 52
+    startLine: 77
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -587,7 +621,7 @@ items:
   source:
     id: op_Equality
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 54
+    startLine: 79
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -619,7 +653,7 @@ items:
   source:
     id: op_Inequality
     path: E:\Beryl\Documentation\src\Beryl.Math\Color.cs
-    startLine: 56
+    startLine: 81
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
@@ -1120,6 +1154,23 @@ references:
   name: From255
   nameWithType: Color.From255
   fullName: Beryl.Math.Color.From255
+- uid: Beryl.Math.Color.FromHex*
+  commentId: Overload:Beryl.Math.Color.FromHex
+  href: Beryl.Math.Color.html#Beryl_Math_Color_FromHex_System_String_
+  name: FromHex
+  nameWithType: Color.FromHex
+  fullName: Beryl.Math.Color.FromHex
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
 - uid: Beryl.Math.Color.op_Explicit*
   commentId: Overload:Beryl.Math.Color.op_Explicit
   name: explicit operator

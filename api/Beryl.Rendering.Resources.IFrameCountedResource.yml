@@ -19,7 +19,7 @@ items:
   source:
     id: IFrameCountedResource
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 7
+    startLine: 8
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -42,7 +42,7 @@ items:
   source:
     id: Disposed
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 10
+    startLine: 11
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -67,7 +67,7 @@ items:
   source:
     id: TryDispose
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 15
+    startLine: 16
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -101,7 +101,7 @@ items:
   source:
     id: ReleaseGPUResource
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 18
+    startLine: 19
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -125,7 +125,7 @@ items:
   source:
     id: Touch
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 21
+    startLine: 22
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources

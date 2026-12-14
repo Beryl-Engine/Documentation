@@ -1,0 +1,170 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Input.ICursorProvider
+  commentId: T:Beryl.GUI.Input.ICursorProvider
+  id: ICursorProvider
+  parent: Beryl.GUI.Input
+  children:
+  - Beryl.GUI.Input.ICursorProvider.IsPrimaryDown
+  - Beryl.GUI.Input.ICursorProvider.Position
+  langs:
+  - csharp
+  - vb
+  name: ICursorProvider
+  nameWithType: ICursorProvider
+  fullName: Beryl.GUI.Input.ICursorProvider
+  type: Interface
+  source:
+    id: ICursorProvider
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Input\ICursorProvider.cs
+    startLine: 7
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Input
+  syntax:
+    content: public interface ICursorProvider
+    content.vb: Public Interface ICursorProvider
+- uid: Beryl.GUI.Input.ICursorProvider.Position
+  commentId: P:Beryl.GUI.Input.ICursorProvider.Position
+  id: Position
+  parent: Beryl.GUI.Input.ICursorProvider
+  langs:
+  - csharp
+  - vb
+  name: Position
+  nameWithType: ICursorProvider.Position
+  fullName: Beryl.GUI.Input.ICursorProvider.Position
+  type: Property
+  source:
+    id: Position
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Input\ICursorProvider.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Input
+  summary: Current position of the cursor.
+  example: []
+  syntax:
+    content: Vector2 Position { get; }
+    parameters: []
+    return:
+      type: Beryl.Math.Vector2
+    content.vb: ReadOnly Property Position As Vector2
+  overload: Beryl.GUI.Input.ICursorProvider.Position*
+- uid: Beryl.GUI.Input.ICursorProvider.IsPrimaryDown
+  commentId: P:Beryl.GUI.Input.ICursorProvider.IsPrimaryDown
+  id: IsPrimaryDown
+  parent: Beryl.GUI.Input.ICursorProvider
+  langs:
+  - csharp
+  - vb
+  name: IsPrimaryDown
+  nameWithType: ICursorProvider.IsPrimaryDown
+  fullName: Beryl.GUI.Input.ICursorProvider.IsPrimaryDown
+  type: Property
+  source:
+    id: IsPrimaryDown
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Input\ICursorProvider.cs
+    startLine: 13
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Input
+  summary: Is this cursor's primary button currently down?
+  example: []
+  syntax:
+    content: bool IsPrimaryDown { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: ReadOnly Property IsPrimaryDown As Boolean
+  overload: Beryl.GUI.Input.ICursorProvider.IsPrimaryDown*
+references:
+- uid: Beryl.GUI.Input
+  commentId: N:Beryl.GUI.Input
+  href: Beryl.html
+  name: Beryl.GUI.Input
+  nameWithType: Beryl.GUI.Input
+  fullName: Beryl.GUI.Input
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Input
+    name: Input
+    href: Beryl.GUI.Input.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Input
+    name: Input
+    href: Beryl.GUI.Input.html
+- uid: Beryl.GUI.Input.ICursorProvider.Position*
+  commentId: Overload:Beryl.GUI.Input.ICursorProvider.Position
+  href: Beryl.GUI.Input.ICursorProvider.html#Beryl_GUI_Input_ICursorProvider_Position
+  name: Position
+  nameWithType: ICursorProvider.Position
+  fullName: Beryl.GUI.Input.ICursorProvider.Position
+- uid: Beryl.Math.Vector2
+  commentId: T:Beryl.Math.Vector2
+  parent: Beryl.Math
+  href: Beryl.Math.Vector2.html
+  name: Vector2
+  nameWithType: Vector2
+  fullName: Beryl.Math.Vector2
+- uid: Beryl.Math
+  commentId: N:Beryl.Math
+  href: Beryl.html
+  name: Beryl.Math
+  nameWithType: Beryl.Math
+  fullName: Beryl.Math
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+- uid: Beryl.GUI.Input.ICursorProvider.IsPrimaryDown*
+  commentId: Overload:Beryl.GUI.Input.ICursorProvider.IsPrimaryDown
+  href: Beryl.GUI.Input.ICursorProvider.html#Beryl_GUI_Input_ICursorProvider_IsPrimaryDown
+  name: IsPrimaryDown
+  nameWithType: ICursorProvider.IsPrimaryDown
+  fullName: Beryl.GUI.Input.ICursorProvider.IsPrimaryDown
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

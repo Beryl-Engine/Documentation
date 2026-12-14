@@ -46,7 +46,7 @@ items:
   summary: Gets a resource from its path.
   example: []
   syntax:
-    content: 'T? GetResource<T>(string path) where T : class'
+    content: 'T? GetResource<T>(string path) where T : Resource'
     parameters:
     - id: path
       type: System.String
@@ -55,7 +55,7 @@ items:
     return:
       type: '{T}'
       description: The resource or null if invalid.
-    content.vb: Function GetResource(Of T As Class)(path As String) As T
+    content.vb: Function GetResource(Of T As Resource)(path As String) As T
   overload: Beryl.Common.Resources.IResourceProvider.GetResource*
   nameWithType.vb: IResourceProvider.GetResource(Of T)(String)
   fullName.vb: Beryl.Common.Resources.IResourceProvider.GetResource(Of T)(String)

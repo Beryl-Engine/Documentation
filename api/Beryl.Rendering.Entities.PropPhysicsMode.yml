@@ -1,0 +1,108 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.Rendering.Entities.PropPhysicsMode
+  commentId: T:Beryl.Rendering.Entities.PropPhysicsMode
+  id: PropPhysicsMode
+  parent: Beryl.Rendering.Entities
+  children:
+  - Beryl.Rendering.Entities.PropPhysicsMode.Dynamic
+  - Beryl.Rendering.Entities.PropPhysicsMode.Static
+  langs:
+  - csharp
+  - vb
+  name: PropPhysicsMode
+  nameWithType: PropPhysicsMode
+  fullName: Beryl.Rendering.Entities.PropPhysicsMode
+  type: Enum
+  source:
+    id: PropPhysicsMode
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\Prop.cs
+    startLine: 9
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Entities
+  syntax:
+    content: public enum PropPhysicsMode
+    content.vb: Public Enum PropPhysicsMode
+- uid: Beryl.Rendering.Entities.PropPhysicsMode.Static
+  commentId: F:Beryl.Rendering.Entities.PropPhysicsMode.Static
+  id: Static
+  parent: Beryl.Rendering.Entities.PropPhysicsMode
+  langs:
+  - csharp
+  - vb
+  name: Static
+  nameWithType: PropPhysicsMode.Static
+  fullName: Beryl.Rendering.Entities.PropPhysicsMode.Static
+  type: Field
+  source:
+    id: Static
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\Prop.cs
+    startLine: 11
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Entities
+  syntax:
+    content: Static = 0
+    return:
+      type: Beryl.Rendering.Entities.PropPhysicsMode
+- uid: Beryl.Rendering.Entities.PropPhysicsMode.Dynamic
+  commentId: F:Beryl.Rendering.Entities.PropPhysicsMode.Dynamic
+  id: Dynamic
+  parent: Beryl.Rendering.Entities.PropPhysicsMode
+  langs:
+  - csharp
+  - vb
+  name: Dynamic
+  nameWithType: PropPhysicsMode.Dynamic
+  fullName: Beryl.Rendering.Entities.PropPhysicsMode.Dynamic
+  type: Field
+  source:
+    id: Dynamic
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\Prop.cs
+    startLine: 12
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Entities
+  syntax:
+    content: Dynamic = 1
+    return:
+      type: Beryl.Rendering.Entities.PropPhysicsMode
+references:
+- uid: Beryl.Rendering.Entities
+  commentId: N:Beryl.Rendering.Entities
+  href: Beryl.html
+  name: Beryl.Rendering.Entities
+  nameWithType: Beryl.Rendering.Entities
+  fullName: Beryl.Rendering.Entities
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Rendering
+    name: Rendering
+    href: Beryl.Rendering.html
+  - name: .
+  - uid: Beryl.Rendering.Entities
+    name: Entities
+    href: Beryl.Rendering.Entities.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Rendering
+    name: Rendering
+    href: Beryl.Rendering.html
+  - name: .
+  - uid: Beryl.Rendering.Entities
+    name: Entities
+    href: Beryl.Rendering.Entities.html
+- uid: Beryl.Rendering.Entities.PropPhysicsMode
+  commentId: T:Beryl.Rendering.Entities.PropPhysicsMode
+  parent: Beryl.Rendering.Entities
+  href: Beryl.Rendering.Entities.PropPhysicsMode.html
+  name: PropPhysicsMode
+  nameWithType: PropPhysicsMode
+  fullName: Beryl.Rendering.Entities.PropPhysicsMode

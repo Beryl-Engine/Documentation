@@ -6,6 +6,8 @@ items:
   parent: Beryl.Rendering.Entities
   children:
   - Beryl.Rendering.Entities.FlyController.Camera
+  - Beryl.Rendering.Entities.FlyController.Sensitivity
+  - Beryl.Rendering.Entities.FlyController.Speed
   - Beryl.Rendering.Entities.FlyController.Update
   langs:
   - csharp
@@ -17,17 +19,17 @@ items:
   source:
     id: FlyController
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\FlyController.cs
-    startLine: 13
+    startLine: 14
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Entities
   syntax:
     content: >-
-      [Entity("fly_controller")]
+      [Entity(null)]
 
       public class FlyController : Entity
     content.vb: >-
-      <Entity("fly_controller")>
+      <Entity(Nothing)>
 
       Public Class FlyController Inherits Entity
   inheritance:
@@ -41,8 +43,8 @@ items:
   - Beryl.Scenes.Entities.Entity.Start
   - Beryl.Scenes.Entities.Entity.Destroy
   - Beryl.Scenes.Entities.Entity.AddComponent(Beryl.Scenes.Components.Component)
-  - Beryl.Scenes.Entities.Entity.GetComponent``1
   - Beryl.Scenes.Entities.Entity.AddComponent``1
+  - Beryl.Scenes.Entities.Entity.GetComponent``1
   - Beryl.Scenes.Entities.Entity.GetOrAddComponent``1
   - Beryl.Scenes.Entities.Entity.RemoveComponent(Beryl.Scenes.Components.Component)
   - System.Object.Equals(System.Object)
@@ -57,7 +59,56 @@ items:
     ctor: Beryl.Scenes.Entities.EntityAttribute.#ctor(System.String)
     arguments:
     - type: System.String
-      value: fly_controller
+- uid: Beryl.Rendering.Entities.FlyController.Sensitivity
+  commentId: P:Beryl.Rendering.Entities.FlyController.Sensitivity
+  id: Sensitivity
+  parent: Beryl.Rendering.Entities.FlyController
+  langs:
+  - csharp
+  - vb
+  name: Sensitivity
+  nameWithType: FlyController.Sensitivity
+  fullName: Beryl.Rendering.Entities.FlyController.Sensitivity
+  type: Property
+  source:
+    id: Sensitivity
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\FlyController.cs
+    startLine: 17
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Entities
+  syntax:
+    content: public float Sensitivity { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property Sensitivity As Single
+  overload: Beryl.Rendering.Entities.FlyController.Sensitivity*
+- uid: Beryl.Rendering.Entities.FlyController.Speed
+  commentId: P:Beryl.Rendering.Entities.FlyController.Speed
+  id: Speed
+  parent: Beryl.Rendering.Entities.FlyController
+  langs:
+  - csharp
+  - vb
+  name: Speed
+  nameWithType: FlyController.Speed
+  fullName: Beryl.Rendering.Entities.FlyController.Speed
+  type: Property
+  source:
+    id: Speed
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\FlyController.cs
+    startLine: 18
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Entities
+  syntax:
+    content: public float Speed { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property Speed As Single
+  overload: Beryl.Rendering.Entities.FlyController.Speed*
 - uid: Beryl.Rendering.Entities.FlyController.Camera
   commentId: P:Beryl.Rendering.Entities.FlyController.Camera
   id: Camera
@@ -72,16 +123,16 @@ items:
   source:
     id: Camera
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\FlyController.cs
-    startLine: 16
+    startLine: 20
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Entities
   syntax:
-    content: public Camera Camera { get; set; }
+    content: protected Camera Camera { get; set; }
     parameters: []
     return:
       type: Beryl.Rendering.Components.Camera
-    content.vb: Public Property Camera As Camera
+    content.vb: Protected Property Camera As Camera
   overload: Beryl.Rendering.Entities.FlyController.Camera*
 - uid: Beryl.Rendering.Entities.FlyController.Update
   commentId: M:Beryl.Rendering.Entities.FlyController.Update
@@ -97,7 +148,7 @@ items:
   source:
     id: Update
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Entities\FlyController.cs
-    startLine: 26
+    startLine: 29
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Entities
@@ -249,36 +300,6 @@ references:
     name: Component
     href: Beryl.Scenes.Components.Component.html
   - name: )
-- uid: Beryl.Scenes.Entities.Entity.GetComponent``1
-  commentId: M:Beryl.Scenes.Entities.Entity.GetComponent``1
-  parent: Beryl.Scenes.Entities.Entity
-  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
-  name: GetComponent<T>()
-  nameWithType: Entity.GetComponent<T>()
-  fullName: Beryl.Scenes.Entities.Entity.GetComponent<T>()
-  nameWithType.vb: Entity.GetComponent(Of T)()
-  fullName.vb: Beryl.Scenes.Entities.Entity.GetComponent(Of T)()
-  name.vb: GetComponent(Of T)()
-  spec.csharp:
-  - uid: Beryl.Scenes.Entities.Entity.GetComponent``1
-    name: GetComponent
-    href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
-  - name: <
-  - name: T
-  - name: '>'
-  - name: (
-  - name: )
-  spec.vb:
-  - uid: Beryl.Scenes.Entities.Entity.GetComponent``1
-    name: GetComponent
-    href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
-  - name: (
-  - name: Of
-  - name: " "
-  - name: T
-  - name: )
-  - name: (
-  - name: )
 - uid: Beryl.Scenes.Entities.Entity.AddComponent``1
   commentId: M:Beryl.Scenes.Entities.Entity.AddComponent``1
   parent: Beryl.Scenes.Entities.Entity
@@ -302,6 +323,36 @@ references:
   - uid: Beryl.Scenes.Entities.Entity.AddComponent``1
     name: AddComponent
     href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_AddComponent__1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+  - name: (
+  - name: )
+- uid: Beryl.Scenes.Entities.Entity.GetComponent``1
+  commentId: M:Beryl.Scenes.Entities.Entity.GetComponent``1
+  parent: Beryl.Scenes.Entities.Entity
+  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
+  name: GetComponent<T>()
+  nameWithType: Entity.GetComponent<T>()
+  fullName: Beryl.Scenes.Entities.Entity.GetComponent<T>()
+  nameWithType.vb: Entity.GetComponent(Of T)()
+  fullName.vb: Beryl.Scenes.Entities.Entity.GetComponent(Of T)()
+  name.vb: GetComponent(Of T)()
+  spec.csharp:
+  - uid: Beryl.Scenes.Entities.Entity.GetComponent``1
+    name: GetComponent
+    href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
+  - name: <
+  - name: T
+  - name: '>'
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Beryl.Scenes.Entities.Entity.GetComponent``1
+    name: GetComponent
+    href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
   - name: (
   - name: Of
   - name: " "
@@ -620,6 +671,29 @@ references:
   - uid: Beryl.Scenes.Entities
     name: Entities
     href: Beryl.Scenes.Entities.html
+- uid: Beryl.Rendering.Entities.FlyController.Sensitivity*
+  commentId: Overload:Beryl.Rendering.Entities.FlyController.Sensitivity
+  href: Beryl.Rendering.Entities.FlyController.html#Beryl_Rendering_Entities_FlyController_Sensitivity
+  name: Sensitivity
+  nameWithType: FlyController.Sensitivity
+  fullName: Beryl.Rendering.Entities.FlyController.Sensitivity
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Beryl.Rendering.Entities.FlyController.Speed*
+  commentId: Overload:Beryl.Rendering.Entities.FlyController.Speed
+  href: Beryl.Rendering.Entities.FlyController.html#Beryl_Rendering_Entities_FlyController_Speed
+  name: Speed
+  nameWithType: FlyController.Speed
+  fullName: Beryl.Rendering.Entities.FlyController.Speed
 - uid: Beryl.Rendering.Entities.FlyController.Camera*
   commentId: Overload:Beryl.Rendering.Entities.FlyController.Camera
   href: Beryl.Rendering.Entities.FlyController.html#Beryl_Rendering_Entities_FlyController_Camera

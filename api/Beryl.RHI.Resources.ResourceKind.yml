@@ -5,6 +5,9 @@ items:
   id: ResourceKind
   parent: Beryl.RHI.Resources
   children:
+  - Beryl.RHI.Resources.ResourceKind.Sampler
+  - Beryl.RHI.Resources.ResourceKind.StorageBuffer
+  - Beryl.RHI.Resources.ResourceKind.TextureReadOnly
   - Beryl.RHI.Resources.ResourceKind.UniformBuffer
   langs:
   - csharp
@@ -16,7 +19,7 @@ items:
   source:
     id: ResourceKind
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 74
+    startLine: 81
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -39,12 +42,78 @@ items:
   source:
     id: UniformBuffer
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 76
+    startLine: 83
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
   syntax:
     content: UniformBuffer = 0
+    return:
+      type: Beryl.RHI.Resources.ResourceKind
+- uid: Beryl.RHI.Resources.ResourceKind.StorageBuffer
+  commentId: F:Beryl.RHI.Resources.ResourceKind.StorageBuffer
+  id: StorageBuffer
+  parent: Beryl.RHI.Resources.ResourceKind
+  langs:
+  - csharp
+  - vb
+  name: StorageBuffer
+  nameWithType: ResourceKind.StorageBuffer
+  fullName: Beryl.RHI.Resources.ResourceKind.StorageBuffer
+  type: Field
+  source:
+    id: StorageBuffer
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
+    startLine: 84
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: StorageBuffer = 1
+    return:
+      type: Beryl.RHI.Resources.ResourceKind
+- uid: Beryl.RHI.Resources.ResourceKind.TextureReadOnly
+  commentId: F:Beryl.RHI.Resources.ResourceKind.TextureReadOnly
+  id: TextureReadOnly
+  parent: Beryl.RHI.Resources.ResourceKind
+  langs:
+  - csharp
+  - vb
+  name: TextureReadOnly
+  nameWithType: ResourceKind.TextureReadOnly
+  fullName: Beryl.RHI.Resources.ResourceKind.TextureReadOnly
+  type: Field
+  source:
+    id: TextureReadOnly
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
+    startLine: 85
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: TextureReadOnly = 2
+    return:
+      type: Beryl.RHI.Resources.ResourceKind
+- uid: Beryl.RHI.Resources.ResourceKind.Sampler
+  commentId: F:Beryl.RHI.Resources.ResourceKind.Sampler
+  id: Sampler
+  parent: Beryl.RHI.Resources.ResourceKind
+  langs:
+  - csharp
+  - vb
+  name: Sampler
+  nameWithType: ResourceKind.Sampler
+  fullName: Beryl.RHI.Resources.ResourceKind.Sampler
+  type: Field
+  source:
+    id: Sampler
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
+    startLine: 86
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: Sampler = 3
     return:
       type: Beryl.RHI.Resources.ResourceKind
 references:

@@ -18,7 +18,7 @@ items:
   source:
     id: ShaderResourceGroup
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 61
+    startLine: 78
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -48,7 +48,7 @@ items:
   source:
     id: Set
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 63
+    startLine: 80
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -73,7 +73,7 @@ items:
   source:
     id: Resources
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 64
+    startLine: 81
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -98,7 +98,7 @@ items:
   source:
     id: LayoutElements
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 65
+    startLine: 82
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources

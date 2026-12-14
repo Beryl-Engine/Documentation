@@ -39,6 +39,7 @@ items:
   inheritance:
   - System.Object
   derivedClasses:
+  - Beryl.Rendering.Resources.Caches.ComputePipelineCache
   - Beryl.Rendering.Resources.Caches.NamedBufferCache
   - Beryl.Rendering.Resources.Caches.PipelineCache
   - Beryl.Rendering.Resources.Caches.RenderItemCache

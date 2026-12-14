@@ -1,0 +1,193 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  commentId: T:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  id: AnchorLayout.AnchorPoint
+  parent: Beryl.GUI.Layouts
+  children:
+  - Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.BottomLeft
+  - Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.BottomRight
+  - Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.Center
+  - Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.TopLeft
+  - Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.TopRight
+  langs:
+  - csharp
+  - vb
+  name: AnchorLayout.AnchorPoint
+  nameWithType: AnchorLayout.AnchorPoint
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  type: Enum
+  source:
+    id: AnchorPoint
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public enum AnchorLayout.AnchorPoint
+    content.vb: Public Enum AnchorLayout.AnchorPoint
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.TopLeft
+  commentId: F:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.TopLeft
+  id: TopLeft
+  parent: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  langs:
+  - csharp
+  - vb
+  name: TopLeft
+  nameWithType: AnchorLayout.AnchorPoint.TopLeft
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.TopLeft
+  type: Field
+  source:
+    id: TopLeft
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: TopLeft = 0
+    return:
+      type: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.TopRight
+  commentId: F:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.TopRight
+  id: TopRight
+  parent: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  langs:
+  - csharp
+  - vb
+  name: TopRight
+  nameWithType: AnchorLayout.AnchorPoint.TopRight
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.TopRight
+  type: Field
+  source:
+    id: TopRight
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 13
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: TopRight = 1
+    return:
+      type: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.BottomLeft
+  commentId: F:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.BottomLeft
+  id: BottomLeft
+  parent: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  langs:
+  - csharp
+  - vb
+  name: BottomLeft
+  nameWithType: AnchorLayout.AnchorPoint.BottomLeft
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.BottomLeft
+  type: Field
+  source:
+    id: BottomLeft
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 14
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: BottomLeft = 2
+    return:
+      type: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.BottomRight
+  commentId: F:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.BottomRight
+  id: BottomRight
+  parent: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  langs:
+  - csharp
+  - vb
+  name: BottomRight
+  nameWithType: AnchorLayout.AnchorPoint.BottomRight
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.BottomRight
+  type: Field
+  source:
+    id: BottomRight
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 15
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: BottomRight = 3
+    return:
+      type: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.Center
+  commentId: F:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.Center
+  id: Center
+  parent: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  langs:
+  - csharp
+  - vb
+  name: Center
+  nameWithType: AnchorLayout.AnchorPoint.Center
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.Center
+  type: Field
+  source:
+    id: Center
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 16
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: Center = 4
+    return:
+      type: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+references:
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  commentId: T:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.AnchorLayout.html
+  name: AnchorLayout.AnchorPoint
+  nameWithType: AnchorLayout.AnchorPoint
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.AnchorLayout
+    name: AnchorLayout
+    href: Beryl.GUI.Layouts.AnchorLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+    name: AnchorPoint
+    href: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.html
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.AnchorLayout
+    name: AnchorLayout
+    href: Beryl.GUI.Layouts.AnchorLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+    name: AnchorPoint
+    href: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.html

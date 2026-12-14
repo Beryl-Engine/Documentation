@@ -31,17 +31,11 @@ items:
   summary: A 3D Position, Rotation and Scale.
   example: []
   syntax:
-    content: 'public class Transform : Component'
-    content.vb: Public Class Transform Inherits Component
+    content: public class Transform
+    content.vb: Public Class Transform
   inheritance:
   - System.Object
-  - Beryl.Scenes.Components.Component
   inheritedMembers:
-  - Beryl.Scenes.Components.Component.Enabled
-  - Beryl.Scenes.Components.Component.Entity
-  - Beryl.Scenes.Components.Component.Start
-  - Beryl.Scenes.Components.Component.Update
-  - Beryl.Scenes.Components.Component.Destroy
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetHashCode
@@ -341,84 +335,6 @@ references:
   nameWithType.vb: Object
   fullName.vb: Object
   name.vb: Object
-- uid: Beryl.Scenes.Components.Component
-  commentId: T:Beryl.Scenes.Components.Component
-  parent: Beryl.Scenes.Components
-  href: Beryl.Scenes.Components.Component.html
-  name: Component
-  nameWithType: Component
-  fullName: Beryl.Scenes.Components.Component
-- uid: Beryl.Scenes.Components.Component.Enabled
-  commentId: P:Beryl.Scenes.Components.Component.Enabled
-  parent: Beryl.Scenes.Components.Component
-  href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Enabled
-  name: Enabled
-  nameWithType: Component.Enabled
-  fullName: Beryl.Scenes.Components.Component.Enabled
-- uid: Beryl.Scenes.Components.Component.Entity
-  commentId: P:Beryl.Scenes.Components.Component.Entity
-  parent: Beryl.Scenes.Components.Component
-  href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Entity
-  name: Entity
-  nameWithType: Component.Entity
-  fullName: Beryl.Scenes.Components.Component.Entity
-- uid: Beryl.Scenes.Components.Component.Start
-  commentId: M:Beryl.Scenes.Components.Component.Start
-  parent: Beryl.Scenes.Components.Component
-  href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Start
-  name: Start()
-  nameWithType: Component.Start()
-  fullName: Beryl.Scenes.Components.Component.Start()
-  spec.csharp:
-  - uid: Beryl.Scenes.Components.Component.Start
-    name: Start
-    href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Start
-  - name: (
-  - name: )
-  spec.vb:
-  - uid: Beryl.Scenes.Components.Component.Start
-    name: Start
-    href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Start
-  - name: (
-  - name: )
-- uid: Beryl.Scenes.Components.Component.Update
-  commentId: M:Beryl.Scenes.Components.Component.Update
-  parent: Beryl.Scenes.Components.Component
-  href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Update
-  name: Update()
-  nameWithType: Component.Update()
-  fullName: Beryl.Scenes.Components.Component.Update()
-  spec.csharp:
-  - uid: Beryl.Scenes.Components.Component.Update
-    name: Update
-    href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Update
-  - name: (
-  - name: )
-  spec.vb:
-  - uid: Beryl.Scenes.Components.Component.Update
-    name: Update
-    href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Update
-  - name: (
-  - name: )
-- uid: Beryl.Scenes.Components.Component.Destroy
-  commentId: M:Beryl.Scenes.Components.Component.Destroy
-  parent: Beryl.Scenes.Components.Component
-  href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Destroy
-  name: Destroy()
-  nameWithType: Component.Destroy()
-  fullName: Beryl.Scenes.Components.Component.Destroy()
-  spec.csharp:
-  - uid: Beryl.Scenes.Components.Component.Destroy
-    name: Destroy
-    href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Destroy
-  - name: (
-  - name: )
-  spec.vb:
-  - uid: Beryl.Scenes.Components.Component.Destroy
-    name: Destroy
-    href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Destroy
-  - name: (
-  - name: )
 - uid: System.Object.Equals(System.Object)
   commentId: M:System.Object.Equals(System.Object)
   parent: System.Object

@@ -20,16 +20,18 @@ items:
   source:
     id: AudioClip
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Resources\AudioClip.cs
-    startLine: 5
+    startLine: 7
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Resources
   syntax:
-    content: public class AudioClip
-    content.vb: Public Class AudioClip
+    content: 'public class AudioClip : Resource'
+    content.vb: Public Class AudioClip Inherits Resource
   inheritance:
   - System.Object
+  - Beryl.Common.Resources.Resource
   inheritedMembers:
+  - Beryl.Common.Resources.Resource.ID
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetHashCode
@@ -51,7 +53,7 @@ items:
   source:
     id: Data
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Resources\AudioClip.cs
-    startLine: 7
+    startLine: 9
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Resources
@@ -76,7 +78,7 @@ items:
   source:
     id: SampleRate
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Resources\AudioClip.cs
-    startLine: 8
+    startLine: 10
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Resources
@@ -101,7 +103,7 @@ items:
   source:
     id: Channels
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Resources\AudioClip.cs
-    startLine: 9
+    startLine: 11
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Resources
@@ -126,7 +128,7 @@ items:
   source:
     id: BitsPerSample
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Resources\AudioClip.cs
-    startLine: 10
+    startLine: 12
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Resources
@@ -151,7 +153,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Resources\AudioClip.cs
-    startLine: 12
+    startLine: 14
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Resources
@@ -213,6 +215,20 @@ references:
   nameWithType.vb: Object
   fullName.vb: Object
   name.vb: Object
+- uid: Beryl.Common.Resources.Resource
+  commentId: T:Beryl.Common.Resources.Resource
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.Resource.html
+  name: Resource
+  nameWithType: Resource
+  fullName: Beryl.Common.Resources.Resource
+- uid: Beryl.Common.Resources.Resource.ID
+  commentId: P:Beryl.Common.Resources.Resource.ID
+  parent: Beryl.Common.Resources.Resource
+  href: Beryl.Common.Resources.Resource.html#Beryl_Common_Resources_Resource_ID
+  name: ID
+  nameWithType: Resource.ID
+  fullName: Beryl.Common.Resources.Resource.ID
 - uid: System.Object.Equals(System.Object)
   commentId: M:System.Object.Equals(System.Object)
   parent: System.Object
@@ -439,6 +455,36 @@ references:
   name: System
   nameWithType: System
   fullName: System
+- uid: Beryl.Common.Resources
+  commentId: N:Beryl.Common.Resources
+  href: Beryl.html
+  name: Beryl.Common.Resources
+  nameWithType: Beryl.Common.Resources
+  fullName: Beryl.Common.Resources
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
 - uid: Beryl.Audio.Resources.AudioClip.Data*
   commentId: Overload:Beryl.Audio.Resources.AudioClip.Data
   href: Beryl.Audio.Resources.AudioClip.html#Beryl_Audio_Resources_AudioClip_Data

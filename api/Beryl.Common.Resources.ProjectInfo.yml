@@ -1,0 +1,406 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.Common.Resources.ProjectInfo
+  commentId: T:Beryl.Common.Resources.ProjectInfo
+  id: ProjectInfo
+  parent: Beryl.Common.Resources
+  children:
+  - Beryl.Common.Resources.ProjectInfo.Name
+  - Beryl.Common.Resources.ProjectInfo.Window
+  langs:
+  - csharp
+  - vb
+  name: ProjectInfo
+  nameWithType: ProjectInfo
+  fullName: Beryl.Common.Resources.ProjectInfo
+  type: Class
+  source:
+    id: ProjectInfo
+    path: E:\Beryl\Documentation\src\Beryl.Common\Resources\ProjectInfo.cs
+    startLine: 12
+  assemblies:
+  - Beryl.Common
+  namespace: Beryl.Common.Resources
+  summary: Contains information and settings for a Beryl project.
+  example: []
+  syntax:
+    content: 'public class ProjectInfo : Resource'
+    content.vb: Public Class ProjectInfo Inherits Resource
+  inheritance:
+  - System.Object
+  - Beryl.Common.Resources.Resource
+  inheritedMembers:
+  - Beryl.Common.Resources.Resource.ID
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Beryl.Common.Resources.ProjectInfo.Name
+  commentId: P:Beryl.Common.Resources.ProjectInfo.Name
+  id: Name
+  parent: Beryl.Common.Resources.ProjectInfo
+  langs:
+  - csharp
+  - vb
+  name: Name
+  nameWithType: ProjectInfo.Name
+  fullName: Beryl.Common.Resources.ProjectInfo.Name
+  type: Property
+  source:
+    id: Name
+    path: E:\Beryl\Documentation\src\Beryl.Common\Resources\ProjectInfo.cs
+    startLine: 15
+  assemblies:
+  - Beryl.Common
+  namespace: Beryl.Common.Resources
+  summary: The name of the project.
+  example: []
+  syntax:
+    content: public string Name { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Name As String
+  overload: Beryl.Common.Resources.ProjectInfo.Name*
+- uid: Beryl.Common.Resources.ProjectInfo.Window
+  commentId: P:Beryl.Common.Resources.ProjectInfo.Window
+  id: Window
+  parent: Beryl.Common.Resources.ProjectInfo
+  langs:
+  - csharp
+  - vb
+  name: Window
+  nameWithType: ProjectInfo.Window
+  fullName: Beryl.Common.Resources.ProjectInfo.Window
+  type: Property
+  source:
+    id: Window
+    path: E:\Beryl\Documentation\src\Beryl.Common\Resources\ProjectInfo.cs
+    startLine: 18
+  assemblies:
+  - Beryl.Common
+  namespace: Beryl.Common.Resources
+  summary: Information and settings for the application Window.
+  example: []
+  syntax:
+    content: public WindowInfo Window { get; init; }
+    parameters: []
+    return:
+      type: Beryl.Common.Resources.WindowInfo
+    content.vb: Public Property Window As WindowInfo
+  overload: Beryl.Common.Resources.ProjectInfo.Window*
+references:
+- uid: Beryl.Common.Resources
+  commentId: N:Beryl.Common.Resources
+  href: Beryl.html
+  name: Beryl.Common.Resources
+  nameWithType: Beryl.Common.Resources
+  fullName: Beryl.Common.Resources
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Beryl.Common.Resources.Resource
+  commentId: T:Beryl.Common.Resources.Resource
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.Resource.html
+  name: Resource
+  nameWithType: Resource
+  fullName: Beryl.Common.Resources.Resource
+- uid: Beryl.Common.Resources.Resource.ID
+  commentId: P:Beryl.Common.Resources.Resource.ID
+  parent: Beryl.Common.Resources.Resource
+  href: Beryl.Common.Resources.Resource.html#Beryl_Common_Resources_Resource_ID
+  name: ID
+  nameWithType: Resource.ID
+  fullName: Beryl.Common.Resources.Resource.ID
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Beryl.Common.Resources.ProjectInfo.Name*
+  commentId: Overload:Beryl.Common.Resources.ProjectInfo.Name
+  href: Beryl.Common.Resources.ProjectInfo.html#Beryl_Common_Resources_ProjectInfo_Name
+  name: Name
+  nameWithType: ProjectInfo.Name
+  fullName: Beryl.Common.Resources.ProjectInfo.Name
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Beryl.Common.Resources.ProjectInfo.Window*
+  commentId: Overload:Beryl.Common.Resources.ProjectInfo.Window
+  href: Beryl.Common.Resources.ProjectInfo.html#Beryl_Common_Resources_ProjectInfo_Window
+  name: Window
+  nameWithType: ProjectInfo.Window
+  fullName: Beryl.Common.Resources.ProjectInfo.Window
+- uid: Beryl.Common.Resources.WindowInfo
+  commentId: T:Beryl.Common.Resources.WindowInfo
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.WindowInfo.html
+  name: WindowInfo
+  nameWithType: WindowInfo
+  fullName: Beryl.Common.Resources.WindowInfo

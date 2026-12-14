@@ -1,0 +1,670 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Styles.Style
+  commentId: T:Beryl.GUI.Styles.Style
+  id: Style
+  parent: Beryl.GUI.Styles
+  children:
+  - Beryl.GUI.Styles.Style.BackgroundColor
+  - Beryl.GUI.Styles.Style.Color
+  - Beryl.GUI.Styles.Style.FontWeight
+  - Beryl.GUI.Styles.Style.OutlineColor
+  - Beryl.GUI.Styles.Style.OutlineWidth
+  - Beryl.GUI.Styles.Style.Padding
+  - Beryl.GUI.Styles.Style.Radius
+  - Beryl.GUI.Styles.Style.TextAlign
+  langs:
+  - csharp
+  - vb
+  name: Style
+  nameWithType: Style
+  fullName: Beryl.GUI.Styles.Style
+  type: Class
+  source:
+    id: Style
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 26
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: The styling for a <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  remarks: Values assigned through the public properties are explicit overrides for that <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>. Any value that is not explicitly assigned is resolved from the active <xref href="Beryl.GUI.Styles.StyleSheet" data-throw-if-not-resolved="false"></xref>s.
+  example: []
+  syntax:
+    content: public sealed class Style
+    content.vb: Public NotInheritable Class Style
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Beryl.GUI.Styles.Style.BackgroundColor
+  commentId: P:Beryl.GUI.Styles.Style.BackgroundColor
+  id: BackgroundColor
+  parent: Beryl.GUI.Styles.Style
+  langs:
+  - csharp
+  - vb
+  name: BackgroundColor
+  nameWithType: Style.BackgroundColor
+  fullName: Beryl.GUI.Styles.Style.BackgroundColor
+  type: Property
+  source:
+    id: BackgroundColor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 33
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: The <xref href="Beryl.GUI.Styles.Style.Color" data-throw-if-not-resolved="false"></xref> to draw the background with.
+  example: []
+  syntax:
+    content: public Color BackgroundColor { get; set; }
+    parameters: []
+    return:
+      type: Beryl.Math.Color
+    content.vb: Public Property BackgroundColor As Color
+  overload: Beryl.GUI.Styles.Style.BackgroundColor*
+- uid: Beryl.GUI.Styles.Style.OutlineColor
+  commentId: P:Beryl.GUI.Styles.Style.OutlineColor
+  id: OutlineColor
+  parent: Beryl.GUI.Styles.Style
+  langs:
+  - csharp
+  - vb
+  name: OutlineColor
+  nameWithType: Style.OutlineColor
+  fullName: Beryl.GUI.Styles.Style.OutlineColor
+  type: Property
+  source:
+    id: OutlineColor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 40
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: The <xref href="Beryl.GUI.Styles.Style.Color" data-throw-if-not-resolved="false"></xref> to draw the outline with.
+  example: []
+  syntax:
+    content: public Color OutlineColor { get; set; }
+    parameters: []
+    return:
+      type: Beryl.Math.Color
+    content.vb: Public Property OutlineColor As Color
+  overload: Beryl.GUI.Styles.Style.OutlineColor*
+- uid: Beryl.GUI.Styles.Style.OutlineWidth
+  commentId: P:Beryl.GUI.Styles.Style.OutlineWidth
+  id: OutlineWidth
+  parent: Beryl.GUI.Styles.Style
+  langs:
+  - csharp
+  - vb
+  name: OutlineWidth
+  nameWithType: Style.OutlineWidth
+  fullName: Beryl.GUI.Styles.Style.OutlineWidth
+  type: Property
+  source:
+    id: OutlineWidth
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 47
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: The width of the solid outline. A width of zero disables the outline.
+  example: []
+  syntax:
+    content: public float OutlineWidth { get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property OutlineWidth As Single
+  overload: Beryl.GUI.Styles.Style.OutlineWidth*
+- uid: Beryl.GUI.Styles.Style.Color
+  commentId: P:Beryl.GUI.Styles.Style.Color
+  id: Color
+  parent: Beryl.GUI.Styles.Style
+  langs:
+  - csharp
+  - vb
+  name: Color
+  nameWithType: Style.Color
+  fullName: Beryl.GUI.Styles.Style.Color
+  type: Property
+  source:
+    id: Color
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 54
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: The <xref href="Beryl.GUI.Styles.Style.Color" data-throw-if-not-resolved="false"></xref> to draw text with.
+  example: []
+  syntax:
+    content: public Color Color { get; set; }
+    parameters: []
+    return:
+      type: Beryl.Math.Color
+    content.vb: Public Property Color As Color
+  overload: Beryl.GUI.Styles.Style.Color*
+- uid: Beryl.GUI.Styles.Style.Radius
+  commentId: P:Beryl.GUI.Styles.Style.Radius
+  id: Radius
+  parent: Beryl.GUI.Styles.Style
+  langs:
+  - csharp
+  - vb
+  name: Radius
+  nameWithType: Style.Radius
+  fullName: Beryl.GUI.Styles.Style.Radius
+  type: Property
+  source:
+    id: Radius
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 61
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: Background corner radii.
+  example: []
+  syntax:
+    content: public Corners Radius { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Styles.Corners
+    content.vb: Public Property Radius As Corners
+  overload: Beryl.GUI.Styles.Style.Radius*
+- uid: Beryl.GUI.Styles.Style.Padding
+  commentId: P:Beryl.GUI.Styles.Style.Padding
+  id: Padding
+  parent: Beryl.GUI.Styles.Style
+  langs:
+  - csharp
+  - vb
+  name: Padding
+  nameWithType: Style.Padding
+  fullName: Beryl.GUI.Styles.Style.Padding
+  type: Property
+  source:
+    id: Padding
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 68
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: The padding between the <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> bounds and its content.
+  example: []
+  syntax:
+    content: public Thickness Padding { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Styles.Thickness
+    content.vb: Public Property Padding As Thickness
+  overload: Beryl.GUI.Styles.Style.Padding*
+- uid: Beryl.GUI.Styles.Style.TextAlign
+  commentId: P:Beryl.GUI.Styles.Style.TextAlign
+  id: TextAlign
+  parent: Beryl.GUI.Styles.Style
+  langs:
+  - csharp
+  - vb
+  name: TextAlign
+  nameWithType: Style.TextAlign
+  fullName: Beryl.GUI.Styles.Style.TextAlign
+  type: Property
+  source:
+    id: TextAlign
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 75
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: The alignment of text inside the <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public TextAlign TextAlign { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Styles.TextAlign
+    content.vb: Public Property TextAlign As TextAlign
+  overload: Beryl.GUI.Styles.Style.TextAlign*
+- uid: Beryl.GUI.Styles.Style.FontWeight
+  commentId: P:Beryl.GUI.Styles.Style.FontWeight
+  id: FontWeight
+  parent: Beryl.GUI.Styles.Style
+  langs:
+  - csharp
+  - vb
+  name: FontWeight
+  nameWithType: Style.FontWeight
+  fullName: Beryl.GUI.Styles.Style.FontWeight
+  type: Property
+  source:
+    id: FontWeight
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 82
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: The font weight used when drawing text.
+  example: []
+  syntax:
+    content: public FontWeight FontWeight { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Styles.FontWeight
+    content.vb: Public Property FontWeight As FontWeight
+  overload: Beryl.GUI.Styles.Style.FontWeight*
+references:
+- uid: Beryl.GUI.Widgets.Widget
+  commentId: T:Beryl.GUI.Widgets.Widget
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Widget.html
+  name: Widget
+  nameWithType: Widget
+  fullName: Beryl.GUI.Widgets.Widget
+- uid: Beryl.GUI.Styles.StyleSheet
+  commentId: T:Beryl.GUI.Styles.StyleSheet
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.StyleSheet.html
+  name: StyleSheet
+  nameWithType: StyleSheet
+  fullName: Beryl.GUI.Styles.StyleSheet
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: Beryl.GUI.Widgets
+  commentId: N:Beryl.GUI.Widgets
+  href: Beryl.html
+  name: Beryl.GUI.Widgets
+  nameWithType: Beryl.GUI.Widgets
+  fullName: Beryl.GUI.Widgets
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Widgets
+    name: Widgets
+    href: Beryl.GUI.Widgets.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Widgets
+    name: Widgets
+    href: Beryl.GUI.Widgets.html
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Beryl.GUI.Styles.Style.Color
+  commentId: P:Beryl.GUI.Styles.Style.Color
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_Color
+  name: Color
+  nameWithType: Style.Color
+  fullName: Beryl.GUI.Styles.Style.Color
+- uid: Beryl.GUI.Styles.Style.BackgroundColor*
+  commentId: Overload:Beryl.GUI.Styles.Style.BackgroundColor
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_BackgroundColor
+  name: BackgroundColor
+  nameWithType: Style.BackgroundColor
+  fullName: Beryl.GUI.Styles.Style.BackgroundColor
+- uid: Beryl.Math.Color
+  commentId: T:Beryl.Math.Color
+  parent: Beryl.Math
+  href: Beryl.Math.Color.html
+  name: Color
+  nameWithType: Color
+  fullName: Beryl.Math.Color
+- uid: Beryl.Math
+  commentId: N:Beryl.Math
+  href: Beryl.html
+  name: Beryl.Math
+  nameWithType: Beryl.Math
+  fullName: Beryl.Math
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+- uid: Beryl.GUI.Styles.Style.OutlineColor*
+  commentId: Overload:Beryl.GUI.Styles.Style.OutlineColor
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_OutlineColor
+  name: OutlineColor
+  nameWithType: Style.OutlineColor
+  fullName: Beryl.GUI.Styles.Style.OutlineColor
+- uid: Beryl.GUI.Styles.Style.OutlineWidth*
+  commentId: Overload:Beryl.GUI.Styles.Style.OutlineWidth
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_OutlineWidth
+  name: OutlineWidth
+  nameWithType: Style.OutlineWidth
+  fullName: Beryl.GUI.Styles.Style.OutlineWidth
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Beryl.GUI.Styles.Style.Color*
+  commentId: Overload:Beryl.GUI.Styles.Style.Color
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_Color
+  name: Color
+  nameWithType: Style.Color
+  fullName: Beryl.GUI.Styles.Style.Color
+- uid: Beryl.GUI.Styles.Style.Radius*
+  commentId: Overload:Beryl.GUI.Styles.Style.Radius
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_Radius
+  name: Radius
+  nameWithType: Style.Radius
+  fullName: Beryl.GUI.Styles.Style.Radius
+- uid: Beryl.GUI.Styles.Corners
+  commentId: T:Beryl.GUI.Styles.Corners
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Corners.html
+  name: Corners
+  nameWithType: Corners
+  fullName: Beryl.GUI.Styles.Corners
+- uid: Beryl.GUI.Styles.Style.Padding*
+  commentId: Overload:Beryl.GUI.Styles.Style.Padding
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_Padding
+  name: Padding
+  nameWithType: Style.Padding
+  fullName: Beryl.GUI.Styles.Style.Padding
+- uid: Beryl.GUI.Styles.Thickness
+  commentId: T:Beryl.GUI.Styles.Thickness
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Thickness.html
+  name: Thickness
+  nameWithType: Thickness
+  fullName: Beryl.GUI.Styles.Thickness
+- uid: Beryl.GUI.Styles.Style.TextAlign*
+  commentId: Overload:Beryl.GUI.Styles.Style.TextAlign
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_TextAlign
+  name: TextAlign
+  nameWithType: Style.TextAlign
+  fullName: Beryl.GUI.Styles.Style.TextAlign
+- uid: Beryl.GUI.Styles.TextAlign
+  commentId: T:Beryl.GUI.Styles.TextAlign
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.TextAlign.html
+  name: TextAlign
+  nameWithType: TextAlign
+  fullName: Beryl.GUI.Styles.TextAlign
+- uid: Beryl.GUI.Styles.Style.FontWeight*
+  commentId: Overload:Beryl.GUI.Styles.Style.FontWeight
+  href: Beryl.GUI.Styles.Style.html#Beryl_GUI_Styles_Style_FontWeight
+  name: FontWeight
+  nameWithType: Style.FontWeight
+  fullName: Beryl.GUI.Styles.Style.FontWeight
+- uid: Beryl.GUI.Styles.FontWeight
+  commentId: T:Beryl.GUI.Styles.FontWeight
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.FontWeight.html
+  name: FontWeight
+  nameWithType: FontWeight
+  fullName: Beryl.GUI.Styles.FontWeight

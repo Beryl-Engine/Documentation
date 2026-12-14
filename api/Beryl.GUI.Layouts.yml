@@ -1,0 +1,157 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  id: Layouts
+  parent: Beryl.GUI
+  children:
+  - Beryl.GUI.Layouts.AnchorLayout
+  - Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  - Beryl.GUI.Layouts.Layout
+  - Beryl.GUI.Layouts.ListLayout
+  - Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  - Beryl.GUI.Layouts.ListLayout.ListDirection
+  - Beryl.GUI.Layouts.SizePolicy
+  - Beryl.GUI.Layouts.SizeRequest
+  langs:
+  - csharp
+  - vb
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  type: Namespace
+  assemblies:
+  - Beryl.GUI
+references:
+- uid: Beryl.GUI.Layouts.AnchorLayout
+  commentId: T:Beryl.GUI.Layouts.AnchorLayout
+  href: Beryl.GUI.Layouts.AnchorLayout.html
+  name: AnchorLayout
+  nameWithType: AnchorLayout
+  fullName: Beryl.GUI.Layouts.AnchorLayout
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  commentId: T:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.AnchorLayout.html
+  name: AnchorLayout.AnchorPoint
+  nameWithType: AnchorLayout.AnchorPoint
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.AnchorLayout
+    name: AnchorLayout
+    href: Beryl.GUI.Layouts.AnchorLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+    name: AnchorPoint
+    href: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.html
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.AnchorLayout
+    name: AnchorLayout
+    href: Beryl.GUI.Layouts.AnchorLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+    name: AnchorPoint
+    href: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.html
+- uid: Beryl.GUI.Layouts.Layout
+  commentId: T:Beryl.GUI.Layouts.Layout
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.Layout.html
+  name: Layout
+  nameWithType: Layout
+  fullName: Beryl.GUI.Layouts.Layout
+- uid: Beryl.GUI.Layouts.ListLayout
+  commentId: T:Beryl.GUI.Layouts.ListLayout
+  href: Beryl.GUI.Layouts.ListLayout.html
+  name: ListLayout
+  nameWithType: ListLayout
+  fullName: Beryl.GUI.Layouts.ListLayout
+- uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  commentId: T:Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.ListLayout.html
+  name: ListLayout.AxisAlignment
+  nameWithType: ListLayout.AxisAlignment
+  fullName: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.ListLayout
+    name: ListLayout
+    href: Beryl.GUI.Layouts.ListLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+    name: AxisAlignment
+    href: Beryl.GUI.Layouts.ListLayout.AxisAlignment.html
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.ListLayout
+    name: ListLayout
+    href: Beryl.GUI.Layouts.ListLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+    name: AxisAlignment
+    href: Beryl.GUI.Layouts.ListLayout.AxisAlignment.html
+- uid: Beryl.GUI.Layouts.ListLayout.ListDirection
+  commentId: T:Beryl.GUI.Layouts.ListLayout.ListDirection
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.ListLayout.html
+  name: ListLayout.ListDirection
+  nameWithType: ListLayout.ListDirection
+  fullName: Beryl.GUI.Layouts.ListLayout.ListDirection
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.ListLayout
+    name: ListLayout
+    href: Beryl.GUI.Layouts.ListLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.ListLayout.ListDirection
+    name: ListDirection
+    href: Beryl.GUI.Layouts.ListLayout.ListDirection.html
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.ListLayout
+    name: ListLayout
+    href: Beryl.GUI.Layouts.ListLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.ListLayout.ListDirection
+    name: ListDirection
+    href: Beryl.GUI.Layouts.ListLayout.ListDirection.html
+- uid: Beryl.GUI.Layouts.SizePolicy
+  commentId: T:Beryl.GUI.Layouts.SizePolicy
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.SizePolicy.html
+  name: SizePolicy
+  nameWithType: SizePolicy
+  fullName: Beryl.GUI.Layouts.SizePolicy
+- uid: Beryl.GUI.Layouts.SizeRequest
+  commentId: T:Beryl.GUI.Layouts.SizeRequest
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.SizeRequest.html
+  name: SizeRequest
+  nameWithType: SizeRequest
+  fullName: Beryl.GUI.Layouts.SizeRequest
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html

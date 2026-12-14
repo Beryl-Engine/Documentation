@@ -1,0 +1,951 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Widgets.Button
+  commentId: T:Beryl.GUI.Widgets.Button
+  id: Button
+  parent: Beryl.GUI.Widgets
+  children:
+  - Beryl.GUI.Widgets.Button.#ctor
+  - Beryl.GUI.Widgets.Button.#ctor(System.String)
+  - Beryl.GUI.Widgets.Button.Hovered
+  - Beryl.GUI.Widgets.Button.IsHovered
+  - Beryl.GUI.Widgets.Button.IsPressed
+  - Beryl.GUI.Widgets.Button.Pressed
+  - Beryl.GUI.Widgets.Button.Released
+  - Beryl.GUI.Widgets.Button.Text
+  - Beryl.GUI.Widgets.Button.TextLabel
+  - Beryl.GUI.Widgets.Button.Unhovered
+  - Beryl.GUI.Widgets.Button.Update
+  langs:
+  - csharp
+  - vb
+  name: Button
+  nameWithType: Button
+  fullName: Beryl.GUI.Widgets.Button
+  type: Class
+  source:
+    id: Button
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 9
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: 'public class Button : Widget'
+    content.vb: Public Class Button Inherits Widget
+  inheritance:
+  - System.Object
+  - Beryl.GUI.Widgets.Widget
+  inheritedMembers:
+  - Beryl.GUI.Widgets.Widget.Parent
+  - Beryl.GUI.Widgets.Widget.Name
+  - Beryl.GUI.Widgets.Widget.IsVisible
+  - Beryl.GUI.Widgets.Widget.Position
+  - Beryl.GUI.Widgets.Widget.Bounds
+  - Beryl.GUI.Widgets.Widget.CursorProvider
+  - Beryl.GUI.Widgets.Widget.StyleSheet
+  - Beryl.GUI.Widgets.Widget.Style
+  - Beryl.GUI.Widgets.Widget.MinimumSize
+  - Beryl.GUI.Widgets.Widget.PreferredSize
+  - Beryl.GUI.Widgets.Widget.MaximumSize
+  - Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+  - Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+  - Beryl.GUI.Widgets.Widget.Stretch
+  - Beryl.GUI.Widgets.Widget.MeasuredSize
+  - Beryl.GUI.Widgets.Widget.DesiredSize
+  - Beryl.GUI.Widgets.Widget.Layout
+  - Beryl.GUI.Widgets.Widget.Children
+  - Beryl.GUI.Widgets.Widget.Draw(Beryl.GUI.PaintEngine)
+  - Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+  - Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+  - Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Beryl.GUI.Widgets.Button.Text
+  commentId: P:Beryl.GUI.Widgets.Button.Text
+  id: Text
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: Text
+  nameWithType: Button.Text
+  fullName: Beryl.GUI.Widgets.Button.Text
+  type: Property
+  source:
+    id: Text
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The text to draw on this <xref href="Beryl.GUI.Widgets.Button" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public string Text { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Text As String
+  overload: Beryl.GUI.Widgets.Button.Text*
+- uid: Beryl.GUI.Widgets.Button.IsHovered
+  commentId: P:Beryl.GUI.Widgets.Button.IsHovered
+  id: IsHovered
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: IsHovered
+  nameWithType: Button.IsHovered
+  fullName: Beryl.GUI.Widgets.Button.IsHovered
+  type: Property
+  source:
+    id: IsHovered
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 18
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public bool IsHovered { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property IsHovered As Boolean
+  overload: Beryl.GUI.Widgets.Button.IsHovered*
+- uid: Beryl.GUI.Widgets.Button.IsPressed
+  commentId: P:Beryl.GUI.Widgets.Button.IsPressed
+  id: IsPressed
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: IsPressed
+  nameWithType: Button.IsPressed
+  fullName: Beryl.GUI.Widgets.Button.IsPressed
+  type: Property
+  source:
+    id: IsPressed
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 19
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public bool IsPressed { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property IsPressed As Boolean
+  overload: Beryl.GUI.Widgets.Button.IsPressed*
+- uid: Beryl.GUI.Widgets.Button.Pressed
+  commentId: E:Beryl.GUI.Widgets.Button.Pressed
+  id: Pressed
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: Pressed
+  nameWithType: Button.Pressed
+  fullName: Beryl.GUI.Widgets.Button.Pressed
+  type: Event
+  source:
+    id: Pressed
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 21
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public event Action? Pressed
+    return:
+      type: System.Action
+    content.vb: Public Event Pressed As Action
+- uid: Beryl.GUI.Widgets.Button.Released
+  commentId: E:Beryl.GUI.Widgets.Button.Released
+  id: Released
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: Released
+  nameWithType: Button.Released
+  fullName: Beryl.GUI.Widgets.Button.Released
+  type: Event
+  source:
+    id: Released
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 22
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public event Action? Released
+    return:
+      type: System.Action
+    content.vb: Public Event Released As Action
+- uid: Beryl.GUI.Widgets.Button.Hovered
+  commentId: E:Beryl.GUI.Widgets.Button.Hovered
+  id: Hovered
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: Hovered
+  nameWithType: Button.Hovered
+  fullName: Beryl.GUI.Widgets.Button.Hovered
+  type: Event
+  source:
+    id: Hovered
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 23
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public event Action? Hovered
+    return:
+      type: System.Action
+    content.vb: Public Event Hovered As Action
+- uid: Beryl.GUI.Widgets.Button.Unhovered
+  commentId: E:Beryl.GUI.Widgets.Button.Unhovered
+  id: Unhovered
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: Unhovered
+  nameWithType: Button.Unhovered
+  fullName: Beryl.GUI.Widgets.Button.Unhovered
+  type: Event
+  source:
+    id: Unhovered
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 24
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public event Action? Unhovered
+    return:
+      type: System.Action
+    content.vb: Public Event Unhovered As Action
+- uid: Beryl.GUI.Widgets.Button.TextLabel
+  commentId: P:Beryl.GUI.Widgets.Button.TextLabel
+  id: TextLabel
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: TextLabel
+  nameWithType: Button.TextLabel
+  fullName: Beryl.GUI.Widgets.Button.TextLabel
+  type: Property
+  source:
+    id: TextLabel
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 27
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: The <xref href="Beryl.GUI.Widgets.Label" data-throw-if-not-resolved="false"></xref> that renders <xref href="Beryl.GUI.Widgets.Button.Text" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: protected Label TextLabel { get; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Widgets.Label
+    content.vb: Protected ReadOnly Property TextLabel As Label
+  overload: Beryl.GUI.Widgets.Button.TextLabel*
+- uid: Beryl.GUI.Widgets.Button.#ctor
+  commentId: M:Beryl.GUI.Widgets.Button.#ctor
+  id: '#ctor'
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: Button()
+  nameWithType: Button.Button()
+  fullName: Beryl.GUI.Widgets.Button.Button()
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 29
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public Button()
+    content.vb: Public Sub New()
+  overload: Beryl.GUI.Widgets.Button.#ctor*
+  nameWithType.vb: Button.New()
+  fullName.vb: Beryl.GUI.Widgets.Button.New()
+  name.vb: New()
+- uid: Beryl.GUI.Widgets.Button.#ctor(System.String)
+  commentId: M:Beryl.GUI.Widgets.Button.#ctor(System.String)
+  id: '#ctor(System.String)'
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: Button(string)
+  nameWithType: Button.Button(string)
+  fullName: Beryl.GUI.Widgets.Button.Button(string)
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 30
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  syntax:
+    content: public Button(string text)
+    parameters:
+    - id: text
+      type: System.String
+    content.vb: Public Sub New(text As String)
+  overload: Beryl.GUI.Widgets.Button.#ctor*
+  nameWithType.vb: Button.New(String)
+  fullName.vb: Beryl.GUI.Widgets.Button.New(String)
+  name.vb: New(String)
+- uid: Beryl.GUI.Widgets.Button.Update
+  commentId: M:Beryl.GUI.Widgets.Button.Update
+  id: Update
+  parent: Beryl.GUI.Widgets.Button
+  langs:
+  - csharp
+  - vb
+  name: Update()
+  nameWithType: Button.Update()
+  fullName: Beryl.GUI.Widgets.Button.Update()
+  type: Method
+  source:
+    id: Update
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Widgets\Button.cs
+    startLine: 47
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Widgets
+  summary: Called when the <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> is updated.
+  example: []
+  syntax:
+    content: public override void Update()
+    content.vb: Public Overrides Sub Update()
+  overridden: Beryl.GUI.Widgets.Widget.Update
+  overload: Beryl.GUI.Widgets.Button.Update*
+references:
+- uid: Beryl.GUI.Widgets
+  commentId: N:Beryl.GUI.Widgets
+  href: Beryl.html
+  name: Beryl.GUI.Widgets
+  nameWithType: Beryl.GUI.Widgets
+  fullName: Beryl.GUI.Widgets
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Widgets
+    name: Widgets
+    href: Beryl.GUI.Widgets.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Widgets
+    name: Widgets
+    href: Beryl.GUI.Widgets.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Beryl.GUI.Widgets.Widget
+  commentId: T:Beryl.GUI.Widgets.Widget
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Widget.html
+  name: Widget
+  nameWithType: Widget
+  fullName: Beryl.GUI.Widgets.Widget
+- uid: Beryl.GUI.Widgets.Widget.Parent
+  commentId: P:Beryl.GUI.Widgets.Widget.Parent
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Parent
+  name: Parent
+  nameWithType: Widget.Parent
+  fullName: Beryl.GUI.Widgets.Widget.Parent
+- uid: Beryl.GUI.Widgets.Widget.Name
+  commentId: P:Beryl.GUI.Widgets.Widget.Name
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Name
+  name: Name
+  nameWithType: Widget.Name
+  fullName: Beryl.GUI.Widgets.Widget.Name
+- uid: Beryl.GUI.Widgets.Widget.IsVisible
+  commentId: P:Beryl.GUI.Widgets.Widget.IsVisible
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_IsVisible
+  name: IsVisible
+  nameWithType: Widget.IsVisible
+  fullName: Beryl.GUI.Widgets.Widget.IsVisible
+- uid: Beryl.GUI.Widgets.Widget.Position
+  commentId: P:Beryl.GUI.Widgets.Widget.Position
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Position
+  name: Position
+  nameWithType: Widget.Position
+  fullName: Beryl.GUI.Widgets.Widget.Position
+- uid: Beryl.GUI.Widgets.Widget.Bounds
+  commentId: P:Beryl.GUI.Widgets.Widget.Bounds
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Bounds
+  name: Bounds
+  nameWithType: Widget.Bounds
+  fullName: Beryl.GUI.Widgets.Widget.Bounds
+- uid: Beryl.GUI.Widgets.Widget.CursorProvider
+  commentId: P:Beryl.GUI.Widgets.Widget.CursorProvider
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_CursorProvider
+  name: CursorProvider
+  nameWithType: Widget.CursorProvider
+  fullName: Beryl.GUI.Widgets.Widget.CursorProvider
+- uid: Beryl.GUI.Widgets.Widget.StyleSheet
+  commentId: P:Beryl.GUI.Widgets.Widget.StyleSheet
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_StyleSheet
+  name: StyleSheet
+  nameWithType: Widget.StyleSheet
+  fullName: Beryl.GUI.Widgets.Widget.StyleSheet
+- uid: Beryl.GUI.Widgets.Widget.Style
+  commentId: P:Beryl.GUI.Widgets.Widget.Style
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Style
+  name: Style
+  nameWithType: Widget.Style
+  fullName: Beryl.GUI.Widgets.Widget.Style
+- uid: Beryl.GUI.Widgets.Widget.MinimumSize
+  commentId: P:Beryl.GUI.Widgets.Widget.MinimumSize
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MinimumSize
+  name: MinimumSize
+  nameWithType: Widget.MinimumSize
+  fullName: Beryl.GUI.Widgets.Widget.MinimumSize
+- uid: Beryl.GUI.Widgets.Widget.PreferredSize
+  commentId: P:Beryl.GUI.Widgets.Widget.PreferredSize
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_PreferredSize
+  name: PreferredSize
+  nameWithType: Widget.PreferredSize
+  fullName: Beryl.GUI.Widgets.Widget.PreferredSize
+- uid: Beryl.GUI.Widgets.Widget.MaximumSize
+  commentId: P:Beryl.GUI.Widgets.Widget.MaximumSize
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MaximumSize
+  name: MaximumSize
+  nameWithType: Widget.MaximumSize
+  fullName: Beryl.GUI.Widgets.Widget.MaximumSize
+- uid: Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+  commentId: P:Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_HorizontalSizePolicy
+  name: HorizontalSizePolicy
+  nameWithType: Widget.HorizontalSizePolicy
+  fullName: Beryl.GUI.Widgets.Widget.HorizontalSizePolicy
+- uid: Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+  commentId: P:Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_VerticalSizePolicy
+  name: VerticalSizePolicy
+  nameWithType: Widget.VerticalSizePolicy
+  fullName: Beryl.GUI.Widgets.Widget.VerticalSizePolicy
+- uid: Beryl.GUI.Widgets.Widget.Stretch
+  commentId: P:Beryl.GUI.Widgets.Widget.Stretch
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Stretch
+  name: Stretch
+  nameWithType: Widget.Stretch
+  fullName: Beryl.GUI.Widgets.Widget.Stretch
+- uid: Beryl.GUI.Widgets.Widget.MeasuredSize
+  commentId: P:Beryl.GUI.Widgets.Widget.MeasuredSize
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MeasuredSize
+  name: MeasuredSize
+  nameWithType: Widget.MeasuredSize
+  fullName: Beryl.GUI.Widgets.Widget.MeasuredSize
+- uid: Beryl.GUI.Widgets.Widget.DesiredSize
+  commentId: P:Beryl.GUI.Widgets.Widget.DesiredSize
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_DesiredSize
+  name: DesiredSize
+  nameWithType: Widget.DesiredSize
+  fullName: Beryl.GUI.Widgets.Widget.DesiredSize
+- uid: Beryl.GUI.Widgets.Widget.Layout
+  commentId: P:Beryl.GUI.Widgets.Widget.Layout
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Layout
+  name: Layout
+  nameWithType: Widget.Layout
+  fullName: Beryl.GUI.Widgets.Widget.Layout
+- uid: Beryl.GUI.Widgets.Widget.Children
+  commentId: P:Beryl.GUI.Widgets.Widget.Children
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Children
+  name: Children
+  nameWithType: Widget.Children
+  fullName: Beryl.GUI.Widgets.Widget.Children
+- uid: Beryl.GUI.Widgets.Widget.Draw(Beryl.GUI.PaintEngine)
+  commentId: M:Beryl.GUI.Widgets.Widget.Draw(Beryl.GUI.PaintEngine)
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Draw_Beryl_GUI_PaintEngine_
+  name: Draw(PaintEngine)
+  nameWithType: Widget.Draw(PaintEngine)
+  fullName: Beryl.GUI.Widgets.Widget.Draw(Beryl.GUI.PaintEngine)
+  spec.csharp:
+  - uid: Beryl.GUI.Widgets.Widget.Draw(Beryl.GUI.PaintEngine)
+    name: Draw
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Draw_Beryl_GUI_PaintEngine_
+  - name: (
+  - uid: Beryl.GUI.PaintEngine
+    name: PaintEngine
+    href: Beryl.GUI.PaintEngine.html
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Widgets.Widget.Draw(Beryl.GUI.PaintEngine)
+    name: Draw
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Draw_Beryl_GUI_PaintEngine_
+  - name: (
+  - uid: Beryl.GUI.PaintEngine
+    name: PaintEngine
+    href: Beryl.GUI.PaintEngine.html
+  - name: )
+- uid: Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Measure_Beryl_Math_Vector2_
+  name: Measure(Vector2)
+  nameWithType: Widget.Measure(Vector2)
+  fullName: Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+  spec.csharp:
+  - uid: Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+    name: Measure
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Measure_Beryl_Math_Vector2_
+  - name: (
+  - uid: Beryl.Math.Vector2
+    name: Vector2
+    href: Beryl.Math.Vector2.html
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Widgets.Widget.Measure(Beryl.Math.Vector2)
+    name: Measure
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Measure_Beryl_Math_Vector2_
+  - name: (
+  - uid: Beryl.Math.Vector2
+    name: Vector2
+    href: Beryl.Math.Vector2.html
+  - name: )
+- uid: Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MeasureContent_Beryl_Math_Vector2_
+  name: MeasureContent(Vector2)
+  nameWithType: Widget.MeasureContent(Vector2)
+  fullName: Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+  spec.csharp:
+  - uid: Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+    name: MeasureContent
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MeasureContent_Beryl_Math_Vector2_
+  - name: (
+  - uid: Beryl.Math.Vector2
+    name: Vector2
+    href: Beryl.Math.Vector2.html
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Widgets.Widget.MeasureContent(Beryl.Math.Vector2)
+    name: MeasureContent
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_MeasureContent_Beryl_Math_Vector2_
+  - name: (
+  - uid: Beryl.Math.Vector2
+    name: Vector2
+    href: Beryl.Math.Vector2.html
+  - name: )
+- uid: Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+  commentId: M:Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Arrange_Beryl_Math_Rect_
+  name: Arrange(Rect)
+  nameWithType: Widget.Arrange(Rect)
+  fullName: Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+  spec.csharp:
+  - uid: Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+    name: Arrange
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Arrange_Beryl_Math_Rect_
+  - name: (
+  - uid: Beryl.Math.Rect
+    name: Rect
+    href: Beryl.Math.Rect.html
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Widgets.Widget.Arrange(Beryl.Math.Rect)
+    name: Arrange
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Arrange_Beryl_Math_Rect_
+  - name: (
+  - uid: Beryl.Math.Rect
+    name: Rect
+    href: Beryl.Math.Rect.html
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Beryl.GUI.Widgets.Button
+  commentId: T:Beryl.GUI.Widgets.Button
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Button.html
+  name: Button
+  nameWithType: Button
+  fullName: Beryl.GUI.Widgets.Button
+- uid: Beryl.GUI.Widgets.Button.Text*
+  commentId: Overload:Beryl.GUI.Widgets.Button.Text
+  href: Beryl.GUI.Widgets.Button.html#Beryl_GUI_Widgets_Button_Text
+  name: Text
+  nameWithType: Button.Text
+  fullName: Beryl.GUI.Widgets.Button.Text
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Beryl.GUI.Widgets.Button.IsHovered*
+  commentId: Overload:Beryl.GUI.Widgets.Button.IsHovered
+  href: Beryl.GUI.Widgets.Button.html#Beryl_GUI_Widgets_Button_IsHovered
+  name: IsHovered
+  nameWithType: Button.IsHovered
+  fullName: Beryl.GUI.Widgets.Button.IsHovered
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Beryl.GUI.Widgets.Button.IsPressed*
+  commentId: Overload:Beryl.GUI.Widgets.Button.IsPressed
+  href: Beryl.GUI.Widgets.Button.html#Beryl_GUI_Widgets_Button_IsPressed
+  name: IsPressed
+  nameWithType: Button.IsPressed
+  fullName: Beryl.GUI.Widgets.Button.IsPressed
+- uid: System.Action
+  commentId: T:System.Action
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.action
+  name: Action
+  nameWithType: Action
+  fullName: System.Action
+- uid: Beryl.GUI.Widgets.Label
+  commentId: T:Beryl.GUI.Widgets.Label
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Label.html
+  name: Label
+  nameWithType: Label
+  fullName: Beryl.GUI.Widgets.Label
+- uid: Beryl.GUI.Widgets.Button.Text
+  commentId: P:Beryl.GUI.Widgets.Button.Text
+  href: Beryl.GUI.Widgets.Button.html#Beryl_GUI_Widgets_Button_Text
+  name: Text
+  nameWithType: Button.Text
+  fullName: Beryl.GUI.Widgets.Button.Text
+- uid: Beryl.GUI.Widgets.Button.TextLabel*
+  commentId: Overload:Beryl.GUI.Widgets.Button.TextLabel
+  href: Beryl.GUI.Widgets.Button.html#Beryl_GUI_Widgets_Button_TextLabel
+  name: TextLabel
+  nameWithType: Button.TextLabel
+  fullName: Beryl.GUI.Widgets.Button.TextLabel
+- uid: Beryl.GUI.Widgets.Button.#ctor*
+  commentId: Overload:Beryl.GUI.Widgets.Button.#ctor
+  href: Beryl.GUI.Widgets.Button.html#Beryl_GUI_Widgets_Button__ctor
+  name: Button
+  nameWithType: Button.Button
+  fullName: Beryl.GUI.Widgets.Button.Button
+  nameWithType.vb: Button.New
+  fullName.vb: Beryl.GUI.Widgets.Button.New
+  name.vb: New
+- uid: Beryl.GUI.Widgets.Widget.Update
+  commentId: M:Beryl.GUI.Widgets.Widget.Update
+  parent: Beryl.GUI.Widgets.Widget
+  href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Update
+  name: Update()
+  nameWithType: Widget.Update()
+  fullName: Beryl.GUI.Widgets.Widget.Update()
+  spec.csharp:
+  - uid: Beryl.GUI.Widgets.Widget.Update
+    name: Update
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Update
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Widgets.Widget.Update
+    name: Update
+    href: Beryl.GUI.Widgets.Widget.html#Beryl_GUI_Widgets_Widget_Update
+  - name: (
+  - name: )
+- uid: Beryl.GUI.Widgets.Button.Update*
+  commentId: Overload:Beryl.GUI.Widgets.Button.Update
+  href: Beryl.GUI.Widgets.Button.html#Beryl_GUI_Widgets_Button_Update
+  name: Update
+  nameWithType: Button.Update
+  fullName: Beryl.GUI.Widgets.Button.Update

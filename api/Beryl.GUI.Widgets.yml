@@ -5,7 +5,12 @@ items:
   id: Widgets
   parent: Beryl.GUI
   children:
+  - Beryl.GUI.Widgets.Button
+  - Beryl.GUI.Widgets.Checkbox
+  - Beryl.GUI.Widgets.Label
+  - Beryl.GUI.Widgets.TextureDisplay
   - Beryl.GUI.Widgets.Widget
+  - Beryl.GUI.Widgets.WidgetCollection
   langs:
   - csharp
   - vb
@@ -16,6 +21,32 @@ items:
   assemblies:
   - Beryl.GUI
 references:
+- uid: Beryl.GUI.Widgets.Button
+  commentId: T:Beryl.GUI.Widgets.Button
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Button.html
+  name: Button
+  nameWithType: Button
+  fullName: Beryl.GUI.Widgets.Button
+- uid: Beryl.GUI.Widgets.Checkbox
+  commentId: T:Beryl.GUI.Widgets.Checkbox
+  href: Beryl.GUI.Widgets.Checkbox.html
+  name: Checkbox
+  nameWithType: Checkbox
+  fullName: Beryl.GUI.Widgets.Checkbox
+- uid: Beryl.GUI.Widgets.Label
+  commentId: T:Beryl.GUI.Widgets.Label
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Label.html
+  name: Label
+  nameWithType: Label
+  fullName: Beryl.GUI.Widgets.Label
+- uid: Beryl.GUI.Widgets.TextureDisplay
+  commentId: T:Beryl.GUI.Widgets.TextureDisplay
+  href: Beryl.GUI.Widgets.TextureDisplay.html
+  name: TextureDisplay
+  nameWithType: TextureDisplay
+  fullName: Beryl.GUI.Widgets.TextureDisplay
 - uid: Beryl.GUI.Widgets.Widget
   commentId: T:Beryl.GUI.Widgets.Widget
   parent: Beryl.GUI.Widgets
@@ -23,6 +54,13 @@ references:
   name: Widget
   nameWithType: Widget
   fullName: Beryl.GUI.Widgets.Widget
+- uid: Beryl.GUI.Widgets.WidgetCollection
+  commentId: T:Beryl.GUI.Widgets.WidgetCollection
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.WidgetCollection.html
+  name: WidgetCollection
+  nameWithType: WidgetCollection
+  fullName: Beryl.GUI.Widgets.WidgetCollection
 - uid: Beryl.GUI.Widgets
   commentId: N:Beryl.GUI.Widgets
   href: Beryl.html

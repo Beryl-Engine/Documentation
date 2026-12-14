@@ -1,0 +1,170 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  commentId: T:Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  id: ListLayout.AxisAlignment
+  parent: Beryl.GUI.Layouts
+  children:
+  - Beryl.GUI.Layouts.ListLayout.AxisAlignment.Center
+  - Beryl.GUI.Layouts.ListLayout.AxisAlignment.End
+  - Beryl.GUI.Layouts.ListLayout.AxisAlignment.Start
+  - Beryl.GUI.Layouts.ListLayout.AxisAlignment.Stretch
+  langs:
+  - csharp
+  - vb
+  name: ListLayout.AxisAlignment
+  nameWithType: ListLayout.AxisAlignment
+  fullName: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  type: Enum
+  source:
+    id: AxisAlignment
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\ListLayout.cs
+    startLine: 16
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public enum ListLayout.AxisAlignment
+    content.vb: Public Enum ListLayout.AxisAlignment
+- uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment.Start
+  commentId: F:Beryl.GUI.Layouts.ListLayout.AxisAlignment.Start
+  id: Start
+  parent: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  langs:
+  - csharp
+  - vb
+  name: Start
+  nameWithType: ListLayout.AxisAlignment.Start
+  fullName: Beryl.GUI.Layouts.ListLayout.AxisAlignment.Start
+  type: Field
+  source:
+    id: Start
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\ListLayout.cs
+    startLine: 18
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: Start = 0
+    return:
+      type: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+- uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment.Center
+  commentId: F:Beryl.GUI.Layouts.ListLayout.AxisAlignment.Center
+  id: Center
+  parent: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  langs:
+  - csharp
+  - vb
+  name: Center
+  nameWithType: ListLayout.AxisAlignment.Center
+  fullName: Beryl.GUI.Layouts.ListLayout.AxisAlignment.Center
+  type: Field
+  source:
+    id: Center
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\ListLayout.cs
+    startLine: 19
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: Center = 1
+    return:
+      type: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+- uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment.End
+  commentId: F:Beryl.GUI.Layouts.ListLayout.AxisAlignment.End
+  id: End
+  parent: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  langs:
+  - csharp
+  - vb
+  name: End
+  nameWithType: ListLayout.AxisAlignment.End
+  fullName: Beryl.GUI.Layouts.ListLayout.AxisAlignment.End
+  type: Field
+  source:
+    id: End
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\ListLayout.cs
+    startLine: 20
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: End = 2
+    return:
+      type: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+- uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment.Stretch
+  commentId: F:Beryl.GUI.Layouts.ListLayout.AxisAlignment.Stretch
+  id: Stretch
+  parent: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  langs:
+  - csharp
+  - vb
+  name: Stretch
+  nameWithType: ListLayout.AxisAlignment.Stretch
+  fullName: Beryl.GUI.Layouts.ListLayout.AxisAlignment.Stretch
+  type: Field
+  source:
+    id: Stretch
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\ListLayout.cs
+    startLine: 21
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: Stretch = 3
+    return:
+      type: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+references:
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+- uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  commentId: T:Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.ListLayout.html
+  name: ListLayout.AxisAlignment
+  nameWithType: ListLayout.AxisAlignment
+  fullName: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.ListLayout
+    name: ListLayout
+    href: Beryl.GUI.Layouts.ListLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+    name: AxisAlignment
+    href: Beryl.GUI.Layouts.ListLayout.AxisAlignment.html
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.ListLayout
+    name: ListLayout
+    href: Beryl.GUI.Layouts.ListLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.ListLayout.AxisAlignment
+    name: AxisAlignment
+    href: Beryl.GUI.Layouts.ListLayout.AxisAlignment.html

@@ -7,7 +7,6 @@ items:
   children:
   - Beryl.Audio.AudioDistanceModel
   - Beryl.Audio.AudioModule
-  - Beryl.Audio.AudioPhysics
   - Beryl.Audio.Components
   - Beryl.Audio.Engines.OpenAL
   - Beryl.Audio.IAudioContext
@@ -97,12 +96,6 @@ references:
   name: AudioModule
   nameWithType: AudioModule
   fullName: Beryl.Audio.AudioModule
-- uid: Beryl.Audio.AudioPhysics
-  commentId: T:Beryl.Audio.AudioPhysics
-  href: Beryl.Audio.AudioPhysics.html
-  name: AudioPhysics
-  nameWithType: AudioPhysics
-  fullName: Beryl.Audio.AudioPhysics
 - uid: Beryl.Audio.IAudioContext
   commentId: T:Beryl.Audio.IAudioContext
   parent: Beryl.Audio

@@ -17,7 +17,7 @@ items:
   source:
     id: RenderPipeline
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Pipelines\RenderPipeline.cs
-    startLine: 8
+    startLine: 11
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Pipelines
@@ -52,7 +52,7 @@ items:
   source:
     id: Passes
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Pipelines\RenderPipeline.cs
-    startLine: 11
+    startLine: 14
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Pipelines
@@ -79,7 +79,7 @@ items:
   source:
     id: Render
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Pipelines\RenderPipeline.cs
-    startLine: 14
+    startLine: 17
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Pipelines

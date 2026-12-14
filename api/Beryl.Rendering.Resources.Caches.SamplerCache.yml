@@ -16,7 +16,7 @@ items:
   source:
     id: SamplerCache
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\SamplerCache.cs
-    startLine: 8
+    startLine: 9
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -51,7 +51,7 @@ items:
   source:
     id: Create
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\SamplerCache.cs
-    startLine: 11
+    startLine: 12
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches

@@ -16,7 +16,7 @@ items:
   source:
     id: ResourceSetCache
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\ResourceSetCache.cs
-    startLine: 7
+    startLine: 8
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -51,7 +51,7 @@ items:
   source:
     id: Create
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\ResourceSetCache.cs
-    startLine: 10
+    startLine: 11
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches

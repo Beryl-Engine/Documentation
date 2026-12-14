@@ -442,7 +442,7 @@ items:
   source:
     id: Play
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Engines\OpenAL\OpenALSource.cs
-    startLine: 143
+    startLine: 141
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Engines.OpenAL
@@ -468,7 +468,7 @@ items:
   source:
     id: Stop
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Engines\OpenAL\OpenALSource.cs
-    startLine: 146
+    startLine: 144
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Engines.OpenAL
@@ -494,7 +494,7 @@ items:
   source:
     id: Destroy
     path: E:\Beryl\Documentation\src\Modules\Beryl.Audio\Engines\OpenAL\OpenALSource.cs
-    startLine: 149
+    startLine: 147
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Engines.OpenAL

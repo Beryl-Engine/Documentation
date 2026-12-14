@@ -16,7 +16,7 @@ items:
   source:
     id: PipelineCache
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\PipelineCache.cs
-    startLine: 10
+    startLine: 11
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -53,7 +53,7 @@ items:
   source:
     id: Create
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\PipelineCache.cs
-    startLine: 13
+    startLine: 14
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches

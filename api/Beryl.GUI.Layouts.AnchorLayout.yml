@@ -1,0 +1,656 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Layouts.AnchorLayout
+  commentId: T:Beryl.GUI.Layouts.AnchorLayout
+  id: AnchorLayout
+  parent: Beryl.GUI.Layouts
+  children:
+  - Beryl.GUI.Layouts.AnchorLayout.#ctor
+  - Beryl.GUI.Layouts.AnchorLayout.#ctor(Beryl.GUI.Layouts.AnchorLayout.AnchorPoint)
+  - Beryl.GUI.Layouts.AnchorLayout.Measure(Beryl.Math.Vector2)
+  - Beryl.GUI.Layouts.AnchorLayout.Point
+  - Beryl.GUI.Layouts.AnchorLayout.UpdateGeometry(Beryl.Math.Rect)
+  langs:
+  - csharp
+  - vb
+  name: AnchorLayout
+  nameWithType: AnchorLayout
+  fullName: Beryl.GUI.Layouts.AnchorLayout
+  type: Class
+  source:
+    id: AnchorLayout
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 8
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: 'public class AnchorLayout : Layout'
+    content.vb: Public Class AnchorLayout Inherits Layout
+  inheritance:
+  - System.Object
+  - Beryl.GUI.Layouts.Layout
+  inheritedMembers:
+  - Beryl.GUI.Layouts.Layout.Widgets
+  - Beryl.GUI.Layouts.Layout.Add(Beryl.GUI.Widgets.Widget)
+  - Beryl.GUI.Layouts.Layout.Remove(Beryl.GUI.Widgets.Widget)
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Beryl.GUI.Layouts.AnchorLayout.Point
+  commentId: P:Beryl.GUI.Layouts.AnchorLayout.Point
+  id: Point
+  parent: Beryl.GUI.Layouts.AnchorLayout
+  langs:
+  - csharp
+  - vb
+  name: Point
+  nameWithType: AnchorLayout.Point
+  fullName: Beryl.GUI.Layouts.AnchorLayout.Point
+  type: Property
+  source:
+    id: Point
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 20
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The point used to align children.
+  example: []
+  syntax:
+    content: public AnchorLayout.AnchorPoint Point { get; set; }
+    parameters: []
+    return:
+      type: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+    content.vb: Public Property Point As AnchorLayout.AnchorPoint
+  overload: Beryl.GUI.Layouts.AnchorLayout.Point*
+- uid: Beryl.GUI.Layouts.AnchorLayout.#ctor
+  commentId: M:Beryl.GUI.Layouts.AnchorLayout.#ctor
+  id: '#ctor'
+  parent: Beryl.GUI.Layouts.AnchorLayout
+  langs:
+  - csharp
+  - vb
+  name: AnchorLayout()
+  nameWithType: AnchorLayout.AnchorLayout()
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorLayout()
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 22
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public AnchorLayout()
+    content.vb: Public Sub New()
+  overload: Beryl.GUI.Layouts.AnchorLayout.#ctor*
+  nameWithType.vb: AnchorLayout.New()
+  fullName.vb: Beryl.GUI.Layouts.AnchorLayout.New()
+  name.vb: New()
+- uid: Beryl.GUI.Layouts.AnchorLayout.#ctor(Beryl.GUI.Layouts.AnchorLayout.AnchorPoint)
+  commentId: M:Beryl.GUI.Layouts.AnchorLayout.#ctor(Beryl.GUI.Layouts.AnchorLayout.AnchorPoint)
+  id: '#ctor(Beryl.GUI.Layouts.AnchorLayout.AnchorPoint)'
+  parent: Beryl.GUI.Layouts.AnchorLayout
+  langs:
+  - csharp
+  - vb
+  name: AnchorLayout(AnchorPoint)
+  nameWithType: AnchorLayout.AnchorLayout(AnchorLayout.AnchorPoint)
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorLayout(Beryl.GUI.Layouts.AnchorLayout.AnchorPoint)
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 23
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  syntax:
+    content: public AnchorLayout(AnchorLayout.AnchorPoint point)
+    parameters:
+    - id: point
+      type: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+    content.vb: Public Sub New(point As AnchorLayout.AnchorPoint)
+  overload: Beryl.GUI.Layouts.AnchorLayout.#ctor*
+  nameWithType.vb: AnchorLayout.New(AnchorLayout.AnchorPoint)
+  fullName.vb: Beryl.GUI.Layouts.AnchorLayout.New(Beryl.GUI.Layouts.AnchorLayout.AnchorPoint)
+  name.vb: New(AnchorPoint)
+- uid: Beryl.GUI.Layouts.AnchorLayout.Measure(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Layouts.AnchorLayout.Measure(Beryl.Math.Vector2)
+  id: Measure(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Layouts.AnchorLayout
+  langs:
+  - csharp
+  - vb
+  name: Measure(Vector2)
+  nameWithType: AnchorLayout.Measure(Vector2)
+  fullName: Beryl.GUI.Layouts.AnchorLayout.Measure(Beryl.Math.Vector2)
+  type: Method
+  source:
+    id: Measure
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 26
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: Measures the space requested by the children, excluding owner padding.
+  example: []
+  syntax:
+    content: public override SizeRequest Measure(Vector2 availableSize)
+    parameters:
+    - id: availableSize
+      type: Beryl.Math.Vector2
+    return:
+      type: Beryl.GUI.Layouts.SizeRequest
+    content.vb: Public Overrides Function Measure(availableSize As Vector2) As SizeRequest
+  overridden: Beryl.GUI.Layouts.Layout.Measure(Beryl.Math.Vector2)
+  overload: Beryl.GUI.Layouts.AnchorLayout.Measure*
+- uid: Beryl.GUI.Layouts.AnchorLayout.UpdateGeometry(Beryl.Math.Rect)
+  commentId: M:Beryl.GUI.Layouts.AnchorLayout.UpdateGeometry(Beryl.Math.Rect)
+  id: UpdateGeometry(Beryl.Math.Rect)
+  parent: Beryl.GUI.Layouts.AnchorLayout
+  langs:
+  - csharp
+  - vb
+  name: UpdateGeometry(Rect)
+  nameWithType: AnchorLayout.UpdateGeometry(Rect)
+  fullName: Beryl.GUI.Layouts.AnchorLayout.UpdateGeometry(Beryl.Math.Rect)
+  type: Method
+  source:
+    id: UpdateGeometry
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\AnchorLayout.cs
+    startLine: 44
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: Arranges children within the supplied absolute logical content bounds.
+  example: []
+  syntax:
+    content: public override void UpdateGeometry(Rect rect)
+    parameters:
+    - id: rect
+      type: Beryl.Math.Rect
+    content.vb: Public Overrides Sub UpdateGeometry(rect As Rect)
+  overridden: Beryl.GUI.Layouts.Layout.UpdateGeometry(Beryl.Math.Rect)
+  overload: Beryl.GUI.Layouts.AnchorLayout.UpdateGeometry*
+references:
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Beryl.GUI.Layouts.Layout
+  commentId: T:Beryl.GUI.Layouts.Layout
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.Layout.html
+  name: Layout
+  nameWithType: Layout
+  fullName: Beryl.GUI.Layouts.Layout
+- uid: Beryl.GUI.Layouts.Layout.Widgets
+  commentId: P:Beryl.GUI.Layouts.Layout.Widgets
+  parent: Beryl.GUI.Layouts.Layout
+  href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Widgets
+  name: Widgets
+  nameWithType: Layout.Widgets
+  fullName: Beryl.GUI.Layouts.Layout.Widgets
+- uid: Beryl.GUI.Layouts.Layout.Add(Beryl.GUI.Widgets.Widget)
+  commentId: M:Beryl.GUI.Layouts.Layout.Add(Beryl.GUI.Widgets.Widget)
+  parent: Beryl.GUI.Layouts.Layout
+  href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Add_Beryl_GUI_Widgets_Widget_
+  name: Add(Widget)
+  nameWithType: Layout.Add(Widget)
+  fullName: Beryl.GUI.Layouts.Layout.Add(Beryl.GUI.Widgets.Widget)
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.Layout.Add(Beryl.GUI.Widgets.Widget)
+    name: Add
+    href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Add_Beryl_GUI_Widgets_Widget_
+  - name: (
+  - uid: Beryl.GUI.Widgets.Widget
+    name: Widget
+    href: Beryl.GUI.Widgets.Widget.html
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.Layout.Add(Beryl.GUI.Widgets.Widget)
+    name: Add
+    href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Add_Beryl_GUI_Widgets_Widget_
+  - name: (
+  - uid: Beryl.GUI.Widgets.Widget
+    name: Widget
+    href: Beryl.GUI.Widgets.Widget.html
+  - name: )
+- uid: Beryl.GUI.Layouts.Layout.Remove(Beryl.GUI.Widgets.Widget)
+  commentId: M:Beryl.GUI.Layouts.Layout.Remove(Beryl.GUI.Widgets.Widget)
+  parent: Beryl.GUI.Layouts.Layout
+  href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Remove_Beryl_GUI_Widgets_Widget_
+  name: Remove(Widget)
+  nameWithType: Layout.Remove(Widget)
+  fullName: Beryl.GUI.Layouts.Layout.Remove(Beryl.GUI.Widgets.Widget)
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.Layout.Remove(Beryl.GUI.Widgets.Widget)
+    name: Remove
+    href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Remove_Beryl_GUI_Widgets_Widget_
+  - name: (
+  - uid: Beryl.GUI.Widgets.Widget
+    name: Widget
+    href: Beryl.GUI.Widgets.Widget.html
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.Layout.Remove(Beryl.GUI.Widgets.Widget)
+    name: Remove
+    href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Remove_Beryl_GUI_Widgets_Widget_
+  - name: (
+  - uid: Beryl.GUI.Widgets.Widget
+    name: Widget
+    href: Beryl.GUI.Widgets.Widget.html
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Beryl.GUI.Layouts.AnchorLayout.Point*
+  commentId: Overload:Beryl.GUI.Layouts.AnchorLayout.Point
+  href: Beryl.GUI.Layouts.AnchorLayout.html#Beryl_GUI_Layouts_AnchorLayout_Point
+  name: Point
+  nameWithType: AnchorLayout.Point
+  fullName: Beryl.GUI.Layouts.AnchorLayout.Point
+- uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  commentId: T:Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.AnchorLayout.html
+  name: AnchorLayout.AnchorPoint
+  nameWithType: AnchorLayout.AnchorPoint
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.AnchorLayout
+    name: AnchorLayout
+    href: Beryl.GUI.Layouts.AnchorLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+    name: AnchorPoint
+    href: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.html
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.AnchorLayout
+    name: AnchorLayout
+    href: Beryl.GUI.Layouts.AnchorLayout.html
+  - name: .
+  - uid: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint
+    name: AnchorPoint
+    href: Beryl.GUI.Layouts.AnchorLayout.AnchorPoint.html
+- uid: Beryl.GUI.Layouts.AnchorLayout.#ctor*
+  commentId: Overload:Beryl.GUI.Layouts.AnchorLayout.#ctor
+  href: Beryl.GUI.Layouts.AnchorLayout.html#Beryl_GUI_Layouts_AnchorLayout__ctor
+  name: AnchorLayout
+  nameWithType: AnchorLayout.AnchorLayout
+  fullName: Beryl.GUI.Layouts.AnchorLayout.AnchorLayout
+  nameWithType.vb: AnchorLayout.New
+  fullName.vb: Beryl.GUI.Layouts.AnchorLayout.New
+  name.vb: New
+- uid: Beryl.GUI.Layouts.Layout.Measure(Beryl.Math.Vector2)
+  commentId: M:Beryl.GUI.Layouts.Layout.Measure(Beryl.Math.Vector2)
+  parent: Beryl.GUI.Layouts.Layout
+  href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Measure_Beryl_Math_Vector2_
+  name: Measure(Vector2)
+  nameWithType: Layout.Measure(Vector2)
+  fullName: Beryl.GUI.Layouts.Layout.Measure(Beryl.Math.Vector2)
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.Layout.Measure(Beryl.Math.Vector2)
+    name: Measure
+    href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Measure_Beryl_Math_Vector2_
+  - name: (
+  - uid: Beryl.Math.Vector2
+    name: Vector2
+    href: Beryl.Math.Vector2.html
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.Layout.Measure(Beryl.Math.Vector2)
+    name: Measure
+    href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_Measure_Beryl_Math_Vector2_
+  - name: (
+  - uid: Beryl.Math.Vector2
+    name: Vector2
+    href: Beryl.Math.Vector2.html
+  - name: )
+- uid: Beryl.GUI.Layouts.AnchorLayout.Measure*
+  commentId: Overload:Beryl.GUI.Layouts.AnchorLayout.Measure
+  href: Beryl.GUI.Layouts.AnchorLayout.html#Beryl_GUI_Layouts_AnchorLayout_Measure_Beryl_Math_Vector2_
+  name: Measure
+  nameWithType: AnchorLayout.Measure
+  fullName: Beryl.GUI.Layouts.AnchorLayout.Measure
+- uid: Beryl.Math.Vector2
+  commentId: T:Beryl.Math.Vector2
+  parent: Beryl.Math
+  href: Beryl.Math.Vector2.html
+  name: Vector2
+  nameWithType: Vector2
+  fullName: Beryl.Math.Vector2
+- uid: Beryl.GUI.Layouts.SizeRequest
+  commentId: T:Beryl.GUI.Layouts.SizeRequest
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.SizeRequest.html
+  name: SizeRequest
+  nameWithType: SizeRequest
+  fullName: Beryl.GUI.Layouts.SizeRequest
+- uid: Beryl.Math
+  commentId: N:Beryl.Math
+  href: Beryl.html
+  name: Beryl.Math
+  nameWithType: Beryl.Math
+  fullName: Beryl.Math
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Math
+    name: Math
+    href: Beryl.Math.html
+- uid: Beryl.GUI.Layouts.Layout.UpdateGeometry(Beryl.Math.Rect)
+  commentId: M:Beryl.GUI.Layouts.Layout.UpdateGeometry(Beryl.Math.Rect)
+  parent: Beryl.GUI.Layouts.Layout
+  href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_UpdateGeometry_Beryl_Math_Rect_
+  name: UpdateGeometry(Rect)
+  nameWithType: Layout.UpdateGeometry(Rect)
+  fullName: Beryl.GUI.Layouts.Layout.UpdateGeometry(Beryl.Math.Rect)
+  spec.csharp:
+  - uid: Beryl.GUI.Layouts.Layout.UpdateGeometry(Beryl.Math.Rect)
+    name: UpdateGeometry
+    href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_UpdateGeometry_Beryl_Math_Rect_
+  - name: (
+  - uid: Beryl.Math.Rect
+    name: Rect
+    href: Beryl.Math.Rect.html
+  - name: )
+  spec.vb:
+  - uid: Beryl.GUI.Layouts.Layout.UpdateGeometry(Beryl.Math.Rect)
+    name: UpdateGeometry
+    href: Beryl.GUI.Layouts.Layout.html#Beryl_GUI_Layouts_Layout_UpdateGeometry_Beryl_Math_Rect_
+  - name: (
+  - uid: Beryl.Math.Rect
+    name: Rect
+    href: Beryl.Math.Rect.html
+  - name: )
+- uid: Beryl.GUI.Layouts.AnchorLayout.UpdateGeometry*
+  commentId: Overload:Beryl.GUI.Layouts.AnchorLayout.UpdateGeometry
+  href: Beryl.GUI.Layouts.AnchorLayout.html#Beryl_GUI_Layouts_AnchorLayout_UpdateGeometry_Beryl_Math_Rect_
+  name: UpdateGeometry
+  nameWithType: AnchorLayout.UpdateGeometry
+  fullName: Beryl.GUI.Layouts.AnchorLayout.UpdateGeometry
+- uid: Beryl.Math.Rect
+  commentId: T:Beryl.Math.Rect
+  parent: Beryl.Math
+  href: Beryl.Math.Rect.html
+  name: Rect
+  nameWithType: Rect
+  fullName: Beryl.Math.Rect

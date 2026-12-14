@@ -5,6 +5,7 @@ items:
   id: ShaderStages
   parent: Beryl.RHI.Resources
   children:
+  - Beryl.RHI.Resources.ShaderStages.Compute
   - Beryl.RHI.Resources.ShaderStages.Fragment
   - Beryl.RHI.Resources.ShaderStages.Vertex
   langs:
@@ -17,7 +18,7 @@ items:
   source:
     id: ShaderStages
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 82
+    startLine: 92
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -50,7 +51,7 @@ items:
   source:
     id: Vertex
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 85
+    startLine: 95
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -72,12 +73,34 @@ items:
   source:
     id: Fragment
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
-    startLine: 86
+    startLine: 96
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
   syntax:
     content: Fragment = 2
+    return:
+      type: Beryl.RHI.Resources.ShaderStages
+- uid: Beryl.RHI.Resources.ShaderStages.Compute
+  commentId: F:Beryl.RHI.Resources.ShaderStages.Compute
+  id: Compute
+  parent: Beryl.RHI.Resources.ShaderStages
+  langs:
+  - csharp
+  - vb
+  name: Compute
+  nameWithType: ShaderStages.Compute
+  fullName: Beryl.RHI.Resources.ShaderStages.Compute
+  type: Field
+  source:
+    id: Compute
+    path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceInterfaces.cs
+    startLine: 97
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI.Resources
+  syntax:
+    content: Compute = 4
     return:
       type: Beryl.RHI.Resources.ShaderStages
 references:

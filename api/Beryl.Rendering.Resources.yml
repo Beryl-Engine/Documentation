@@ -5,6 +5,7 @@ items:
   id: Resources
   parent: Beryl.Rendering
   children:
+  - Beryl.Rendering.Resources.BufferReadback`1
   - Beryl.Rendering.Resources.Caches
   - Beryl.Rendering.Resources.FrameCountedResource`1
   - Beryl.Rendering.Resources.IFrameCountedResource
@@ -61,6 +62,31 @@ references:
   - uid: Beryl.Rendering.Resources.Caches
     name: Caches
     href: Beryl.Rendering.Resources.Caches.html
+- uid: Beryl.Rendering.Resources.BufferReadback`1
+  commentId: T:Beryl.Rendering.Resources.BufferReadback`1
+  href: Beryl.Rendering.Resources.BufferReadback-1.html
+  name: BufferReadback<T>
+  nameWithType: BufferReadback<T>
+  fullName: Beryl.Rendering.Resources.BufferReadback<T>
+  nameWithType.vb: BufferReadback(Of T)
+  fullName.vb: Beryl.Rendering.Resources.BufferReadback(Of T)
+  name.vb: BufferReadback(Of T)
+  spec.csharp:
+  - uid: Beryl.Rendering.Resources.BufferReadback`1
+    name: BufferReadback
+    href: Beryl.Rendering.Resources.BufferReadback-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Beryl.Rendering.Resources.BufferReadback`1
+    name: BufferReadback
+    href: Beryl.Rendering.Resources.BufferReadback-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
 - uid: Beryl.Rendering.Resources.FrameCountedResource`1
   commentId: T:Beryl.Rendering.Resources.FrameCountedResource`1
   href: Beryl.Rendering.Resources.FrameCountedResource-1.html

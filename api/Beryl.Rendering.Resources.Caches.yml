@@ -5,6 +5,7 @@ items:
   id: Caches
   parent: Beryl.Rendering.Resources
   children:
+  - Beryl.Rendering.Resources.Caches.ComputePipelineCache
   - Beryl.Rendering.Resources.Caches.NamedBufferCache
   - Beryl.Rendering.Resources.Caches.PipelineCache
   - Beryl.Rendering.Resources.Caches.RenderItemCache
@@ -25,6 +26,12 @@ items:
   assemblies:
   - Beryl.Rendering
 references:
+- uid: Beryl.Rendering.Resources.Caches.ComputePipelineCache
+  commentId: T:Beryl.Rendering.Resources.Caches.ComputePipelineCache
+  href: Beryl.Rendering.Resources.Caches.ComputePipelineCache.html
+  name: ComputePipelineCache
+  nameWithType: ComputePipelineCache
+  fullName: Beryl.Rendering.Resources.Caches.ComputePipelineCache
 - uid: Beryl.Rendering.Resources.Caches.NamedBufferCache
   commentId: T:Beryl.Rendering.Resources.Caches.NamedBufferCache
   href: Beryl.Rendering.Resources.Caches.NamedBufferCache.html

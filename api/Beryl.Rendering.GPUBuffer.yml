@@ -5,7 +5,6 @@ items:
   id: GPUBuffer
   parent: Beryl.Rendering
   children:
-  - Beryl.Rendering.GPUBuffer.AddBytes(System.ReadOnlySpan{System.Byte})
   - Beryl.Rendering.GPUBuffer.AddFloat(System.Single)
   - Beryl.Rendering.GPUBuffer.AddFloat2(System.Single,System.Single)
   - Beryl.Rendering.GPUBuffer.AddFloat3(System.Single,System.Single,System.Single)
@@ -13,6 +12,8 @@ items:
   - Beryl.Rendering.GPUBuffer.AddInt(System.Int32)
   - Beryl.Rendering.GPUBuffer.AddMaterialParameters(Beryl.Rendering.Resources.Material)
   - Beryl.Rendering.GPUBuffer.AddMatrix4x4(Beryl.Math.Matrix4x4)
+  - Beryl.Rendering.GPUBuffer.AddPrimitive``1(``0,System.Int32)
+  - Beryl.Rendering.GPUBuffer.AddSpan``1(System.ReadOnlySpan{``0},System.Int32)
   - Beryl.Rendering.GPUBuffer.Alignment
   - Beryl.Rendering.GPUBuffer.DEFAULT_SIZE
   - Beryl.Rendering.GPUBuffer.Data
@@ -27,7 +28,7 @@ items:
   source:
     id: GPUBuffer
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 14
+    startLine: 17
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -59,7 +60,7 @@ items:
   source:
     id: DEFAULT_SIZE
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 26
+    startLine: 29
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -84,7 +85,7 @@ items:
   source:
     id: Data
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 29
+    startLine: 32
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -111,7 +112,7 @@ items:
   source:
     id: Alignment
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 48
+    startLine: 51
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -139,7 +140,7 @@ items:
   source:
     id: AddMaterialParameters
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 54
+    startLine: 60
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -166,7 +167,7 @@ items:
   source:
     id: AddInt
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 97
+    startLine: 112
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -194,7 +195,7 @@ items:
   source:
     id: AddFloat
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 108
+    startLine: 114
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -222,7 +223,7 @@ items:
   source:
     id: AddFloat2
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 119
+    startLine: 117
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -252,7 +253,7 @@ items:
   source:
     id: AddFloat3
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 128
+    startLine: 118
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -284,7 +285,7 @@ items:
   source:
     id: AddFloat4
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 138
+    startLine: 119
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -318,7 +319,7 @@ items:
   source:
     id: AddMatrix4x4
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 149
+    startLine: 121
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -329,36 +330,74 @@ items:
       type: Beryl.Math.Matrix4x4
     content.vb: Public Sub AddMatrix4x4(m As Matrix4x4)
   overload: Beryl.Rendering.GPUBuffer.AddMatrix4x4*
-- uid: Beryl.Rendering.GPUBuffer.AddBytes(System.ReadOnlySpan{System.Byte})
-  commentId: M:Beryl.Rendering.GPUBuffer.AddBytes(System.ReadOnlySpan{System.Byte})
-  id: AddBytes(System.ReadOnlySpan{System.Byte})
+- uid: Beryl.Rendering.GPUBuffer.AddPrimitive``1(``0,System.Int32)
+  commentId: M:Beryl.Rendering.GPUBuffer.AddPrimitive``1(``0,System.Int32)
+  id: AddPrimitive``1(``0,System.Int32)
   parent: Beryl.Rendering.GPUBuffer
   langs:
   - csharp
   - vb
-  name: AddBytes(ReadOnlySpan<byte>)
-  nameWithType: GPUBuffer.AddBytes(ReadOnlySpan<byte>)
-  fullName: Beryl.Rendering.GPUBuffer.AddBytes(System.ReadOnlySpan<byte>)
+  name: AddPrimitive<T>(T, int)
+  nameWithType: GPUBuffer.AddPrimitive<T>(T, int)
+  fullName: Beryl.Rendering.GPUBuffer.AddPrimitive<T>(T, int)
   type: Method
   source:
-    id: AddBytes
+    id: AddPrimitive
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 158
+    startLine: 130
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
-  summary: Adds raw bytes directly to the buffer (e.g. for structs via MemoryMarshal).
+  summary: Writes an <a href="https://learn.microsoft.com/dotnet/csharp/programming-guide/generics/constraints-on-type-parameters#unmanaged-constraint">unmanaged</a> value to the buffer with the given size and alignment.
   example: []
   syntax:
-    content: public void AddBytes(ReadOnlySpan<byte> bytes)
+    content: 'public void AddPrimitive<T>(T value, int baseAlign) where T : unmanaged'
     parameters:
-    - id: bytes
-      type: System.ReadOnlySpan{System.Byte}
-    content.vb: Public Sub AddBytes(bytes As ReadOnlySpan(Of Byte))
-  overload: Beryl.Rendering.GPUBuffer.AddBytes*
-  nameWithType.vb: GPUBuffer.AddBytes(ReadOnlySpan(Of Byte))
-  fullName.vb: Beryl.Rendering.GPUBuffer.AddBytes(System.ReadOnlySpan(Of Byte))
-  name.vb: AddBytes(ReadOnlySpan(Of Byte))
+    - id: value
+      type: '{T}'
+    - id: baseAlign
+      type: System.Int32
+    typeParameters:
+    - id: T
+    content.vb: Public Sub AddPrimitive(Of T As Structure)(value As T, baseAlign As Integer)
+  overload: Beryl.Rendering.GPUBuffer.AddPrimitive*
+  nameWithType.vb: GPUBuffer.AddPrimitive(Of T)(T, Integer)
+  fullName.vb: Beryl.Rendering.GPUBuffer.AddPrimitive(Of T)(T, Integer)
+  name.vb: AddPrimitive(Of T)(T, Integer)
+- uid: Beryl.Rendering.GPUBuffer.AddSpan``1(System.ReadOnlySpan{``0},System.Int32)
+  commentId: M:Beryl.Rendering.GPUBuffer.AddSpan``1(System.ReadOnlySpan{``0},System.Int32)
+  id: AddSpan``1(System.ReadOnlySpan{``0},System.Int32)
+  parent: Beryl.Rendering.GPUBuffer
+  langs:
+  - csharp
+  - vb
+  name: AddSpan<T>(ReadOnlySpan<T>, int)
+  nameWithType: GPUBuffer.AddSpan<T>(ReadOnlySpan<T>, int)
+  fullName: Beryl.Rendering.GPUBuffer.AddSpan<T>(System.ReadOnlySpan<T>, int)
+  type: Method
+  source:
+    id: AddSpan
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
+    startLine: 141
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering
+  summary: Writes a <xref href="System.ReadOnlySpan%601" data-throw-if-not-resolved="false"></xref> of <a href="https://learn.microsoft.com/dotnet/csharp/programming-guide/generics/constraints-on-type-parameters#unmanaged-constraint">unmanaged</a> values to the buffer with the given size and alignment.
+  example: []
+  syntax:
+    content: 'public void AddSpan<T>(ReadOnlySpan<T> values, int baseAlign = 0) where T : unmanaged'
+    parameters:
+    - id: values
+      type: System.ReadOnlySpan{{T}}
+    - id: baseAlign
+      type: System.Int32
+    typeParameters:
+    - id: T
+    content.vb: Public Sub AddSpan(Of T As Structure)(values As ReadOnlySpan(Of T), baseAlign As Integer = 0)
+  overload: Beryl.Rendering.GPUBuffer.AddSpan*
+  nameWithType.vb: GPUBuffer.AddSpan(Of T)(ReadOnlySpan(Of T), Integer)
+  fullName.vb: Beryl.Rendering.GPUBuffer.AddSpan(Of T)(System.ReadOnlySpan(Of T), Integer)
+  name.vb: AddSpan(Of T)(ReadOnlySpan(Of T), Integer)
 - uid: Beryl.Rendering.GPUBuffer.Reset
   commentId: M:Beryl.Rendering.GPUBuffer.Reset
   id: Reset
@@ -373,7 +412,7 @@ items:
   source:
     id: Reset
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 166
+    startLine: 156
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -882,12 +921,57 @@ references:
   - uid: Beryl.Math
     name: Math
     href: Beryl.Math.html
-- uid: Beryl.Rendering.GPUBuffer.AddBytes*
-  commentId: Overload:Beryl.Rendering.GPUBuffer.AddBytes
-  href: Beryl.Rendering.GPUBuffer.html#Beryl_Rendering_GPUBuffer_AddBytes_System_ReadOnlySpan_System_Byte__
-  name: AddBytes
-  nameWithType: GPUBuffer.AddBytes
-  fullName: Beryl.Rendering.GPUBuffer.AddBytes
+- uid: Beryl.Rendering.GPUBuffer.AddPrimitive*
+  commentId: Overload:Beryl.Rendering.GPUBuffer.AddPrimitive
+  href: Beryl.Rendering.GPUBuffer.html#Beryl_Rendering_GPUBuffer_AddPrimitive__1___0_System_Int32_
+  name: AddPrimitive
+  nameWithType: GPUBuffer.AddPrimitive
+  fullName: Beryl.Rendering.GPUBuffer.AddPrimitive
+- uid: '{T}'
+  commentId: '!:T'
+  definition: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: T
+  name: T
+  nameWithType: T
+  fullName: T
+- uid: Beryl.Rendering.GPUBuffer.AddSpan*
+  commentId: Overload:Beryl.Rendering.GPUBuffer.AddSpan
+  href: Beryl.Rendering.GPUBuffer.html#Beryl_Rendering_GPUBuffer_AddSpan__1_System_ReadOnlySpan___0__System_Int32_
+  name: AddSpan
+  nameWithType: GPUBuffer.AddSpan
+  fullName: Beryl.Rendering.GPUBuffer.AddSpan
+- uid: System.ReadOnlySpan{{T}}
+  commentId: T:System.ReadOnlySpan{``0}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<T>
+  nameWithType: ReadOnlySpan<T>
+  fullName: System.ReadOnlySpan<T>
+  nameWithType.vb: ReadOnlySpan(Of T)
+  fullName.vb: System.ReadOnlySpan(Of T)
+  name.vb: ReadOnlySpan(Of T)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
 - uid: Beryl.Rendering.GPUBuffer.Reset*
   commentId: Overload:Beryl.Rendering.GPUBuffer.Reset
   href: Beryl.Rendering.GPUBuffer.html#Beryl_Rendering_GPUBuffer_Reset

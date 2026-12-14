@@ -1,0 +1,836 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Styles.Corners
+  commentId: T:Beryl.GUI.Styles.Corners
+  id: Corners
+  parent: Beryl.GUI.Styles
+  children:
+  - Beryl.GUI.Styles.Corners.#ctor(System.Single)
+  - Beryl.GUI.Styles.Corners.#ctor(System.Single,System.Single)
+  - Beryl.GUI.Styles.Corners.#ctor(System.Single,System.Single,System.Single,System.Single)
+  - Beryl.GUI.Styles.Corners.Bottom
+  - Beryl.GUI.Styles.Corners.BottomLeft
+  - Beryl.GUI.Styles.Corners.BottomRight
+  - Beryl.GUI.Styles.Corners.Left
+  - Beryl.GUI.Styles.Corners.Right
+  - Beryl.GUI.Styles.Corners.Top
+  - Beryl.GUI.Styles.Corners.TopLeft
+  - Beryl.GUI.Styles.Corners.TopRight
+  - Beryl.GUI.Styles.Corners.op_Implicit(Beryl.GUI.Styles.Corners)~Beryl.GUI.Styles.Thickness
+  - Beryl.GUI.Styles.Corners.op_Implicit(Beryl.GUI.Styles.Thickness)~Beryl.GUI.Styles.Corners
+  - Beryl.GUI.Styles.Corners.op_Implicit(System.Single)~Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: Corners
+  nameWithType: Corners
+  fullName: Beryl.GUI.Styles.Corners
+  type: Struct
+  source:
+    id: Corners
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 8
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: A radius for each corner of a rectangle.
+  example: []
+  syntax:
+    content: 'public readonly record struct Corners : IEquatable<Corners>'
+    content.vb: Public Structure Corners Implements IEquatable(Of Corners)
+  implements:
+  - System.IEquatable{Beryl.GUI.Styles.Corners}
+  inheritedMembers:
+  - System.ValueType.Equals(System.Object)
+  - System.ValueType.GetHashCode
+  - System.ValueType.ToString
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: Beryl.GUI.Styles.Corners.#ctor(System.Single,System.Single,System.Single,System.Single)
+  commentId: M:Beryl.GUI.Styles.Corners.#ctor(System.Single,System.Single,System.Single,System.Single)
+  id: '#ctor(System.Single,System.Single,System.Single,System.Single)'
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: Corners(float, float, float, float)
+  nameWithType: Corners.Corners(float, float, float, float)
+  fullName: Beryl.GUI.Styles.Corners.Corners(float, float, float, float)
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 8
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  summary: A radius for each corner of a rectangle.
+  example: []
+  syntax:
+    content: public Corners(float TopLeft, float TopRight, float BottomRight, float BottomLeft)
+    parameters:
+    - id: TopLeft
+      type: System.Single
+    - id: TopRight
+      type: System.Single
+    - id: BottomRight
+      type: System.Single
+    - id: BottomLeft
+      type: System.Single
+    content.vb: Public Sub New(TopLeft As Single, TopRight As Single, BottomRight As Single, BottomLeft As Single)
+  overload: Beryl.GUI.Styles.Corners.#ctor*
+  nameWithType.vb: Corners.New(Single, Single, Single, Single)
+  fullName.vb: Beryl.GUI.Styles.Corners.New(Single, Single, Single, Single)
+  name.vb: New(Single, Single, Single, Single)
+- uid: Beryl.GUI.Styles.Corners.TopLeft
+  commentId: P:Beryl.GUI.Styles.Corners.TopLeft
+  id: TopLeft
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: TopLeft
+  nameWithType: Corners.TopLeft
+  fullName: Beryl.GUI.Styles.Corners.TopLeft
+  type: Property
+  source:
+    id: TopLeft
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 8
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public float TopLeft { get; init; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property TopLeft As Single
+  overload: Beryl.GUI.Styles.Corners.TopLeft*
+- uid: Beryl.GUI.Styles.Corners.TopRight
+  commentId: P:Beryl.GUI.Styles.Corners.TopRight
+  id: TopRight
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: TopRight
+  nameWithType: Corners.TopRight
+  fullName: Beryl.GUI.Styles.Corners.TopRight
+  type: Property
+  source:
+    id: TopRight
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 8
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public float TopRight { get; init; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property TopRight As Single
+  overload: Beryl.GUI.Styles.Corners.TopRight*
+- uid: Beryl.GUI.Styles.Corners.BottomRight
+  commentId: P:Beryl.GUI.Styles.Corners.BottomRight
+  id: BottomRight
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: BottomRight
+  nameWithType: Corners.BottomRight
+  fullName: Beryl.GUI.Styles.Corners.BottomRight
+  type: Property
+  source:
+    id: BottomRight
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 8
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public float BottomRight { get; init; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property BottomRight As Single
+  overload: Beryl.GUI.Styles.Corners.BottomRight*
+- uid: Beryl.GUI.Styles.Corners.BottomLeft
+  commentId: P:Beryl.GUI.Styles.Corners.BottomLeft
+  id: BottomLeft
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: BottomLeft
+  nameWithType: Corners.BottomLeft
+  fullName: Beryl.GUI.Styles.Corners.BottomLeft
+  type: Property
+  source:
+    id: BottomLeft
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 8
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public float BottomLeft { get; init; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property BottomLeft As Single
+  overload: Beryl.GUI.Styles.Corners.BottomLeft*
+- uid: Beryl.GUI.Styles.Corners.Left
+  commentId: P:Beryl.GUI.Styles.Corners.Left
+  id: Left
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: Left
+  nameWithType: Corners.Left
+  fullName: Beryl.GUI.Styles.Corners.Left
+  type: Property
+  source:
+    id: Left
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public float Left { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property Left As Single
+  overload: Beryl.GUI.Styles.Corners.Left*
+- uid: Beryl.GUI.Styles.Corners.Top
+  commentId: P:Beryl.GUI.Styles.Corners.Top
+  id: Top
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: Top
+  nameWithType: Corners.Top
+  fullName: Beryl.GUI.Styles.Corners.Top
+  type: Property
+  source:
+    id: Top
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 11
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public float Top { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property Top As Single
+  overload: Beryl.GUI.Styles.Corners.Top*
+- uid: Beryl.GUI.Styles.Corners.Right
+  commentId: P:Beryl.GUI.Styles.Corners.Right
+  id: Right
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: Right
+  nameWithType: Corners.Right
+  fullName: Beryl.GUI.Styles.Corners.Right
+  type: Property
+  source:
+    id: Right
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public float Right { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property Right As Single
+  overload: Beryl.GUI.Styles.Corners.Right*
+- uid: Beryl.GUI.Styles.Corners.Bottom
+  commentId: P:Beryl.GUI.Styles.Corners.Bottom
+  id: Bottom
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: Bottom
+  nameWithType: Corners.Bottom
+  fullName: Beryl.GUI.Styles.Corners.Bottom
+  type: Property
+  source:
+    id: Bottom
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 13
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public float Bottom { get; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public ReadOnly Property Bottom As Single
+  overload: Beryl.GUI.Styles.Corners.Bottom*
+- uid: Beryl.GUI.Styles.Corners.#ctor(System.Single)
+  commentId: M:Beryl.GUI.Styles.Corners.#ctor(System.Single)
+  id: '#ctor(System.Single)'
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: Corners(float)
+  nameWithType: Corners.Corners(float)
+  fullName: Beryl.GUI.Styles.Corners.Corners(float)
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 15
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public Corners(float uniform)
+    parameters:
+    - id: uniform
+      type: System.Single
+    content.vb: Public Sub New(uniform As Single)
+  overload: Beryl.GUI.Styles.Corners.#ctor*
+  nameWithType.vb: Corners.New(Single)
+  fullName.vb: Beryl.GUI.Styles.Corners.New(Single)
+  name.vb: New(Single)
+- uid: Beryl.GUI.Styles.Corners.#ctor(System.Single,System.Single)
+  commentId: M:Beryl.GUI.Styles.Corners.#ctor(System.Single,System.Single)
+  id: '#ctor(System.Single,System.Single)'
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: Corners(float, float)
+  nameWithType: Corners.Corners(float, float)
+  fullName: Beryl.GUI.Styles.Corners.Corners(float, float)
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 16
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public Corners(float horizontal, float vertical)
+    parameters:
+    - id: horizontal
+      type: System.Single
+    - id: vertical
+      type: System.Single
+    content.vb: Public Sub New(horizontal As Single, vertical As Single)
+  overload: Beryl.GUI.Styles.Corners.#ctor*
+  nameWithType.vb: Corners.New(Single, Single)
+  fullName.vb: Beryl.GUI.Styles.Corners.New(Single, Single)
+  name.vb: New(Single, Single)
+- uid: Beryl.GUI.Styles.Corners.op_Implicit(System.Single)~Beryl.GUI.Styles.Corners
+  commentId: M:Beryl.GUI.Styles.Corners.op_Implicit(System.Single)~Beryl.GUI.Styles.Corners
+  id: op_Implicit(System.Single)~Beryl.GUI.Styles.Corners
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: implicit operator Corners(float)
+  nameWithType: Corners.implicit operator Corners(float)
+  fullName: Beryl.GUI.Styles.Corners.implicit operator Beryl.GUI.Styles.Corners(float)
+  type: Operator
+  source:
+    id: op_Implicit
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 18
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public static implicit operator Corners(float uniform)
+    parameters:
+    - id: uniform
+      type: System.Single
+    return:
+      type: Beryl.GUI.Styles.Corners
+    content.vb: Public Shared Widening Operator CType(uniform As Single) As Corners
+  overload: Beryl.GUI.Styles.Corners.op_Implicit*
+  nameWithType.vb: Corners.CType(Single)
+  fullName.vb: Beryl.GUI.Styles.Corners.CType(Single)
+  name.vb: CType(Single)
+- uid: Beryl.GUI.Styles.Corners.op_Implicit(Beryl.GUI.Styles.Thickness)~Beryl.GUI.Styles.Corners
+  commentId: M:Beryl.GUI.Styles.Corners.op_Implicit(Beryl.GUI.Styles.Thickness)~Beryl.GUI.Styles.Corners
+  id: op_Implicit(Beryl.GUI.Styles.Thickness)~Beryl.GUI.Styles.Corners
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: implicit operator Corners(Thickness)
+  nameWithType: Corners.implicit operator Corners(Thickness)
+  fullName: Beryl.GUI.Styles.Corners.implicit operator Beryl.GUI.Styles.Corners(Beryl.GUI.Styles.Thickness)
+  type: Operator
+  source:
+    id: op_Implicit
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 19
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public static implicit operator Corners(Thickness thickness)
+    parameters:
+    - id: thickness
+      type: Beryl.GUI.Styles.Thickness
+    return:
+      type: Beryl.GUI.Styles.Corners
+    content.vb: Public Shared Widening Operator CType(thickness As Thickness) As Corners
+  overload: Beryl.GUI.Styles.Corners.op_Implicit*
+  nameWithType.vb: Corners.CType(Thickness)
+  fullName.vb: Beryl.GUI.Styles.Corners.CType(Beryl.GUI.Styles.Thickness)
+  name.vb: CType(Thickness)
+- uid: Beryl.GUI.Styles.Corners.op_Implicit(Beryl.GUI.Styles.Corners)~Beryl.GUI.Styles.Thickness
+  commentId: M:Beryl.GUI.Styles.Corners.op_Implicit(Beryl.GUI.Styles.Corners)~Beryl.GUI.Styles.Thickness
+  id: op_Implicit(Beryl.GUI.Styles.Corners)~Beryl.GUI.Styles.Thickness
+  parent: Beryl.GUI.Styles.Corners
+  langs:
+  - csharp
+  - vb
+  name: implicit operator Thickness(Corners)
+  nameWithType: Corners.implicit operator Thickness(Corners)
+  fullName: Beryl.GUI.Styles.Corners.implicit operator Beryl.GUI.Styles.Thickness(Beryl.GUI.Styles.Corners)
+  type: Operator
+  source:
+    id: op_Implicit
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Corners.cs
+    startLine: 20
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public static implicit operator Thickness(Corners corners)
+    parameters:
+    - id: corners
+      type: Beryl.GUI.Styles.Corners
+    return:
+      type: Beryl.GUI.Styles.Thickness
+    content.vb: Public Shared Widening Operator CType(corners As Corners) As Thickness
+  overload: Beryl.GUI.Styles.Corners.op_Implicit*
+  nameWithType.vb: Corners.CType(Corners)
+  fullName.vb: Beryl.GUI.Styles.Corners.CType(Beryl.GUI.Styles.Corners)
+  name.vb: CType(Corners)
+references:
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+- uid: System.IEquatable{Beryl.GUI.Styles.Corners}
+  commentId: T:System.IEquatable{Beryl.GUI.Styles.Corners}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<Corners>
+  nameWithType: IEquatable<Corners>
+  fullName: System.IEquatable<Beryl.GUI.Styles.Corners>
+  nameWithType.vb: IEquatable(Of Corners)
+  fullName.vb: System.IEquatable(Of Beryl.GUI.Styles.Corners)
+  name.vb: IEquatable(Of Corners)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: Beryl.GUI.Styles.Corners
+    name: Corners
+    href: Beryl.GUI.Styles.Corners.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Beryl.GUI.Styles.Corners
+    name: Corners
+    href: Beryl.GUI.Styles.Corners.html
+  - name: )
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Beryl.GUI.Styles.Corners.#ctor*
+  commentId: Overload:Beryl.GUI.Styles.Corners.#ctor
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners__ctor_System_Single_System_Single_System_Single_System_Single_
+  name: Corners
+  nameWithType: Corners.Corners
+  fullName: Beryl.GUI.Styles.Corners.Corners
+  nameWithType.vb: Corners.New
+  fullName.vb: Beryl.GUI.Styles.Corners.New
+  name.vb: New
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Beryl.GUI.Styles.Corners.TopLeft*
+  commentId: Overload:Beryl.GUI.Styles.Corners.TopLeft
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners_TopLeft
+  name: TopLeft
+  nameWithType: Corners.TopLeft
+  fullName: Beryl.GUI.Styles.Corners.TopLeft
+- uid: Beryl.GUI.Styles.Corners.TopRight*
+  commentId: Overload:Beryl.GUI.Styles.Corners.TopRight
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners_TopRight
+  name: TopRight
+  nameWithType: Corners.TopRight
+  fullName: Beryl.GUI.Styles.Corners.TopRight
+- uid: Beryl.GUI.Styles.Corners.BottomRight*
+  commentId: Overload:Beryl.GUI.Styles.Corners.BottomRight
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners_BottomRight
+  name: BottomRight
+  nameWithType: Corners.BottomRight
+  fullName: Beryl.GUI.Styles.Corners.BottomRight
+- uid: Beryl.GUI.Styles.Corners.BottomLeft*
+  commentId: Overload:Beryl.GUI.Styles.Corners.BottomLeft
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners_BottomLeft
+  name: BottomLeft
+  nameWithType: Corners.BottomLeft
+  fullName: Beryl.GUI.Styles.Corners.BottomLeft
+- uid: Beryl.GUI.Styles.Corners.Left*
+  commentId: Overload:Beryl.GUI.Styles.Corners.Left
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners_Left
+  name: Left
+  nameWithType: Corners.Left
+  fullName: Beryl.GUI.Styles.Corners.Left
+- uid: Beryl.GUI.Styles.Corners.Top*
+  commentId: Overload:Beryl.GUI.Styles.Corners.Top
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners_Top
+  name: Top
+  nameWithType: Corners.Top
+  fullName: Beryl.GUI.Styles.Corners.Top
+- uid: Beryl.GUI.Styles.Corners.Right*
+  commentId: Overload:Beryl.GUI.Styles.Corners.Right
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners_Right
+  name: Right
+  nameWithType: Corners.Right
+  fullName: Beryl.GUI.Styles.Corners.Right
+- uid: Beryl.GUI.Styles.Corners.Bottom*
+  commentId: Overload:Beryl.GUI.Styles.Corners.Bottom
+  href: Beryl.GUI.Styles.Corners.html#Beryl_GUI_Styles_Corners_Bottom
+  name: Bottom
+  nameWithType: Corners.Bottom
+  fullName: Beryl.GUI.Styles.Corners.Bottom
+- uid: Beryl.GUI.Styles.Corners.op_Implicit*
+  commentId: Overload:Beryl.GUI.Styles.Corners.op_Implicit
+  name: implicit operator
+  nameWithType: Corners.implicit operator
+  fullName: Beryl.GUI.Styles.Corners.implicit operator
+  nameWithType.vb: Corners.CType
+  fullName.vb: Beryl.GUI.Styles.Corners.CType
+  name.vb: CType
+  spec.csharp:
+  - name: implicit
+  - name: " "
+  - name: operator
+- uid: Beryl.GUI.Styles.Corners
+  commentId: T:Beryl.GUI.Styles.Corners
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Corners.html
+  name: Corners
+  nameWithType: Corners
+  fullName: Beryl.GUI.Styles.Corners
+- uid: Beryl.GUI.Styles.Thickness
+  commentId: T:Beryl.GUI.Styles.Thickness
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Thickness.html
+  name: Thickness
+  nameWithType: Thickness
+  fullName: Beryl.GUI.Styles.Thickness

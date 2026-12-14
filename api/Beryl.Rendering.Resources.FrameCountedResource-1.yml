@@ -22,7 +22,7 @@ items:
   source:
     id: FrameCountedResource
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 28
+    startLine: 29
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -63,7 +63,7 @@ items:
   source:
     id: FrameDisposalBuffer
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 31
+    startLine: 32
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -92,7 +92,7 @@ items:
   source:
     id: Resource
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 37
+    startLine: 38
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -121,7 +121,7 @@ items:
   source:
     id: Disposed
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 44
+    startLine: 45
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -150,7 +150,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 47
+    startLine: 48
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -180,7 +180,7 @@ items:
   source:
     id: TryDispose
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 54
+    startLine: 55
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -216,7 +216,7 @@ items:
   source:
     id: ReleaseGPUResource
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 70
+    startLine: 71
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -244,7 +244,7 @@ items:
   source:
     id: Touch
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\FrameCountedResource.cs
-    startLine: 73
+    startLine: 74
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources

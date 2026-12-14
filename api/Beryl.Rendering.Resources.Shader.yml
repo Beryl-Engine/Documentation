@@ -6,11 +6,25 @@ items:
   parent: Beryl.Rendering.Resources
   children:
   - Beryl.Rendering.Resources.Shader.#ctor(System.String,System.String)
+  - Beryl.Rendering.Resources.Shader.AlphaBlendOperation
+  - Beryl.Rendering.Resources.Shader.AlphaDestinationBlendFactor
+  - Beryl.Rendering.Resources.Shader.AlphaSourceBlendFactor
+  - Beryl.Rendering.Resources.Shader.BlendEnabled
+  - Beryl.Rendering.Resources.Shader.ColorBlendOperation
+  - Beryl.Rendering.Resources.Shader.ColorDestinationBlendFactor
+  - Beryl.Rendering.Resources.Shader.ColorSourceBlendFactor
+  - Beryl.Rendering.Resources.Shader.CullingMode
   - Beryl.Rendering.Resources.Shader.DefaultsProvider
+  - Beryl.Rendering.Resources.Shader.DepthComparison
+  - Beryl.Rendering.Resources.Shader.DepthWrite
+  - Beryl.Rendering.Resources.Shader.EnqueueDispatch(System.UInt32,System.UInt32,System.UInt32)
+  - Beryl.Rendering.Resources.Shader.MaterialParameters
   - Beryl.Rendering.Resources.Shader.Name
   - Beryl.Rendering.Resources.Shader.Pass
+  - Beryl.Rendering.Resources.Shader.ReadBuffer``1(System.String)
   - Beryl.Rendering.Resources.Shader.ResourceGroups
   - Beryl.Rendering.Resources.Shader.Resources
+  - Beryl.Rendering.Resources.Shader.SetBuffer``1(System.String,System.ReadOnlySpan{``0})
   - Beryl.Rendering.Resources.Shader.Source
   langs:
   - csharp
@@ -22,16 +36,20 @@ items:
   source:
     id: Shader
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
-    startLine: 14
+    startLine: 20
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
+  summary: Represents a compiled GPU program.
+  example: []
   syntax:
-    content: public class Shader
-    content.vb: Public Class Shader
+    content: 'public class Shader : Resource'
+    content.vb: Public Class Shader Inherits Resource
   inheritance:
   - System.Object
+  - Beryl.Common.Resources.Resource
   inheritedMembers:
+  - Beryl.Common.Resources.Resource.ID
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetHashCode
@@ -39,6 +57,34 @@ items:
   - System.Object.MemberwiseClone
   - System.Object.ReferenceEquals(System.Object,System.Object)
   - System.Object.ToString
+- uid: Beryl.Rendering.Resources.Shader.DefaultsProvider
+  commentId: P:Beryl.Rendering.Resources.Shader.DefaultsProvider
+  id: DefaultsProvider
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: DefaultsProvider
+  nameWithType: Shader.DefaultsProvider
+  fullName: Beryl.Rendering.Resources.Shader.DefaultsProvider
+  type: Property
+  source:
+    id: DefaultsProvider
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 24
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: The <xref href="Beryl.Rendering.IShaderDefaultsProvider" data-throw-if-not-resolved="false"></xref> used by shaders.
+  remarks: Defaults to <xref href="Beryl.Rendering.ShaderDefaultsProvider" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public static IShaderDefaultsProvider DefaultsProvider { get; }
+    parameters: []
+    return:
+      type: Beryl.Rendering.IShaderDefaultsProvider
+    content.vb: Public Shared ReadOnly Property DefaultsProvider As IShaderDefaultsProvider
+  overload: Beryl.Rendering.Resources.Shader.DefaultsProvider*
 - uid: Beryl.Rendering.Resources.Shader.Pass
   commentId: P:Beryl.Rendering.Resources.Shader.Pass
   id: Pass
@@ -53,7 +99,7 @@ items:
   source:
     id: Pass
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
-    startLine: 17
+    startLine: 27
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -80,7 +126,7 @@ items:
   source:
     id: Name
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
-    startLine: 20
+    startLine: 30
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -107,7 +153,7 @@ items:
   source:
     id: Source
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
-    startLine: 24
+    startLine: 34
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -121,34 +167,276 @@ items:
       type: System.String
     content.vb: Public Property Source As String
   overload: Beryl.Rendering.Resources.Shader.Source*
-- uid: Beryl.Rendering.Resources.Shader.DefaultsProvider
-  commentId: P:Beryl.Rendering.Resources.Shader.DefaultsProvider
-  id: DefaultsProvider
+- uid: Beryl.Rendering.Resources.Shader.CullingMode
+  commentId: P:Beryl.Rendering.Resources.Shader.CullingMode
+  id: CullingMode
   parent: Beryl.Rendering.Resources.Shader
   langs:
   - csharp
   - vb
-  name: DefaultsProvider
-  nameWithType: Shader.DefaultsProvider
-  fullName: Beryl.Rendering.Resources.Shader.DefaultsProvider
+  name: CullingMode
+  nameWithType: Shader.CullingMode
+  fullName: Beryl.Rendering.Resources.Shader.CullingMode
   type: Property
   source:
-    id: DefaultsProvider
+    id: CullingMode
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
-    startLine: 136
+    startLine: 252
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
-  summary: The <xref href="Beryl.Rendering.IShaderDefaultsProvider" data-throw-if-not-resolved="false"></xref> used by shaders.
-  remarks: Defaults to <xref href="Beryl.Rendering.ShaderDefaultsProvider" data-throw-if-not-resolved="false"></xref>.
+  summary: The shader's requested <xref href="Beryl.RHI.CullingMode" data-throw-if-not-resolved="false"></xref>.
   example: []
   syntax:
-    content: public static IShaderDefaultsProvider DefaultsProvider { get; }
+    content: public CullingMode CullingMode { get; }
     parameters: []
     return:
-      type: Beryl.Rendering.IShaderDefaultsProvider
-    content.vb: Public Shared ReadOnly Property DefaultsProvider As IShaderDefaultsProvider
-  overload: Beryl.Rendering.Resources.Shader.DefaultsProvider*
+      type: Beryl.RHI.CullingMode
+    content.vb: Public Property CullingMode As CullingMode
+  overload: Beryl.Rendering.Resources.Shader.CullingMode*
+- uid: Beryl.Rendering.Resources.Shader.DepthComparison
+  commentId: P:Beryl.Rendering.Resources.Shader.DepthComparison
+  id: DepthComparison
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: DepthComparison
+  nameWithType: Shader.DepthComparison
+  fullName: Beryl.Rendering.Resources.Shader.DepthComparison
+  type: Property
+  source:
+    id: DepthComparison
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 255
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: The shader's requested <xref href="Beryl.RHI.ComparisonMode" data-throw-if-not-resolved="false"></xref>.
+  example: []
+  syntax:
+    content: public ComparisonMode DepthComparison { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.ComparisonMode
+    content.vb: Public Property DepthComparison As ComparisonMode
+  overload: Beryl.Rendering.Resources.Shader.DepthComparison*
+- uid: Beryl.Rendering.Resources.Shader.DepthWrite
+  commentId: P:Beryl.Rendering.Resources.Shader.DepthWrite
+  id: DepthWrite
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: DepthWrite
+  nameWithType: Shader.DepthWrite
+  fullName: Beryl.Rendering.Resources.Shader.DepthWrite
+  type: Property
+  source:
+    id: DepthWrite
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 258
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Whether or not the shader wants to write to the depth buffer.
+  example: []
+  syntax:
+    content: public bool DepthWrite { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property DepthWrite As Boolean
+  overload: Beryl.Rendering.Resources.Shader.DepthWrite*
+- uid: Beryl.Rendering.Resources.Shader.BlendEnabled
+  commentId: P:Beryl.Rendering.Resources.Shader.BlendEnabled
+  id: BlendEnabled
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: BlendEnabled
+  nameWithType: Shader.BlendEnabled
+  fullName: Beryl.Rendering.Resources.Shader.BlendEnabled
+  type: Property
+  source:
+    id: BlendEnabled
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 261
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Whether or not the shader wants to blend with the destination color.
+  example: []
+  syntax:
+    content: public bool BlendEnabled { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public Property BlendEnabled As Boolean
+  overload: Beryl.Rendering.Resources.Shader.BlendEnabled*
+- uid: Beryl.Rendering.Resources.Shader.ColorBlendOperation
+  commentId: P:Beryl.Rendering.Resources.Shader.ColorBlendOperation
+  id: ColorBlendOperation
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: ColorBlendOperation
+  nameWithType: Shader.ColorBlendOperation
+  fullName: Beryl.Rendering.Resources.Shader.ColorBlendOperation
+  type: Property
+  source:
+    id: ColorBlendOperation
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 264
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: The blend operation used for the color channel.
+  example: []
+  syntax:
+    content: public BlendOperation ColorBlendOperation { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.BlendOperation
+    content.vb: Public Property ColorBlendOperation As BlendOperation
+  overload: Beryl.Rendering.Resources.Shader.ColorBlendOperation*
+- uid: Beryl.Rendering.Resources.Shader.AlphaBlendOperation
+  commentId: P:Beryl.Rendering.Resources.Shader.AlphaBlendOperation
+  id: AlphaBlendOperation
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: AlphaBlendOperation
+  nameWithType: Shader.AlphaBlendOperation
+  fullName: Beryl.Rendering.Resources.Shader.AlphaBlendOperation
+  type: Property
+  source:
+    id: AlphaBlendOperation
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 267
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: The blend operation used for the alpha channel.
+  example: []
+  syntax:
+    content: public BlendOperation AlphaBlendOperation { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.BlendOperation
+    content.vb: Public Property AlphaBlendOperation As BlendOperation
+  overload: Beryl.Rendering.Resources.Shader.AlphaBlendOperation*
+- uid: Beryl.Rendering.Resources.Shader.ColorSourceBlendFactor
+  commentId: P:Beryl.Rendering.Resources.Shader.ColorSourceBlendFactor
+  id: ColorSourceBlendFactor
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: ColorSourceBlendFactor
+  nameWithType: Shader.ColorSourceBlendFactor
+  fullName: Beryl.Rendering.Resources.Shader.ColorSourceBlendFactor
+  type: Property
+  source:
+    id: ColorSourceBlendFactor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 270
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: The source blend factor used for the color channel.
+  example: []
+  syntax:
+    content: public BlendFactor ColorSourceBlendFactor { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.BlendFactor
+    content.vb: Public Property ColorSourceBlendFactor As BlendFactor
+  overload: Beryl.Rendering.Resources.Shader.ColorSourceBlendFactor*
+- uid: Beryl.Rendering.Resources.Shader.ColorDestinationBlendFactor
+  commentId: P:Beryl.Rendering.Resources.Shader.ColorDestinationBlendFactor
+  id: ColorDestinationBlendFactor
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: ColorDestinationBlendFactor
+  nameWithType: Shader.ColorDestinationBlendFactor
+  fullName: Beryl.Rendering.Resources.Shader.ColorDestinationBlendFactor
+  type: Property
+  source:
+    id: ColorDestinationBlendFactor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 273
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: The destination blend factor used for the color channel.
+  example: []
+  syntax:
+    content: public BlendFactor ColorDestinationBlendFactor { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.BlendFactor
+    content.vb: Public Property ColorDestinationBlendFactor As BlendFactor
+  overload: Beryl.Rendering.Resources.Shader.ColorDestinationBlendFactor*
+- uid: Beryl.Rendering.Resources.Shader.AlphaSourceBlendFactor
+  commentId: P:Beryl.Rendering.Resources.Shader.AlphaSourceBlendFactor
+  id: AlphaSourceBlendFactor
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: AlphaSourceBlendFactor
+  nameWithType: Shader.AlphaSourceBlendFactor
+  fullName: Beryl.Rendering.Resources.Shader.AlphaSourceBlendFactor
+  type: Property
+  source:
+    id: AlphaSourceBlendFactor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 276
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: The source blend factor used for the alpha channel.
+  example: []
+  syntax:
+    content: public BlendFactor AlphaSourceBlendFactor { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.BlendFactor
+    content.vb: Public Property AlphaSourceBlendFactor As BlendFactor
+  overload: Beryl.Rendering.Resources.Shader.AlphaSourceBlendFactor*
+- uid: Beryl.Rendering.Resources.Shader.AlphaDestinationBlendFactor
+  commentId: P:Beryl.Rendering.Resources.Shader.AlphaDestinationBlendFactor
+  id: AlphaDestinationBlendFactor
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: AlphaDestinationBlendFactor
+  nameWithType: Shader.AlphaDestinationBlendFactor
+  fullName: Beryl.Rendering.Resources.Shader.AlphaDestinationBlendFactor
+  type: Property
+  source:
+    id: AlphaDestinationBlendFactor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 279
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: The destination blend factor used for the alpha channel.
+  example: []
+  syntax:
+    content: public BlendFactor AlphaDestinationBlendFactor { get; }
+    parameters: []
+    return:
+      type: Beryl.RHI.BlendFactor
+    content.vb: Public Property AlphaDestinationBlendFactor As BlendFactor
+  overload: Beryl.Rendering.Resources.Shader.AlphaDestinationBlendFactor*
 - uid: Beryl.Rendering.Resources.Shader.Resources
   commentId: P:Beryl.Rendering.Resources.Shader.Resources
   id: Resources
@@ -163,7 +451,7 @@ items:
   source:
     id: Resources
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
-    startLine: 139
+    startLine: 282
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -176,6 +464,33 @@ items:
       type: System.Collections.Immutable.ImmutableArray{Beryl.RHI.Resources.ShaderResource}
     content.vb: Public Property Resources As ImmutableArray(Of ShaderResource)
   overload: Beryl.Rendering.Resources.Shader.Resources*
+- uid: Beryl.Rendering.Resources.Shader.MaterialParameters
+  commentId: P:Beryl.Rendering.Resources.Shader.MaterialParameters
+  id: MaterialParameters
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: MaterialParameters
+  nameWithType: Shader.MaterialParameters
+  fullName: Beryl.Rendering.Resources.Shader.MaterialParameters
+  type: Property
+  source:
+    id: MaterialParameters
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 285
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Material parameters, including resources that occupy no uniform buffer space.
+  example: []
+  syntax:
+    content: public ImmutableArray<ShaderParameter> MaterialParameters { get; }
+    parameters: []
+    return:
+      type: System.Collections.Immutable.ImmutableArray{Beryl.RHI.Resources.ShaderParameter}
+    content.vb: Public Property MaterialParameters As ImmutableArray(Of ShaderParameter)
+  overload: Beryl.Rendering.Resources.Shader.MaterialParameters*
 - uid: Beryl.Rendering.Resources.Shader.ResourceGroups
   commentId: P:Beryl.Rendering.Resources.Shader.ResourceGroups
   id: ResourceGroups
@@ -190,7 +505,7 @@ items:
   source:
     id: ResourceGroups
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
-    startLine: 142
+    startLine: 288
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -217,7 +532,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
-    startLine: 153
+    startLine: 298
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -237,6 +552,108 @@ items:
   nameWithType.vb: Shader.New(String, String)
   fullName.vb: Beryl.Rendering.Resources.Shader.New(String, String)
   name.vb: New(String, String)
+- uid: Beryl.Rendering.Resources.Shader.SetBuffer``1(System.String,System.ReadOnlySpan{``0})
+  commentId: M:Beryl.Rendering.Resources.Shader.SetBuffer``1(System.String,System.ReadOnlySpan{``0})
+  id: SetBuffer``1(System.String,System.ReadOnlySpan{``0})
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: SetBuffer<T>(string, ReadOnlySpan<T>)
+  nameWithType: Shader.SetBuffer<T>(string, ReadOnlySpan<T>)
+  fullName: Beryl.Rendering.Resources.Shader.SetBuffer<T>(string, System.ReadOnlySpan<T>)
+  type: Method
+  source:
+    id: SetBuffer
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 305
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Sets the data of a buffer by name.
+  example: []
+  syntax:
+    content: 'public void SetBuffer<T>(string name, ReadOnlySpan<T> buffer) where T : unmanaged'
+    parameters:
+    - id: name
+      type: System.String
+    - id: buffer
+      type: System.ReadOnlySpan{{T}}
+    typeParameters:
+    - id: T
+    content.vb: Public Sub SetBuffer(Of T As Structure)(name As String, buffer As ReadOnlySpan(Of T))
+  overload: Beryl.Rendering.Resources.Shader.SetBuffer*
+  nameWithType.vb: Shader.SetBuffer(Of T)(String, ReadOnlySpan(Of T))
+  fullName.vb: Beryl.Rendering.Resources.Shader.SetBuffer(Of T)(String, System.ReadOnlySpan(Of T))
+  name.vb: SetBuffer(Of T)(String, ReadOnlySpan(Of T))
+- uid: Beryl.Rendering.Resources.Shader.ReadBuffer``1(System.String)
+  commentId: M:Beryl.Rendering.Resources.Shader.ReadBuffer``1(System.String)
+  id: ReadBuffer``1(System.String)
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: ReadBuffer<T>(string)
+  nameWithType: Shader.ReadBuffer<T>(string)
+  fullName: Beryl.Rendering.Resources.Shader.ReadBuffer<T>(string)
+  type: Method
+  source:
+    id: ReadBuffer
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 326
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Reads a buffer back from the GPU.
+  example: []
+  syntax:
+    content: 'public BufferReadback<T> ReadBuffer<T>(string name) where T : unmanaged'
+    parameters:
+    - id: name
+      type: System.String
+    typeParameters:
+    - id: T
+    return:
+      type: Beryl.Rendering.Resources.BufferReadback{{T}}
+    content.vb: Public Function ReadBuffer(Of T As Structure)(name As String) As BufferReadback(Of T)
+  overload: Beryl.Rendering.Resources.Shader.ReadBuffer*
+  nameWithType.vb: Shader.ReadBuffer(Of T)(String)
+  fullName.vb: Beryl.Rendering.Resources.Shader.ReadBuffer(Of T)(String)
+  name.vb: ReadBuffer(Of T)(String)
+- uid: Beryl.Rendering.Resources.Shader.EnqueueDispatch(System.UInt32,System.UInt32,System.UInt32)
+  commentId: M:Beryl.Rendering.Resources.Shader.EnqueueDispatch(System.UInt32,System.UInt32,System.UInt32)
+  id: EnqueueDispatch(System.UInt32,System.UInt32,System.UInt32)
+  parent: Beryl.Rendering.Resources.Shader
+  langs:
+  - csharp
+  - vb
+  name: EnqueueDispatch(uint, uint, uint)
+  nameWithType: Shader.EnqueueDispatch(uint, uint, uint)
+  fullName: Beryl.Rendering.Resources.Shader.EnqueueDispatch(uint, uint, uint)
+  type: Method
+  source:
+    id: EnqueueDispatch
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Shader.cs
+    startLine: 347
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: Queues this shader's compute stage for dispatching.
+  example: []
+  syntax:
+    content: public void EnqueueDispatch(uint x, uint y, uint z)
+    parameters:
+    - id: x
+      type: System.UInt32
+    - id: y
+      type: System.UInt32
+    - id: z
+      type: System.UInt32
+    content.vb: Public Sub EnqueueDispatch(x As UInteger, y As UInteger, z As UInteger)
+  overload: Beryl.Rendering.Resources.Shader.EnqueueDispatch*
+  nameWithType.vb: Shader.EnqueueDispatch(UInteger, UInteger, UInteger)
+  fullName.vb: Beryl.Rendering.Resources.Shader.EnqueueDispatch(UInteger, UInteger, UInteger)
+  name.vb: EnqueueDispatch(UInteger, UInteger, UInteger)
 references:
 - uid: Beryl.Rendering.Resources
   commentId: N:Beryl.Rendering.Resources
@@ -279,6 +696,20 @@ references:
   nameWithType.vb: Object
   fullName.vb: Object
   name.vb: Object
+- uid: Beryl.Common.Resources.Resource
+  commentId: T:Beryl.Common.Resources.Resource
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.Resource.html
+  name: Resource
+  nameWithType: Resource
+  fullName: Beryl.Common.Resources.Resource
+- uid: Beryl.Common.Resources.Resource.ID
+  commentId: P:Beryl.Common.Resources.Resource.ID
+  parent: Beryl.Common.Resources.Resource
+  href: Beryl.Common.Resources.Resource.html#Beryl_Common_Resources_Resource_ID
+  name: ID
+  nameWithType: Resource.ID
+  fullName: Beryl.Common.Resources.Resource.ID
 - uid: System.Object.Equals(System.Object)
   commentId: M:System.Object.Equals(System.Object)
   parent: System.Object
@@ -505,35 +936,36 @@ references:
   name: System
   nameWithType: System
   fullName: System
-- uid: Beryl.Rendering.Resources.Shader.Pass*
-  commentId: Overload:Beryl.Rendering.Resources.Shader.Pass
-  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_Pass
-  name: Pass
-  nameWithType: Shader.Pass
-  fullName: Beryl.Rendering.Resources.Shader.Pass
-- uid: System.String
-  commentId: T:System.String
-  parent: System
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.string
-  name: string
-  nameWithType: string
-  fullName: string
-  nameWithType.vb: String
-  fullName.vb: String
-  name.vb: String
-- uid: Beryl.Rendering.Resources.Shader.Name*
-  commentId: Overload:Beryl.Rendering.Resources.Shader.Name
-  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_Name
-  name: Name
-  nameWithType: Shader.Name
-  fullName: Beryl.Rendering.Resources.Shader.Name
-- uid: Beryl.Rendering.Resources.Shader.Source*
-  commentId: Overload:Beryl.Rendering.Resources.Shader.Source
-  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_Source
-  name: Source
-  nameWithType: Shader.Source
-  fullName: Beryl.Rendering.Resources.Shader.Source
+- uid: Beryl.Common.Resources
+  commentId: N:Beryl.Common.Resources
+  href: Beryl.html
+  name: Beryl.Common.Resources
+  nameWithType: Beryl.Common.Resources
+  fullName: Beryl.Common.Resources
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
 - uid: Beryl.Rendering.IShaderDefaultsProvider
   commentId: T:Beryl.Rendering.IShaderDefaultsProvider
   parent: Beryl.Rendering
@@ -575,6 +1007,156 @@ references:
   - uid: Beryl.Rendering
     name: Rendering
     href: Beryl.Rendering.html
+- uid: Beryl.Rendering.Resources.Shader.Pass*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.Pass
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_Pass
+  name: Pass
+  nameWithType: Shader.Pass
+  fullName: Beryl.Rendering.Resources.Shader.Pass
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Beryl.Rendering.Resources.Shader.Name*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.Name
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_Name
+  name: Name
+  nameWithType: Shader.Name
+  fullName: Beryl.Rendering.Resources.Shader.Name
+- uid: Beryl.Rendering.Resources.Shader.Source*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.Source
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_Source
+  name: Source
+  nameWithType: Shader.Source
+  fullName: Beryl.Rendering.Resources.Shader.Source
+- uid: Beryl.RHI.CullingMode
+  commentId: T:Beryl.RHI.CullingMode
+  parent: Beryl.RHI
+  href: Beryl.RHI.CullingMode.html
+  name: CullingMode
+  nameWithType: CullingMode
+  fullName: Beryl.RHI.CullingMode
+- uid: Beryl.Rendering.Resources.Shader.CullingMode*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.CullingMode
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_CullingMode
+  name: CullingMode
+  nameWithType: Shader.CullingMode
+  fullName: Beryl.Rendering.Resources.Shader.CullingMode
+- uid: Beryl.RHI
+  commentId: N:Beryl.RHI
+  href: Beryl.html
+  name: Beryl.RHI
+  nameWithType: Beryl.RHI
+  fullName: Beryl.RHI
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+- uid: Beryl.RHI.ComparisonMode
+  commentId: T:Beryl.RHI.ComparisonMode
+  parent: Beryl.RHI
+  href: Beryl.RHI.ComparisonMode.html
+  name: ComparisonMode
+  nameWithType: ComparisonMode
+  fullName: Beryl.RHI.ComparisonMode
+- uid: Beryl.Rendering.Resources.Shader.DepthComparison*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.DepthComparison
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_DepthComparison
+  name: DepthComparison
+  nameWithType: Shader.DepthComparison
+  fullName: Beryl.Rendering.Resources.Shader.DepthComparison
+- uid: Beryl.Rendering.Resources.Shader.DepthWrite*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.DepthWrite
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_DepthWrite
+  name: DepthWrite
+  nameWithType: Shader.DepthWrite
+  fullName: Beryl.Rendering.Resources.Shader.DepthWrite
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Beryl.Rendering.Resources.Shader.BlendEnabled*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.BlendEnabled
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_BlendEnabled
+  name: BlendEnabled
+  nameWithType: Shader.BlendEnabled
+  fullName: Beryl.Rendering.Resources.Shader.BlendEnabled
+- uid: Beryl.Rendering.Resources.Shader.ColorBlendOperation*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.ColorBlendOperation
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_ColorBlendOperation
+  name: ColorBlendOperation
+  nameWithType: Shader.ColorBlendOperation
+  fullName: Beryl.Rendering.Resources.Shader.ColorBlendOperation
+- uid: Beryl.RHI.BlendOperation
+  commentId: T:Beryl.RHI.BlendOperation
+  parent: Beryl.RHI
+  href: Beryl.RHI.BlendOperation.html
+  name: BlendOperation
+  nameWithType: BlendOperation
+  fullName: Beryl.RHI.BlendOperation
+- uid: Beryl.Rendering.Resources.Shader.AlphaBlendOperation*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.AlphaBlendOperation
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_AlphaBlendOperation
+  name: AlphaBlendOperation
+  nameWithType: Shader.AlphaBlendOperation
+  fullName: Beryl.Rendering.Resources.Shader.AlphaBlendOperation
+- uid: Beryl.Rendering.Resources.Shader.ColorSourceBlendFactor*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.ColorSourceBlendFactor
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_ColorSourceBlendFactor
+  name: ColorSourceBlendFactor
+  nameWithType: Shader.ColorSourceBlendFactor
+  fullName: Beryl.Rendering.Resources.Shader.ColorSourceBlendFactor
+- uid: Beryl.RHI.BlendFactor
+  commentId: T:Beryl.RHI.BlendFactor
+  parent: Beryl.RHI
+  href: Beryl.RHI.BlendFactor.html
+  name: BlendFactor
+  nameWithType: BlendFactor
+  fullName: Beryl.RHI.BlendFactor
+- uid: Beryl.Rendering.Resources.Shader.ColorDestinationBlendFactor*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.ColorDestinationBlendFactor
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_ColorDestinationBlendFactor
+  name: ColorDestinationBlendFactor
+  nameWithType: Shader.ColorDestinationBlendFactor
+  fullName: Beryl.Rendering.Resources.Shader.ColorDestinationBlendFactor
+- uid: Beryl.Rendering.Resources.Shader.AlphaSourceBlendFactor*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.AlphaSourceBlendFactor
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_AlphaSourceBlendFactor
+  name: AlphaSourceBlendFactor
+  nameWithType: Shader.AlphaSourceBlendFactor
+  fullName: Beryl.Rendering.Resources.Shader.AlphaSourceBlendFactor
+- uid: Beryl.Rendering.Resources.Shader.AlphaDestinationBlendFactor*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.AlphaDestinationBlendFactor
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_AlphaDestinationBlendFactor
+  name: AlphaDestinationBlendFactor
+  nameWithType: Shader.AlphaDestinationBlendFactor
+  fullName: Beryl.Rendering.Resources.Shader.AlphaDestinationBlendFactor
 - uid: Beryl.Rendering.Resources.Shader.Resources*
   commentId: Overload:Beryl.Rendering.Resources.Shader.Resources
   href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_Resources
@@ -679,6 +1261,45 @@ references:
     name: Immutable
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.collections.immutable
+- uid: Beryl.Rendering.Resources.Shader.MaterialParameters*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.MaterialParameters
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_MaterialParameters
+  name: MaterialParameters
+  nameWithType: Shader.MaterialParameters
+  fullName: Beryl.Rendering.Resources.Shader.MaterialParameters
+- uid: System.Collections.Immutable.ImmutableArray{Beryl.RHI.Resources.ShaderParameter}
+  commentId: T:System.Collections.Immutable.ImmutableArray{Beryl.RHI.Resources.ShaderParameter}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<ShaderParameter>
+  nameWithType: ImmutableArray<ShaderParameter>
+  fullName: System.Collections.Immutable.ImmutableArray<Beryl.RHI.Resources.ShaderParameter>
+  nameWithType.vb: ImmutableArray(Of ShaderParameter)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of Beryl.RHI.Resources.ShaderParameter)
+  name.vb: ImmutableArray(Of ShaderParameter)
+  spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
+  - uid: Beryl.RHI.Resources.ShaderParameter
+    name: ShaderParameter
+    href: Beryl.RHI.Resources.ShaderParameter.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Beryl.RHI.Resources.ShaderParameter
+    name: ShaderParameter
+    href: Beryl.RHI.Resources.ShaderParameter.html
+  - name: )
 - uid: Beryl.Rendering.Resources.Shader.ResourceGroups*
   commentId: Overload:Beryl.Rendering.Resources.Shader.ResourceGroups
   href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_ResourceGroups
@@ -734,3 +1355,141 @@ references:
   nameWithType.vb: Shader.New
   fullName.vb: Beryl.Rendering.Resources.Shader.New
   name.vb: New
+- uid: Beryl.Rendering.Resources.Shader.SetBuffer*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.SetBuffer
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_SetBuffer__1_System_String_System_ReadOnlySpan___0__
+  name: SetBuffer
+  nameWithType: Shader.SetBuffer
+  fullName: Beryl.Rendering.Resources.Shader.SetBuffer
+- uid: System.ReadOnlySpan{{T}}
+  commentId: T:System.ReadOnlySpan{``0}
+  parent: System
+  definition: System.ReadOnlySpan`1
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<T>
+  nameWithType: ReadOnlySpan<T>
+  fullName: System.ReadOnlySpan<T>
+  nameWithType.vb: ReadOnlySpan(Of T)
+  fullName.vb: System.ReadOnlySpan(Of T)
+  name.vb: ReadOnlySpan(Of T)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.ReadOnlySpan`1
+  commentId: T:System.ReadOnlySpan`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  name: ReadOnlySpan<T>
+  nameWithType: ReadOnlySpan<T>
+  fullName: System.ReadOnlySpan<T>
+  nameWithType.vb: ReadOnlySpan(Of T)
+  fullName.vb: System.ReadOnlySpan(Of T)
+  name.vb: ReadOnlySpan(Of T)
+  spec.csharp:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.ReadOnlySpan`1
+    name: ReadOnlySpan
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.readonlyspan-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Beryl.Rendering.Resources.Shader.ReadBuffer*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.ReadBuffer
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_ReadBuffer__1_System_String_
+  name: ReadBuffer
+  nameWithType: Shader.ReadBuffer
+  fullName: Beryl.Rendering.Resources.Shader.ReadBuffer
+- uid: Beryl.Rendering.Resources.BufferReadback{{T}}
+  commentId: T:Beryl.Rendering.Resources.BufferReadback{``0}
+  parent: Beryl.Rendering.Resources
+  definition: Beryl.Rendering.Resources.BufferReadback`1
+  href: Beryl.Rendering.Resources.BufferReadback-1.html
+  name: BufferReadback<T>
+  nameWithType: BufferReadback<T>
+  fullName: Beryl.Rendering.Resources.BufferReadback<T>
+  nameWithType.vb: BufferReadback(Of T)
+  fullName.vb: Beryl.Rendering.Resources.BufferReadback(Of T)
+  name.vb: BufferReadback(Of T)
+  spec.csharp:
+  - uid: Beryl.Rendering.Resources.BufferReadback`1
+    name: BufferReadback
+    href: Beryl.Rendering.Resources.BufferReadback-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Beryl.Rendering.Resources.BufferReadback`1
+    name: BufferReadback
+    href: Beryl.Rendering.Resources.BufferReadback-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Beryl.Rendering.Resources.BufferReadback`1
+  commentId: T:Beryl.Rendering.Resources.BufferReadback`1
+  href: Beryl.Rendering.Resources.BufferReadback-1.html
+  name: BufferReadback<T>
+  nameWithType: BufferReadback<T>
+  fullName: Beryl.Rendering.Resources.BufferReadback<T>
+  nameWithType.vb: BufferReadback(Of T)
+  fullName.vb: Beryl.Rendering.Resources.BufferReadback(Of T)
+  name.vb: BufferReadback(Of T)
+  spec.csharp:
+  - uid: Beryl.Rendering.Resources.BufferReadback`1
+    name: BufferReadback
+    href: Beryl.Rendering.Resources.BufferReadback-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Beryl.Rendering.Resources.BufferReadback`1
+    name: BufferReadback
+    href: Beryl.Rendering.Resources.BufferReadback-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Beryl.Rendering.Resources.Shader.EnqueueDispatch*
+  commentId: Overload:Beryl.Rendering.Resources.Shader.EnqueueDispatch
+  href: Beryl.Rendering.Resources.Shader.html#Beryl_Rendering_Resources_Shader_EnqueueDispatch_System_UInt32_System_UInt32_System_UInt32_
+  name: EnqueueDispatch
+  nameWithType: Shader.EnqueueDispatch
+  fullName: Beryl.Rendering.Resources.Shader.EnqueueDispatch
+- uid: System.UInt32
+  commentId: T:System.UInt32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.uint32
+  name: uint
+  nameWithType: uint
+  fullName: uint
+  nameWithType.vb: UInteger
+  fullName.vb: UInteger
+  name.vb: UInteger

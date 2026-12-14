@@ -16,7 +16,7 @@ items:
   source:
     id: CommandBufferPool
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\CommandBufferPool.cs
-    startLine: 8
+    startLine: 9
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -55,7 +55,7 @@ items:
   source:
     id: CreateObject
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\CommandBufferPool.cs
-    startLine: 11
+    startLine: 12
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering

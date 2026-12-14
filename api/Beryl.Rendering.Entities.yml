@@ -7,6 +7,9 @@ items:
   children:
   - Beryl.Rendering.Entities.DebugEntity
   - Beryl.Rendering.Entities.FlyController
+  - Beryl.Rendering.Entities.Prop
+  - Beryl.Rendering.Entities.PropPhysicsMode
+  - Beryl.Rendering.Entities.Skybox
   langs:
   - csharp
   - vb
@@ -29,3 +32,52 @@ references:
   name: FlyController
   nameWithType: FlyController
   fullName: Beryl.Rendering.Entities.FlyController
+- uid: Beryl.Rendering.Entities.Prop
+  commentId: T:Beryl.Rendering.Entities.Prop
+  href: Beryl.Rendering.Entities.Prop.html
+  name: Prop
+  nameWithType: Prop
+  fullName: Beryl.Rendering.Entities.Prop
+- uid: Beryl.Rendering.Entities.PropPhysicsMode
+  commentId: T:Beryl.Rendering.Entities.PropPhysicsMode
+  parent: Beryl.Rendering.Entities
+  href: Beryl.Rendering.Entities.PropPhysicsMode.html
+  name: PropPhysicsMode
+  nameWithType: PropPhysicsMode
+  fullName: Beryl.Rendering.Entities.PropPhysicsMode
+- uid: Beryl.Rendering.Entities.Skybox
+  commentId: T:Beryl.Rendering.Entities.Skybox
+  href: Beryl.Rendering.Entities.Skybox.html
+  name: Skybox
+  nameWithType: Skybox
+  fullName: Beryl.Rendering.Entities.Skybox
+- uid: Beryl.Rendering.Entities
+  commentId: N:Beryl.Rendering.Entities
+  href: Beryl.html
+  name: Beryl.Rendering.Entities
+  nameWithType: Beryl.Rendering.Entities
+  fullName: Beryl.Rendering.Entities
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Rendering
+    name: Rendering
+    href: Beryl.Rendering.html
+  - name: .
+  - uid: Beryl.Rendering.Entities
+    name: Entities
+    href: Beryl.Rendering.Entities.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Rendering
+    name: Rendering
+    href: Beryl.Rendering.html
+  - name: .
+  - uid: Beryl.Rendering.Entities
+    name: Entities
+    href: Beryl.Rendering.Entities.html

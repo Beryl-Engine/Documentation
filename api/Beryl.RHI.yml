@@ -5,6 +5,9 @@ items:
   id: RHI
   parent: Beryl
   children:
+  - Beryl.RHI.BlendFactor
+  - Beryl.RHI.BlendOperation
+  - Beryl.RHI.ComparisonMode
   - Beryl.RHI.CullingMode
   - Beryl.RHI.DeviceFeatures
   - Beryl.RHI.GraphicsDeviceFactory
@@ -54,6 +57,27 @@ references:
   - uid: Beryl.RHI.Resources
     name: Resources
     href: Beryl.RHI.Resources.html
+- uid: Beryl.RHI.BlendFactor
+  commentId: T:Beryl.RHI.BlendFactor
+  parent: Beryl.RHI
+  href: Beryl.RHI.BlendFactor.html
+  name: BlendFactor
+  nameWithType: BlendFactor
+  fullName: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendOperation
+  commentId: T:Beryl.RHI.BlendOperation
+  parent: Beryl.RHI
+  href: Beryl.RHI.BlendOperation.html
+  name: BlendOperation
+  nameWithType: BlendOperation
+  fullName: Beryl.RHI.BlendOperation
+- uid: Beryl.RHI.ComparisonMode
+  commentId: T:Beryl.RHI.ComparisonMode
+  parent: Beryl.RHI
+  href: Beryl.RHI.ComparisonMode.html
+  name: ComparisonMode
+  nameWithType: ComparisonMode
+  fullName: Beryl.RHI.ComparisonMode
 - uid: Beryl.RHI.CullingMode
   commentId: T:Beryl.RHI.CullingMode
   parent: Beryl.RHI

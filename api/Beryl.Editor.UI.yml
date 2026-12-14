@@ -1,0 +1,31 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.Editor.UI
+  commentId: N:Beryl.Editor.UI
+  id: Editor.UI
+  parent: Beryl
+  children:
+  - Beryl.Editor.UI.DockableWindow
+  - Beryl.Editor.UI.Icons
+  langs:
+  - csharp
+  - vb
+  name: Beryl.Editor.UI
+  nameWithType: Beryl.Editor.UI
+  fullName: Beryl.Editor.UI
+  type: Namespace
+  assemblies:
+  - Beryl.Editor
+references:
+- uid: Beryl.Editor.UI.DockableWindow
+  commentId: T:Beryl.Editor.UI.DockableWindow
+  href: Beryl.Editor.UI.DockableWindow.html
+  name: DockableWindow
+  nameWithType: DockableWindow
+  fullName: Beryl.Editor.UI.DockableWindow
+- uid: Beryl.Editor.UI.Icons
+  commentId: T:Beryl.Editor.UI.Icons
+  href: Beryl.Editor.UI.Icons.html
+  name: Icons
+  nameWithType: Icons
+  fullName: Beryl.Editor.UI.Icons

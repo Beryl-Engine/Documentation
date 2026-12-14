@@ -1,0 +1,630 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.FontGlyph
+  commentId: T:Beryl.GUI.FontGlyph
+  id: FontGlyph
+  parent: Beryl.GUI
+  children:
+  - Beryl.GUI.FontGlyph.#ctor(System.Int32,System.Int32,System.Int32,System.Int32,System.Single,System.Single,System.Single)
+  - Beryl.GUI.FontGlyph.Advance
+  - Beryl.GUI.FontGlyph.BearingX
+  - Beryl.GUI.FontGlyph.BearingY
+  - Beryl.GUI.FontGlyph.Height
+  - Beryl.GUI.FontGlyph.Width
+  - Beryl.GUI.FontGlyph.X
+  - Beryl.GUI.FontGlyph.Y
+  langs:
+  - csharp
+  - vb
+  name: FontGlyph
+  nameWithType: FontGlyph
+  fullName: Beryl.GUI.FontGlyph
+  type: Struct
+  source:
+    id: FontGlyph
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: 'public record struct FontGlyph : IEquatable<FontGlyph>'
+    content.vb: Public Structure FontGlyph Implements IEquatable(Of FontGlyph)
+  implements:
+  - System.IEquatable{Beryl.GUI.FontGlyph}
+  inheritedMembers:
+  - System.ValueType.Equals(System.Object)
+  - System.ValueType.GetHashCode
+  - System.ValueType.ToString
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+- uid: Beryl.GUI.FontGlyph.#ctor(System.Int32,System.Int32,System.Int32,System.Int32,System.Single,System.Single,System.Single)
+  commentId: M:Beryl.GUI.FontGlyph.#ctor(System.Int32,System.Int32,System.Int32,System.Int32,System.Single,System.Single,System.Single)
+  id: '#ctor(System.Int32,System.Int32,System.Int32,System.Int32,System.Single,System.Single,System.Single)'
+  parent: Beryl.GUI.FontGlyph
+  langs:
+  - csharp
+  - vb
+  name: FontGlyph(int, int, int, int, float, float, float)
+  nameWithType: FontGlyph.FontGlyph(int, int, int, int, float, float, float)
+  fullName: Beryl.GUI.FontGlyph.FontGlyph(int, int, int, int, float, float, float)
+  type: Constructor
+  source:
+    id: .ctor
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: public FontGlyph(int X, int Y, int Width, int Height, float BearingX, float BearingY, float Advance)
+    parameters:
+    - id: X
+      type: System.Int32
+    - id: Y
+      type: System.Int32
+    - id: Width
+      type: System.Int32
+    - id: Height
+      type: System.Int32
+    - id: BearingX
+      type: System.Single
+    - id: BearingY
+      type: System.Single
+    - id: Advance
+      type: System.Single
+    content.vb: Public Sub New(X As Integer, Y As Integer, Width As Integer, Height As Integer, BearingX As Single, BearingY As Single, Advance As Single)
+  overload: Beryl.GUI.FontGlyph.#ctor*
+  nameWithType.vb: FontGlyph.New(Integer, Integer, Integer, Integer, Single, Single, Single)
+  fullName.vb: Beryl.GUI.FontGlyph.New(Integer, Integer, Integer, Integer, Single, Single, Single)
+  name.vb: New(Integer, Integer, Integer, Integer, Single, Single, Single)
+- uid: Beryl.GUI.FontGlyph.X
+  commentId: P:Beryl.GUI.FontGlyph.X
+  id: X
+  parent: Beryl.GUI.FontGlyph
+  langs:
+  - csharp
+  - vb
+  name: X
+  nameWithType: FontGlyph.X
+  fullName: Beryl.GUI.FontGlyph.X
+  type: Property
+  source:
+    id: X
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: public int X { readonly get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property X As Integer
+  overload: Beryl.GUI.FontGlyph.X*
+- uid: Beryl.GUI.FontGlyph.Y
+  commentId: P:Beryl.GUI.FontGlyph.Y
+  id: Y
+  parent: Beryl.GUI.FontGlyph
+  langs:
+  - csharp
+  - vb
+  name: Y
+  nameWithType: FontGlyph.Y
+  fullName: Beryl.GUI.FontGlyph.Y
+  type: Property
+  source:
+    id: Y
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: public int Y { readonly get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Y As Integer
+  overload: Beryl.GUI.FontGlyph.Y*
+- uid: Beryl.GUI.FontGlyph.Width
+  commentId: P:Beryl.GUI.FontGlyph.Width
+  id: Width
+  parent: Beryl.GUI.FontGlyph
+  langs:
+  - csharp
+  - vb
+  name: Width
+  nameWithType: FontGlyph.Width
+  fullName: Beryl.GUI.FontGlyph.Width
+  type: Property
+  source:
+    id: Width
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: public int Width { readonly get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Width As Integer
+  overload: Beryl.GUI.FontGlyph.Width*
+- uid: Beryl.GUI.FontGlyph.Height
+  commentId: P:Beryl.GUI.FontGlyph.Height
+  id: Height
+  parent: Beryl.GUI.FontGlyph
+  langs:
+  - csharp
+  - vb
+  name: Height
+  nameWithType: FontGlyph.Height
+  fullName: Beryl.GUI.FontGlyph.Height
+  type: Property
+  source:
+    id: Height
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: public int Height { readonly get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Height As Integer
+  overload: Beryl.GUI.FontGlyph.Height*
+- uid: Beryl.GUI.FontGlyph.BearingX
+  commentId: P:Beryl.GUI.FontGlyph.BearingX
+  id: BearingX
+  parent: Beryl.GUI.FontGlyph
+  langs:
+  - csharp
+  - vb
+  name: BearingX
+  nameWithType: FontGlyph.BearingX
+  fullName: Beryl.GUI.FontGlyph.BearingX
+  type: Property
+  source:
+    id: BearingX
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: public float BearingX { readonly get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property BearingX As Single
+  overload: Beryl.GUI.FontGlyph.BearingX*
+- uid: Beryl.GUI.FontGlyph.BearingY
+  commentId: P:Beryl.GUI.FontGlyph.BearingY
+  id: BearingY
+  parent: Beryl.GUI.FontGlyph
+  langs:
+  - csharp
+  - vb
+  name: BearingY
+  nameWithType: FontGlyph.BearingY
+  fullName: Beryl.GUI.FontGlyph.BearingY
+  type: Property
+  source:
+    id: BearingY
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: public float BearingY { readonly get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property BearingY As Single
+  overload: Beryl.GUI.FontGlyph.BearingY*
+- uid: Beryl.GUI.FontGlyph.Advance
+  commentId: P:Beryl.GUI.FontGlyph.Advance
+  id: Advance
+  parent: Beryl.GUI.FontGlyph
+  langs:
+  - csharp
+  - vb
+  name: Advance
+  nameWithType: FontGlyph.Advance
+  fullName: Beryl.GUI.FontGlyph.Advance
+  type: Property
+  source:
+    id: Advance
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Font.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI
+  syntax:
+    content: public float Advance { readonly get; set; }
+    parameters: []
+    return:
+      type: System.Single
+    content.vb: Public Property Advance As Single
+  overload: Beryl.GUI.FontGlyph.Advance*
+references:
+- uid: Beryl.GUI
+  commentId: N:Beryl.GUI
+  href: Beryl.html
+  name: Beryl.GUI
+  nameWithType: Beryl.GUI
+  fullName: Beryl.GUI
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+- uid: System.IEquatable{Beryl.GUI.FontGlyph}
+  commentId: T:System.IEquatable{Beryl.GUI.FontGlyph}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<FontGlyph>
+  nameWithType: IEquatable<FontGlyph>
+  fullName: System.IEquatable<Beryl.GUI.FontGlyph>
+  nameWithType.vb: IEquatable(Of FontGlyph)
+  fullName.vb: System.IEquatable(Of Beryl.GUI.FontGlyph)
+  name.vb: IEquatable(Of FontGlyph)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: Beryl.GUI.FontGlyph
+    name: FontGlyph
+    href: Beryl.GUI.FontGlyph.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Beryl.GUI.FontGlyph
+    name: FontGlyph
+    href: Beryl.GUI.FontGlyph.html
+  - name: )
+- uid: System.ValueType.Equals(System.Object)
+  commentId: M:System.ValueType.Equals(System.Object)
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  name: Equals(object)
+  nameWithType: ValueType.Equals(object)
+  fullName: System.ValueType.Equals(object)
+  nameWithType.vb: ValueType.Equals(Object)
+  fullName.vb: System.ValueType.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.equals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.ValueType.GetHashCode
+  commentId: M:System.ValueType.GetHashCode
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  name: GetHashCode()
+  nameWithType: ValueType.GetHashCode()
+  fullName: System.ValueType.GetHashCode()
+  spec.csharp:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode
+  - name: (
+  - name: )
+- uid: System.ValueType.ToString
+  commentId: M:System.ValueType.ToString
+  parent: System.ValueType
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  name: ToString()
+  nameWithType: ValueType.ToString()
+  fullName: System.ValueType.ToString()
+  spec.csharp:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.ValueType.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetype.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.ValueType
+  commentId: T:System.ValueType
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.valuetype
+  name: ValueType
+  nameWithType: ValueType
+  fullName: System.ValueType
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Beryl.GUI.FontGlyph.#ctor*
+  commentId: Overload:Beryl.GUI.FontGlyph.#ctor
+  href: Beryl.GUI.FontGlyph.html#Beryl_GUI_FontGlyph__ctor_System_Int32_System_Int32_System_Int32_System_Int32_System_Single_System_Single_System_Single_
+  name: FontGlyph
+  nameWithType: FontGlyph.FontGlyph
+  fullName: Beryl.GUI.FontGlyph.FontGlyph
+  nameWithType.vb: FontGlyph.New
+  fullName.vb: Beryl.GUI.FontGlyph.New
+  name.vb: New
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: Beryl.GUI.FontGlyph.X*
+  commentId: Overload:Beryl.GUI.FontGlyph.X
+  href: Beryl.GUI.FontGlyph.html#Beryl_GUI_FontGlyph_X
+  name: X
+  nameWithType: FontGlyph.X
+  fullName: Beryl.GUI.FontGlyph.X
+- uid: Beryl.GUI.FontGlyph.Y*
+  commentId: Overload:Beryl.GUI.FontGlyph.Y
+  href: Beryl.GUI.FontGlyph.html#Beryl_GUI_FontGlyph_Y
+  name: Y
+  nameWithType: FontGlyph.Y
+  fullName: Beryl.GUI.FontGlyph.Y
+- uid: Beryl.GUI.FontGlyph.Width*
+  commentId: Overload:Beryl.GUI.FontGlyph.Width
+  href: Beryl.GUI.FontGlyph.html#Beryl_GUI_FontGlyph_Width
+  name: Width
+  nameWithType: FontGlyph.Width
+  fullName: Beryl.GUI.FontGlyph.Width
+- uid: Beryl.GUI.FontGlyph.Height*
+  commentId: Overload:Beryl.GUI.FontGlyph.Height
+  href: Beryl.GUI.FontGlyph.html#Beryl_GUI_FontGlyph_Height
+  name: Height
+  nameWithType: FontGlyph.Height
+  fullName: Beryl.GUI.FontGlyph.Height
+- uid: Beryl.GUI.FontGlyph.BearingX*
+  commentId: Overload:Beryl.GUI.FontGlyph.BearingX
+  href: Beryl.GUI.FontGlyph.html#Beryl_GUI_FontGlyph_BearingX
+  name: BearingX
+  nameWithType: FontGlyph.BearingX
+  fullName: Beryl.GUI.FontGlyph.BearingX
+- uid: Beryl.GUI.FontGlyph.BearingY*
+  commentId: Overload:Beryl.GUI.FontGlyph.BearingY
+  href: Beryl.GUI.FontGlyph.html#Beryl_GUI_FontGlyph_BearingY
+  name: BearingY
+  nameWithType: FontGlyph.BearingY
+  fullName: Beryl.GUI.FontGlyph.BearingY
+- uid: Beryl.GUI.FontGlyph.Advance*
+  commentId: Overload:Beryl.GUI.FontGlyph.Advance
+  href: Beryl.GUI.FontGlyph.html#Beryl_GUI_FontGlyph_Advance
+  name: Advance
+  nameWithType: FontGlyph.Advance
+  fullName: Beryl.GUI.FontGlyph.Advance

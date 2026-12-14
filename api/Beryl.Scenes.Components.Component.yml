@@ -34,11 +34,9 @@ items:
   derivedClasses:
   - Beryl.Audio.Components.AudioListener
   - Beryl.Audio.Components.AudioSource
-  - Beryl.Physics.Components.Colliders.Collider
   - Beryl.Physics.Components.RigidBody
   - Beryl.Rendering.Components.Camera
   - Beryl.Rendering.Components.MeshRenderer
-  - Beryl.Scenes.Components.Transform
   inheritedMembers:
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
@@ -167,7 +165,7 @@ items:
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Components
-  summary: Called when the component is destroyed.
+  summary: Called when <xref href="Beryl.Scenes.Components.Component.Entity" data-throw-if-not-resolved="false"></xref> requests this component is destroyed.
   example: []
   syntax:
     content: public virtual void Destroy()
@@ -513,9 +511,23 @@ references:
   name: Update
   nameWithType: Component.Update
   fullName: Beryl.Scenes.Components.Component.Update
+- uid: Beryl.Scenes.Components.Component.Entity
+  commentId: P:Beryl.Scenes.Components.Component.Entity
+  parent: Beryl.Scenes.Components.Component
+  href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Entity
+  name: Entity
+  nameWithType: Component.Entity
+  fullName: Beryl.Scenes.Components.Component.Entity
 - uid: Beryl.Scenes.Components.Component.Destroy*
   commentId: Overload:Beryl.Scenes.Components.Component.Destroy
   href: Beryl.Scenes.Components.Component.html#Beryl_Scenes_Components_Component_Destroy
   name: Destroy
   nameWithType: Component.Destroy
   fullName: Beryl.Scenes.Components.Component.Destroy
+- uid: Beryl.Scenes.Components.Component
+  commentId: T:Beryl.Scenes.Components.Component
+  parent: Beryl.Scenes.Components
+  href: Beryl.Scenes.Components.Component.html
+  name: Component
+  nameWithType: Component
+  fullName: Beryl.Scenes.Components.Component

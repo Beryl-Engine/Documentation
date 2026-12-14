@@ -96,7 +96,7 @@ items:
   source:
     id: IsStatic
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 45
+    startLine: 43
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -125,7 +125,7 @@ items:
   source:
     id: Mass
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 52
+    startLine: 50
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -154,7 +154,7 @@ items:
   source:
     id: Friction
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 63
+    startLine: 61
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -183,7 +183,7 @@ items:
   source:
     id: AffectedByGravity
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 70
+    startLine: 68
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -212,7 +212,7 @@ items:
   source:
     id: Restitution
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 77
+    startLine: 75
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -241,7 +241,7 @@ items:
   source:
     id: AngularVelocity
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 84
+    startLine: 82
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -270,7 +270,7 @@ items:
   source:
     id: Damping
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 91
+    startLine: 89
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -299,7 +299,7 @@ items:
   source:
     id: Velocity
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 98
+    startLine: 96
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -328,7 +328,7 @@ items:
   source:
     id: Position
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 105
+    startLine: 103
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -357,7 +357,7 @@ items:
   source:
     id: Orientation
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 112
+    startLine: 110
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -386,7 +386,7 @@ items:
   source:
     id: AddBoxCollider
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 119
+    startLine: 117
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -424,7 +424,7 @@ items:
   source:
     id: AddSphereCollider
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 131
+    startLine: 129
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -458,7 +458,7 @@ items:
   source:
     id: RemoveCollider
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 143
+    startLine: 141
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -491,7 +491,7 @@ items:
   source:
     id: AddForce
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 153
+    startLine: 151
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -521,7 +521,7 @@ items:
   source:
     id: OnCollisionEnter
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 156
+    startLine: 154
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2
@@ -548,7 +548,7 @@ items:
   source:
     id: OnCollisionExit
     path: E:\Beryl\Documentation\src\Modules\Beryl.Physics\Engines\Jitter2\Jitter2Body.cs
-    startLine: 159
+    startLine: 157
   assemblies:
   - Beryl.Physics
   namespace: Beryl.Physics.Engines.Jitter2

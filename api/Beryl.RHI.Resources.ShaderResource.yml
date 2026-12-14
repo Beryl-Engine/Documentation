@@ -22,7 +22,7 @@ items:
   source:
     id: ShaderResource
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 37
+    startLine: 54
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -54,7 +54,7 @@ items:
   source:
     id: Name
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 39
+    startLine: 56
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -79,7 +79,7 @@ items:
   source:
     id: Kind
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 40
+    startLine: 57
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -104,7 +104,7 @@ items:
   source:
     id: Binding
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 41
+    startLine: 58
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -129,7 +129,7 @@ items:
   source:
     id: Set
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 42
+    startLine: 59
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -154,7 +154,7 @@ items:
   source:
     id: SizeInBytes
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 43
+    startLine: 60
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -179,7 +179,7 @@ items:
   source:
     id: Parameters
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 45
+    startLine: 62
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -204,7 +204,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ShaderReflection.cs
-    startLine: 47
+    startLine: 64
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources

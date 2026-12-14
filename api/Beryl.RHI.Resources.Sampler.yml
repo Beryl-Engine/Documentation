@@ -19,7 +19,7 @@ items:
   source:
     id: Sampler
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 35
+    startLine: 36
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -49,7 +49,7 @@ items:
   source:
     id: Filter
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 37
+    startLine: 38
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -74,7 +74,7 @@ items:
   source:
     id: WrapU
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 38
+    startLine: 39
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -99,7 +99,7 @@ items:
   source:
     id: WrapV
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 39
+    startLine: 40
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -124,7 +124,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\TextureTypes.cs
-    startLine: 41
+    startLine: 42
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources

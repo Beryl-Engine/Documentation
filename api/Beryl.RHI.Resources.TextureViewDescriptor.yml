@@ -18,7 +18,7 @@ items:
   source:
     id: TextureViewDescriptor
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 111
+    startLine: 185
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -47,7 +47,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 111
+    startLine: 185
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -75,7 +75,7 @@ items:
   source:
     id: Texture
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 113
+    startLine: 187
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources
@@ -98,7 +98,7 @@ items:
   source:
     id: GetHashCode
     path: E:\Beryl\Documentation\src\Beryl.RHI\Resources\ResourceDescriptors.cs
-    startLine: 116
+    startLine: 190
   assemblies:
   - Beryl.RHI
   namespace: Beryl.RHI.Resources

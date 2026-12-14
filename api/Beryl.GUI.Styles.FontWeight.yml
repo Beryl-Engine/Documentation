@@ -1,0 +1,108 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Styles.FontWeight
+  commentId: T:Beryl.GUI.Styles.FontWeight
+  id: FontWeight
+  parent: Beryl.GUI.Styles
+  children:
+  - Beryl.GUI.Styles.FontWeight.Bold
+  - Beryl.GUI.Styles.FontWeight.Normal
+  langs:
+  - csharp
+  - vb
+  name: FontWeight
+  nameWithType: FontWeight
+  fullName: Beryl.GUI.Styles.FontWeight
+  type: Enum
+  source:
+    id: FontWeight
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 14
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public enum FontWeight
+    content.vb: Public Enum FontWeight
+- uid: Beryl.GUI.Styles.FontWeight.Normal
+  commentId: F:Beryl.GUI.Styles.FontWeight.Normal
+  id: Normal
+  parent: Beryl.GUI.Styles.FontWeight
+  langs:
+  - csharp
+  - vb
+  name: Normal
+  nameWithType: FontWeight.Normal
+  fullName: Beryl.GUI.Styles.FontWeight.Normal
+  type: Field
+  source:
+    id: Normal
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 16
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: Normal = 400
+    return:
+      type: Beryl.GUI.Styles.FontWeight
+- uid: Beryl.GUI.Styles.FontWeight.Bold
+  commentId: F:Beryl.GUI.Styles.FontWeight.Bold
+  id: Bold
+  parent: Beryl.GUI.Styles.FontWeight
+  langs:
+  - csharp
+  - vb
+  name: Bold
+  nameWithType: FontWeight.Bold
+  fullName: Beryl.GUI.Styles.FontWeight.Bold
+  type: Field
+  source:
+    id: Bold
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 17
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: Bold = 700
+    return:
+      type: Beryl.GUI.Styles.FontWeight
+references:
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+- uid: Beryl.GUI.Styles.FontWeight
+  commentId: T:Beryl.GUI.Styles.FontWeight
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.FontWeight.html
+  name: FontWeight
+  nameWithType: FontWeight
+  fullName: Beryl.GUI.Styles.FontWeight

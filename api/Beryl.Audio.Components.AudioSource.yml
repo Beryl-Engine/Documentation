@@ -436,7 +436,7 @@ items:
   assemblies:
   - Beryl.Audio
   namespace: Beryl.Audio.Components
-  summary: Called when the component is destroyed.
+  summary: Called when <xref href="Beryl.Scenes.Components.Component.Entity" data-throw-if-not-resolved="false"></xref> requests this component is destroyed.
   example: []
   syntax:
     content: public override void Destroy()

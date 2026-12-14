@@ -1,0 +1,277 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Layouts.SizePolicy
+  commentId: T:Beryl.GUI.Layouts.SizePolicy
+  id: SizePolicy
+  parent: Beryl.GUI.Layouts
+  children:
+  - Beryl.GUI.Layouts.SizePolicy.Expanding
+  - Beryl.GUI.Layouts.SizePolicy.Fixed
+  - Beryl.GUI.Layouts.SizePolicy.Ignored
+  - Beryl.GUI.Layouts.SizePolicy.Maximum
+  - Beryl.GUI.Layouts.SizePolicy.Minimum
+  - Beryl.GUI.Layouts.SizePolicy.MinimumExpanding
+  - Beryl.GUI.Layouts.SizePolicy.Preferred
+  langs:
+  - csharp
+  - vb
+  name: SizePolicy
+  nameWithType: SizePolicy
+  fullName: Beryl.GUI.Layouts.SizePolicy
+  type: Enum
+  source:
+    id: SizePolicy
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizePolicy.cs
+    startLine: 9
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: Describes how a <xref href="Beryl.GUI.Widgets.Widget" data-throw-if-not-resolved="false"></xref> may deviate from its preferred size.
+  remarks: A policy is applied by the widget's parent layout. It does not constrain the widget's own children.
+  example: []
+  syntax:
+    content: public enum SizePolicy
+    content.vb: Public Enum SizePolicy
+- uid: Beryl.GUI.Layouts.SizePolicy.Fixed
+  commentId: F:Beryl.GUI.Layouts.SizePolicy.Fixed
+  id: Fixed
+  parent: Beryl.GUI.Layouts.SizePolicy
+  langs:
+  - csharp
+  - vb
+  name: Fixed
+  nameWithType: SizePolicy.Fixed
+  fullName: Beryl.GUI.Layouts.SizePolicy.Fixed
+  type: Field
+  source:
+    id: Fixed
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizePolicy.cs
+    startLine: 12
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The widget keeps its preferred size.
+  example: []
+  syntax:
+    content: Fixed = 0
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+- uid: Beryl.GUI.Layouts.SizePolicy.Minimum
+  commentId: F:Beryl.GUI.Layouts.SizePolicy.Minimum
+  id: Minimum
+  parent: Beryl.GUI.Layouts.SizePolicy
+  langs:
+  - csharp
+  - vb
+  name: Minimum
+  nameWithType: SizePolicy.Minimum
+  fullName: Beryl.GUI.Layouts.SizePolicy.Minimum
+  type: Field
+  source:
+    id: Minimum
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizePolicy.cs
+    startLine: 15
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The preferred size is the minimum, the widget may grow.
+  example: []
+  syntax:
+    content: Minimum = 1
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+- uid: Beryl.GUI.Layouts.SizePolicy.Maximum
+  commentId: F:Beryl.GUI.Layouts.SizePolicy.Maximum
+  id: Maximum
+  parent: Beryl.GUI.Layouts.SizePolicy
+  langs:
+  - csharp
+  - vb
+  name: Maximum
+  nameWithType: SizePolicy.Maximum
+  fullName: Beryl.GUI.Layouts.SizePolicy.Maximum
+  type: Field
+  source:
+    id: Maximum
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizePolicy.cs
+    startLine: 18
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The preferred size is the maximum, the widget may shrink.
+  example: []
+  syntax:
+    content: Maximum = 2
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+- uid: Beryl.GUI.Layouts.SizePolicy.Preferred
+  commentId: F:Beryl.GUI.Layouts.SizePolicy.Preferred
+  id: Preferred
+  parent: Beryl.GUI.Layouts.SizePolicy
+  langs:
+  - csharp
+  - vb
+  name: Preferred
+  nameWithType: SizePolicy.Preferred
+  fullName: Beryl.GUI.Layouts.SizePolicy.Preferred
+  type: Field
+  source:
+    id: Preferred
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizePolicy.cs
+    startLine: 21
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The widget may grow or shrink between its minimum and maximum sizes.
+  example: []
+  syntax:
+    content: Preferred = 3
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+- uid: Beryl.GUI.Layouts.SizePolicy.Expanding
+  commentId: F:Beryl.GUI.Layouts.SizePolicy.Expanding
+  id: Expanding
+  parent: Beryl.GUI.Layouts.SizePolicy
+  langs:
+  - csharp
+  - vb
+  name: Expanding
+  nameWithType: SizePolicy.Expanding
+  fullName: Beryl.GUI.Layouts.SizePolicy.Expanding
+  type: Field
+  source:
+    id: Expanding
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizePolicy.cs
+    startLine: 24
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The widget may grow or shrink and receives any additional space.
+  example: []
+  syntax:
+    content: Expanding = 4
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+- uid: Beryl.GUI.Layouts.SizePolicy.MinimumExpanding
+  commentId: F:Beryl.GUI.Layouts.SizePolicy.MinimumExpanding
+  id: MinimumExpanding
+  parent: Beryl.GUI.Layouts.SizePolicy
+  langs:
+  - csharp
+  - vb
+  name: MinimumExpanding
+  nameWithType: SizePolicy.MinimumExpanding
+  fullName: Beryl.GUI.Layouts.SizePolicy.MinimumExpanding
+  type: Field
+  source:
+    id: MinimumExpanding
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizePolicy.cs
+    startLine: 27
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The preferred size is the minimum, and the widget receives any additional space.
+  example: []
+  syntax:
+    content: MinimumExpanding = 5
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+- uid: Beryl.GUI.Layouts.SizePolicy.Ignored
+  commentId: F:Beryl.GUI.Layouts.SizePolicy.Ignored
+  id: Ignored
+  parent: Beryl.GUI.Layouts.SizePolicy
+  langs:
+  - csharp
+  - vb
+  name: Ignored
+  nameWithType: SizePolicy.Ignored
+  fullName: Beryl.GUI.Layouts.SizePolicy.Ignored
+  type: Field
+  source:
+    id: Ignored
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Layouts\SizePolicy.cs
+    startLine: 30
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Layouts
+  summary: The preferred size is ignored, and the widget receives any additional space.
+  example: []
+  syntax:
+    content: Ignored = 6
+    return:
+      type: Beryl.GUI.Layouts.SizePolicy
+references:
+- uid: Beryl.GUI.Widgets.Widget
+  commentId: T:Beryl.GUI.Widgets.Widget
+  parent: Beryl.GUI.Widgets
+  href: Beryl.GUI.Widgets.Widget.html
+  name: Widget
+  nameWithType: Widget
+  fullName: Beryl.GUI.Widgets.Widget
+- uid: Beryl.GUI.Layouts
+  commentId: N:Beryl.GUI.Layouts
+  href: Beryl.html
+  name: Beryl.GUI.Layouts
+  nameWithType: Beryl.GUI.Layouts
+  fullName: Beryl.GUI.Layouts
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Layouts
+    name: Layouts
+    href: Beryl.GUI.Layouts.html
+- uid: Beryl.GUI.Widgets
+  commentId: N:Beryl.GUI.Widgets
+  href: Beryl.html
+  name: Beryl.GUI.Widgets
+  nameWithType: Beryl.GUI.Widgets
+  fullName: Beryl.GUI.Widgets
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Widgets
+    name: Widgets
+    href: Beryl.GUI.Widgets.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Widgets
+    name: Widgets
+    href: Beryl.GUI.Widgets.html
+- uid: Beryl.GUI.Layouts.SizePolicy
+  commentId: T:Beryl.GUI.Layouts.SizePolicy
+  parent: Beryl.GUI.Layouts
+  href: Beryl.GUI.Layouts.SizePolicy.html
+  name: SizePolicy
+  nameWithType: SizePolicy
+  fullName: Beryl.GUI.Layouts.SizePolicy

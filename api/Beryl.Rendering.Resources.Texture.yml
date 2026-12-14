@@ -9,10 +9,9 @@ items:
   - Beryl.Rendering.Resources.Texture.Clear(System.Byte,System.Byte,System.Byte,System.Byte)
   - Beryl.Rendering.Resources.Texture.Data
   - Beryl.Rendering.Resources.Texture.Format
-  - Beryl.Rendering.Resources.Texture.GetData
   - Beryl.Rendering.Resources.Texture.Height
   - Beryl.Rendering.Resources.Texture.Sampler
-  - Beryl.Rendering.Resources.Texture.SetData(System.Byte[])
+  - Beryl.Rendering.Resources.Texture.White
   - Beryl.Rendering.Resources.Texture.Width
   langs:
   - csharp
@@ -24,18 +23,20 @@ items:
   source:
     id: Texture
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 13
+    startLine: 15
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
   summary: Represents an image used in a material.
   example: []
   syntax:
-    content: public class Texture
-    content.vb: Public Class Texture
+    content: 'public class Texture : Resource'
+    content.vb: Public Class Texture Inherits Resource
   inheritance:
   - System.Object
+  - Beryl.Common.Resources.Resource
   inheritedMembers:
+  - Beryl.Common.Resources.Resource.ID
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
   - System.Object.GetHashCode
@@ -57,10 +58,12 @@ items:
   source:
     id: Format
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 15
+    startLine: 18
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
+  summary: The pixel format used by this <xref href="Beryl.Rendering.Resources.Texture" data-throw-if-not-resolved="false"></xref>.
+  example: []
   syntax:
     content: public TextureFormat Format { get; }
     parameters: []
@@ -82,7 +85,7 @@ items:
   source:
     id: Width
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 17
+    startLine: 20
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -107,7 +110,7 @@ items:
   source:
     id: Height
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 18
+    startLine: 21
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -132,16 +135,18 @@ items:
   source:
     id: Data
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 20
+    startLine: 24
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
+  summary: The raw pixel data.
+  example: []
   syntax:
-    content: public byte[] Data { get; }
+    content: public ImmutableArray<byte> Data { get; set; }
     parameters: []
     return:
-      type: System.Byte[]
-    content.vb: Public Property Data As Byte()
+      type: System.Collections.Immutable.ImmutableArray{System.Byte}
+    content.vb: Public Property Data As ImmutableArray(Of Byte)
   overload: Beryl.Rendering.Resources.Texture.Data*
 - uid: Beryl.Rendering.Resources.Texture.Sampler
   commentId: P:Beryl.Rendering.Resources.Texture.Sampler
@@ -157,7 +162,7 @@ items:
   source:
     id: Sampler
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 23
+    startLine: 38
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -170,6 +175,33 @@ items:
       type: Beryl.RHI.Resources.Sampler
     content.vb: Public ReadOnly Property Sampler As Sampler
   overload: Beryl.Rendering.Resources.Texture.Sampler*
+- uid: Beryl.Rendering.Resources.Texture.White
+  commentId: P:Beryl.Rendering.Resources.Texture.White
+  id: White
+  parent: Beryl.Rendering.Resources.Texture
+  langs:
+  - csharp
+  - vb
+  name: White
+  nameWithType: Texture.White
+  fullName: Beryl.Rendering.Resources.Texture.White
+  type: Property
+  source:
+    id: White
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
+    startLine: 42
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources
+  summary: A one-pixel opaque white texture.
+  example: []
+  syntax:
+    content: public static Texture White { get; }
+    parameters: []
+    return:
+      type: Beryl.Rendering.Resources.Texture
+    content.vb: Public Shared ReadOnly Property White As Texture
+  overload: Beryl.Rendering.Resources.Texture.White*
 - uid: Beryl.Rendering.Resources.Texture.#ctor(System.Int32,System.Int32,Beryl.RHI.Resources.TextureFormat,System.Byte[],Beryl.RHI.Resources.Sampler)
   commentId: M:Beryl.Rendering.Resources.Texture.#ctor(System.Int32,System.Int32,Beryl.RHI.Resources.TextureFormat,System.Byte[],Beryl.RHI.Resources.Sampler)
   id: '#ctor(System.Int32,System.Int32,Beryl.RHI.Resources.TextureFormat,System.Byte[],Beryl.RHI.Resources.Sampler)'
@@ -184,7 +216,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 30
+    startLine: 50
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -212,63 +244,6 @@ items:
   nameWithType.vb: Texture.New(Integer, Integer, TextureFormat, Byte(), Sampler)
   fullName.vb: Beryl.Rendering.Resources.Texture.New(Integer, Integer, Beryl.RHI.Resources.TextureFormat, Byte(), Beryl.RHI.Resources.Sampler)
   name.vb: New(Integer, Integer, TextureFormat, Byte(), Sampler)
-- uid: Beryl.Rendering.Resources.Texture.SetData(System.Byte[])
-  commentId: M:Beryl.Rendering.Resources.Texture.SetData(System.Byte[])
-  id: SetData(System.Byte[])
-  parent: Beryl.Rendering.Resources.Texture
-  langs:
-  - csharp
-  - vb
-  name: SetData(byte[])
-  nameWithType: Texture.SetData(byte[])
-  fullName: Beryl.Rendering.Resources.Texture.SetData(byte[])
-  type: Method
-  source:
-    id: SetData
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 42
-  assemblies:
-  - Beryl.Rendering
-  namespace: Beryl.Rendering.Resources
-  summary: Sets the raw pixel data.
-  example: []
-  syntax:
-    content: public void SetData(byte[] data)
-    parameters:
-    - id: data
-      type: System.Byte[]
-      description: Byte array of pixel data matching texture format.
-    content.vb: Public Sub SetData(data As Byte())
-  overload: Beryl.Rendering.Resources.Texture.SetData*
-  nameWithType.vb: Texture.SetData(Byte())
-  fullName.vb: Beryl.Rendering.Resources.Texture.SetData(Byte())
-  name.vb: SetData(Byte())
-- uid: Beryl.Rendering.Resources.Texture.GetData
-  commentId: M:Beryl.Rendering.Resources.Texture.GetData
-  id: GetData
-  parent: Beryl.Rendering.Resources.Texture
-  langs:
-  - csharp
-  - vb
-  name: GetData()
-  nameWithType: Texture.GetData()
-  fullName: Beryl.Rendering.Resources.Texture.GetData()
-  type: Method
-  source:
-    id: GetData
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 51
-  assemblies:
-  - Beryl.Rendering
-  namespace: Beryl.Rendering.Resources
-  summary: Gets a copy of the raw pixel data.
-  example: []
-  syntax:
-    content: public byte[] GetData()
-    return:
-      type: System.Byte[]
-    content.vb: Public Function GetData() As Byte()
-  overload: Beryl.Rendering.Resources.Texture.GetData*
 - uid: Beryl.Rendering.Resources.Texture.Clear(System.Byte,System.Byte,System.Byte,System.Byte)
   commentId: M:Beryl.Rendering.Resources.Texture.Clear(System.Byte,System.Byte,System.Byte,System.Byte)
   id: Clear(System.Byte,System.Byte,System.Byte,System.Byte)
@@ -283,7 +258,7 @@ items:
   source:
     id: Clear
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Texture.cs
-    startLine: 59
+    startLine: 61
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources
@@ -347,6 +322,20 @@ references:
   nameWithType.vb: Object
   fullName.vb: Object
   name.vb: Object
+- uid: Beryl.Common.Resources.Resource
+  commentId: T:Beryl.Common.Resources.Resource
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.Resource.html
+  name: Resource
+  nameWithType: Resource
+  fullName: Beryl.Common.Resources.Resource
+- uid: Beryl.Common.Resources.Resource.ID
+  commentId: P:Beryl.Common.Resources.Resource.ID
+  parent: Beryl.Common.Resources.Resource
+  href: Beryl.Common.Resources.Resource.html#Beryl_Common_Resources_Resource_ID
+  name: ID
+  nameWithType: Resource.ID
+  fullName: Beryl.Common.Resources.Resource.ID
 - uid: System.Object.Equals(System.Object)
   commentId: M:System.Object.Equals(System.Object)
   parent: System.Object
@@ -573,6 +562,43 @@ references:
   name: System
   nameWithType: System
   fullName: System
+- uid: Beryl.Common.Resources
+  commentId: N:Beryl.Common.Resources
+  href: Beryl.html
+  name: Beryl.Common.Resources
+  nameWithType: Beryl.Common.Resources
+  fullName: Beryl.Common.Resources
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Common
+    name: Common
+    href: Beryl.Common.html
+  - name: .
+  - uid: Beryl.Common.Resources
+    name: Resources
+    href: Beryl.Common.Resources.html
+- uid: Beryl.Rendering.Resources.Texture
+  commentId: T:Beryl.Rendering.Resources.Texture
+  parent: Beryl.Rendering.Resources
+  href: Beryl.Rendering.Resources.Texture.html
+  name: Texture
+  nameWithType: Texture
+  fullName: Beryl.Rendering.Resources.Texture
 - uid: Beryl.Rendering.Resources.Texture.Format*
   commentId: Overload:Beryl.Rendering.Resources.Texture.Format
   href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture_Format
@@ -645,6 +671,134 @@ references:
   name: Data
   nameWithType: Texture.Data
   fullName: Beryl.Rendering.Resources.Texture.Data
+- uid: System.Collections.Immutable.ImmutableArray{System.Byte}
+  commentId: T:System.Collections.Immutable.ImmutableArray{System.Byte}
+  parent: System.Collections.Immutable
+  definition: System.Collections.Immutable.ImmutableArray`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<byte>
+  nameWithType: ImmutableArray<byte>
+  fullName: System.Collections.Immutable.ImmutableArray<byte>
+  nameWithType.vb: ImmutableArray(Of Byte)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of Byte)
+  name.vb: ImmutableArray(Of Byte)
+  spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
+  - uid: System.Byte
+    name: byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Byte
+    name: Byte
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.byte
+  - name: )
+- uid: System.Collections.Immutable.ImmutableArray`1
+  commentId: T:System.Collections.Immutable.ImmutableArray`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  name: ImmutableArray<T>
+  nameWithType: ImmutableArray<T>
+  fullName: System.Collections.Immutable.ImmutableArray<T>
+  nameWithType.vb: ImmutableArray(Of T)
+  fullName.vb: System.Collections.Immutable.ImmutableArray(Of T)
+  name.vb: ImmutableArray(Of T)
+  spec.csharp:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Immutable.ImmutableArray`1
+    name: ImmutableArray
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable.immutablearray-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Immutable
+  commentId: N:System.Collections.Immutable
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Immutable
+  nameWithType: System.Collections.Immutable
+  fullName: System.Collections.Immutable
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Immutable
+    name: Immutable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Immutable
+    name: Immutable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.immutable
+- uid: Beryl.Rendering.Resources.Texture.Sampler*
+  commentId: Overload:Beryl.Rendering.Resources.Texture.Sampler
+  href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture_Sampler
+  name: Sampler
+  nameWithType: Texture.Sampler
+  fullName: Beryl.Rendering.Resources.Texture.Sampler
+- uid: Beryl.RHI.Resources.Sampler
+  commentId: T:Beryl.RHI.Resources.Sampler
+  parent: Beryl.RHI.Resources
+  href: Beryl.RHI.Resources.Sampler.html
+  name: Sampler
+  nameWithType: Sampler
+  fullName: Beryl.RHI.Resources.Sampler
+- uid: Beryl.Rendering.Resources.Texture.White*
+  commentId: Overload:Beryl.Rendering.Resources.Texture.White
+  href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture_White
+  name: White
+  nameWithType: Texture.White
+  fullName: Beryl.Rendering.Resources.Texture.White
+- uid: Beryl.Rendering.Resources.Texture.#ctor*
+  commentId: Overload:Beryl.Rendering.Resources.Texture.#ctor
+  href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture__ctor_System_Int32_System_Int32_Beryl_RHI_Resources_TextureFormat_System_Byte___Beryl_RHI_Resources_Sampler_
+  name: Texture
+  nameWithType: Texture.Texture
+  fullName: Beryl.Rendering.Resources.Texture.Texture
+  nameWithType.vb: Texture.New
+  fullName.vb: Beryl.Rendering.Resources.Texture.New
+  name.vb: New
 - uid: System.Byte[]
   isExternal: true
   href: https://learn.microsoft.com/dotnet/api/system.byte
@@ -668,47 +822,6 @@ references:
     href: https://learn.microsoft.com/dotnet/api/system.byte
   - name: (
   - name: )
-- uid: Beryl.Rendering.Resources.Texture
-  commentId: T:Beryl.Rendering.Resources.Texture
-  parent: Beryl.Rendering.Resources
-  href: Beryl.Rendering.Resources.Texture.html
-  name: Texture
-  nameWithType: Texture
-  fullName: Beryl.Rendering.Resources.Texture
-- uid: Beryl.Rendering.Resources.Texture.Sampler*
-  commentId: Overload:Beryl.Rendering.Resources.Texture.Sampler
-  href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture_Sampler
-  name: Sampler
-  nameWithType: Texture.Sampler
-  fullName: Beryl.Rendering.Resources.Texture.Sampler
-- uid: Beryl.RHI.Resources.Sampler
-  commentId: T:Beryl.RHI.Resources.Sampler
-  parent: Beryl.RHI.Resources
-  href: Beryl.RHI.Resources.Sampler.html
-  name: Sampler
-  nameWithType: Sampler
-  fullName: Beryl.RHI.Resources.Sampler
-- uid: Beryl.Rendering.Resources.Texture.#ctor*
-  commentId: Overload:Beryl.Rendering.Resources.Texture.#ctor
-  href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture__ctor_System_Int32_System_Int32_Beryl_RHI_Resources_TextureFormat_System_Byte___Beryl_RHI_Resources_Sampler_
-  name: Texture
-  nameWithType: Texture.Texture
-  fullName: Beryl.Rendering.Resources.Texture.Texture
-  nameWithType.vb: Texture.New
-  fullName.vb: Beryl.Rendering.Resources.Texture.New
-  name.vb: New
-- uid: Beryl.Rendering.Resources.Texture.SetData*
-  commentId: Overload:Beryl.Rendering.Resources.Texture.SetData
-  href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture_SetData_System_Byte___
-  name: SetData
-  nameWithType: Texture.SetData
-  fullName: Beryl.Rendering.Resources.Texture.SetData
-- uid: Beryl.Rendering.Resources.Texture.GetData*
-  commentId: Overload:Beryl.Rendering.Resources.Texture.GetData
-  href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture_GetData
-  name: GetData
-  nameWithType: Texture.GetData
-  fullName: Beryl.Rendering.Resources.Texture.GetData
 - uid: Beryl.Rendering.Resources.Texture.Clear*
   commentId: Overload:Beryl.Rendering.Resources.Texture.Clear
   href: Beryl.Rendering.Resources.Texture.html#Beryl_Rendering_Resources_Texture_Clear_System_Byte_System_Byte_System_Byte_System_Byte_

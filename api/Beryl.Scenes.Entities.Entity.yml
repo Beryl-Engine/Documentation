@@ -42,6 +42,8 @@ items:
   derivedClasses:
   - Beryl.Rendering.Entities.DebugEntity
   - Beryl.Rendering.Entities.FlyController
+  - Beryl.Rendering.Entities.Prop
+  - Beryl.Rendering.Entities.Skybox
   inheritedMembers:
   - System.Object.Equals(System.Object)
   - System.Object.Equals(System.Object,System.Object)
@@ -64,11 +66,12 @@ items:
   source:
     id: Enabled
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 19
+    startLine: 20
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
   summary: Is this entity enabled?
+  remarks: Setting this will propogate the value down through all child <xref href="Beryl.Scenes.Components.Component" data-throw-if-not-resolved="false"></xref>s.
   example: []
   syntax:
     content: public bool Enabled { get; set; }
@@ -91,7 +94,7 @@ items:
   source:
     id: Name
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 32
+    startLine: 33
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
@@ -118,11 +121,11 @@ items:
   source:
     id: Transform
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 35
+    startLine: 36
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
-  summary: The transform of the entity.
+  summary: The <xref href="Beryl.Scenes.Components.Transform" data-throw-if-not-resolved="false"></xref> used to derive entity position, rotation, and scale.
   example: []
   syntax:
     content: public Transform Transform { get; set; }
@@ -145,18 +148,18 @@ items:
   source:
     id: Components
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 38
+    startLine: 39
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
   summary: The components attached to the entity.
   example: []
   syntax:
-    content: public IReadOnlyList<Component> Components { get; }
+    content: protected IReadOnlyList<Component> Components { get; }
     parameters: []
     return:
       type: System.Collections.Generic.IReadOnlyList{Beryl.Scenes.Components.Component}
-    content.vb: Public ReadOnly Property Components As IReadOnlyList(Of Component)
+    content.vb: Protected ReadOnly Property Components As IReadOnlyList(Of Component)
   overload: Beryl.Scenes.Entities.Entity.Components*
 - uid: Beryl.Scenes.Entities.Entity.#ctor
   commentId: M:Beryl.Scenes.Entities.Entity.#ctor
@@ -172,7 +175,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 44
+    startLine: 45
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
@@ -256,8 +259,8 @@ items:
   summary: Destroys the specified entity and releases any associated resources.
   example: []
   syntax:
-    content: public void Destroy()
-    content.vb: Public Sub Destroy()
+    content: public virtual void Destroy()
+    content.vb: Public Overridable Sub Destroy()
   overload: Beryl.Scenes.Entities.Entity.Destroy*
 - uid: Beryl.Scenes.Entities.Entity.AddComponent(Beryl.Scenes.Components.Component)
   commentId: M:Beryl.Scenes.Entities.Entity.AddComponent(Beryl.Scenes.Components.Component)
@@ -273,7 +276,7 @@ items:
   source:
     id: AddComponent
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 141
+    startLine: 140
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
@@ -288,37 +291,6 @@ items:
       type: Beryl.Scenes.Components.Component
     content.vb: Public Function AddComponent(component As Component) As Component
   overload: Beryl.Scenes.Entities.Entity.AddComponent*
-- uid: Beryl.Scenes.Entities.Entity.GetComponent``1
-  commentId: M:Beryl.Scenes.Entities.Entity.GetComponent``1
-  id: GetComponent``1
-  parent: Beryl.Scenes.Entities.Entity
-  langs:
-  - csharp
-  - vb
-  name: GetComponent<T>()
-  nameWithType: Entity.GetComponent<T>()
-  fullName: Beryl.Scenes.Entities.Entity.GetComponent<T>()
-  type: Method
-  source:
-    id: GetComponent
-    path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 150
-  assemblies:
-  - Beryl.Scenes
-  namespace: Beryl.Scenes.Entities
-  summary: Gets a component of type T from the entity.
-  example: []
-  syntax:
-    content: 'public T? GetComponent<T>() where T : Component'
-    typeParameters:
-    - id: T
-    return:
-      type: '{T}'
-    content.vb: Public Function GetComponent(Of T As Component)() As T
-  overload: Beryl.Scenes.Entities.Entity.GetComponent*
-  nameWithType.vb: Entity.GetComponent(Of T)()
-  fullName.vb: Beryl.Scenes.Entities.Entity.GetComponent(Of T)()
-  name.vb: GetComponent(Of T)()
 - uid: Beryl.Scenes.Entities.Entity.AddComponent``1
   commentId: M:Beryl.Scenes.Entities.Entity.AddComponent``1
   id: AddComponent``1
@@ -333,7 +305,7 @@ items:
   source:
     id: AddComponent
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 153
+    startLine: 149
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
@@ -350,6 +322,37 @@ items:
   nameWithType.vb: Entity.AddComponent(Of T)()
   fullName.vb: Beryl.Scenes.Entities.Entity.AddComponent(Of T)()
   name.vb: AddComponent(Of T)()
+- uid: Beryl.Scenes.Entities.Entity.GetComponent``1
+  commentId: M:Beryl.Scenes.Entities.Entity.GetComponent``1
+  id: GetComponent``1
+  parent: Beryl.Scenes.Entities.Entity
+  langs:
+  - csharp
+  - vb
+  name: GetComponent<T>()
+  nameWithType: Entity.GetComponent<T>()
+  fullName: Beryl.Scenes.Entities.Entity.GetComponent<T>()
+  type: Method
+  source:
+    id: GetComponent
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
+    startLine: 152
+  assemblies:
+  - Beryl.Scenes
+  namespace: Beryl.Scenes.Entities
+  summary: Gets a component of type T from the entity.
+  example: []
+  syntax:
+    content: 'protected T? GetComponent<T>() where T : Component'
+    typeParameters:
+    - id: T
+    return:
+      type: '{T}'
+    content.vb: Protected Function GetComponent(Of T As Component)() As T
+  overload: Beryl.Scenes.Entities.Entity.GetComponent*
+  nameWithType.vb: Entity.GetComponent(Of T)()
+  fullName.vb: Beryl.Scenes.Entities.Entity.GetComponent(Of T)()
+  name.vb: GetComponent(Of T)()
 - uid: Beryl.Scenes.Entities.Entity.GetOrAddComponent``1
   commentId: M:Beryl.Scenes.Entities.Entity.GetOrAddComponent``1
   id: GetOrAddComponent``1
@@ -364,19 +367,19 @@ items:
   source:
     id: GetOrAddComponent
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 156
+    startLine: 155
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
   summary: Gets a component of type T from the entity or adds a new one if it doesn't exist.
   example: []
   syntax:
-    content: 'public T GetOrAddComponent<T>() where T : Component, new()'
+    content: 'protected T GetOrAddComponent<T>() where T : Component, new()'
     typeParameters:
     - id: T
     return:
       type: '{T}'
-    content.vb: Public Function GetOrAddComponent(Of T As {Component, New})() As T
+    content.vb: Protected Function GetOrAddComponent(Of T As {Component, New})() As T
   overload: Beryl.Scenes.Entities.Entity.GetOrAddComponent*
   nameWithType.vb: Entity.GetOrAddComponent(Of T)()
   fullName.vb: Beryl.Scenes.Entities.Entity.GetOrAddComponent(Of T)()
@@ -395,18 +398,18 @@ items:
   source:
     id: RemoveComponent
     path: E:\Beryl\Documentation\src\Modules\Beryl.Scenes\Entities\Entity.cs
-    startLine: 159
+    startLine: 158
   assemblies:
   - Beryl.Scenes
   namespace: Beryl.Scenes.Entities
   summary: Removes a component from the entity.
   example: []
   syntax:
-    content: public void RemoveComponent(Component component)
+    content: protected void RemoveComponent(Component component)
     parameters:
     - id: component
       type: Beryl.Scenes.Components.Component
-    content.vb: Public Sub RemoveComponent(component As Component)
+    content.vb: Protected Sub RemoveComponent(component As Component)
   overload: Beryl.Scenes.Entities.Entity.RemoveComponent*
 references:
 - uid: Beryl.Scenes.Entities
@@ -676,6 +679,13 @@ references:
   name: System
   nameWithType: System
   fullName: System
+- uid: Beryl.Scenes.Components.Component
+  commentId: T:Beryl.Scenes.Components.Component
+  parent: Beryl.Scenes.Components
+  href: Beryl.Scenes.Components.Component.html
+  name: Component
+  nameWithType: Component
+  fullName: Beryl.Scenes.Components.Component
 - uid: Beryl.Scenes.Entities.Entity.Enabled*
   commentId: Overload:Beryl.Scenes.Entities.Entity.Enabled
   href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_Enabled
@@ -693,36 +703,6 @@ references:
   nameWithType.vb: Boolean
   fullName.vb: Boolean
   name.vb: Boolean
-- uid: Beryl.Scenes.Entities.Entity.Name*
-  commentId: Overload:Beryl.Scenes.Entities.Entity.Name
-  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_Name
-  name: Name
-  nameWithType: Entity.Name
-  fullName: Beryl.Scenes.Entities.Entity.Name
-- uid: System.String
-  commentId: T:System.String
-  parent: System
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.string
-  name: string
-  nameWithType: string
-  fullName: string
-  nameWithType.vb: String
-  fullName.vb: String
-  name.vb: String
-- uid: Beryl.Scenes.Entities.Entity.Transform*
-  commentId: Overload:Beryl.Scenes.Entities.Entity.Transform
-  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_Transform
-  name: Transform
-  nameWithType: Entity.Transform
-  fullName: Beryl.Scenes.Entities.Entity.Transform
-- uid: Beryl.Scenes.Components.Transform
-  commentId: T:Beryl.Scenes.Components.Transform
-  parent: Beryl.Scenes.Components
-  href: Beryl.Scenes.Components.Transform.html
-  name: Transform
-  nameWithType: Transform
-  fullName: Beryl.Scenes.Components.Transform
 - uid: Beryl.Scenes.Components
   commentId: N:Beryl.Scenes.Components
   href: Beryl.html
@@ -753,6 +733,36 @@ references:
   - uid: Beryl.Scenes.Components
     name: Components
     href: Beryl.Scenes.Components.html
+- uid: Beryl.Scenes.Entities.Entity.Name*
+  commentId: Overload:Beryl.Scenes.Entities.Entity.Name
+  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_Name
+  name: Name
+  nameWithType: Entity.Name
+  fullName: Beryl.Scenes.Entities.Entity.Name
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Beryl.Scenes.Components.Transform
+  commentId: T:Beryl.Scenes.Components.Transform
+  parent: Beryl.Scenes.Components
+  href: Beryl.Scenes.Components.Transform.html
+  name: Transform
+  nameWithType: Transform
+  fullName: Beryl.Scenes.Components.Transform
+- uid: Beryl.Scenes.Entities.Entity.Transform*
+  commentId: Overload:Beryl.Scenes.Entities.Entity.Transform
+  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_Transform
+  name: Transform
+  nameWithType: Entity.Transform
+  fullName: Beryl.Scenes.Entities.Entity.Transform
 - uid: Beryl.Scenes.Entities.Entity.Components*
   commentId: Overload:Beryl.Scenes.Entities.Entity.Components
   href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_Components
@@ -897,19 +907,6 @@ references:
   name: AddComponent
   nameWithType: Entity.AddComponent
   fullName: Beryl.Scenes.Entities.Entity.AddComponent
-- uid: Beryl.Scenes.Components.Component
-  commentId: T:Beryl.Scenes.Components.Component
-  parent: Beryl.Scenes.Components
-  href: Beryl.Scenes.Components.Component.html
-  name: Component
-  nameWithType: Component
-  fullName: Beryl.Scenes.Components.Component
-- uid: Beryl.Scenes.Entities.Entity.GetComponent*
-  commentId: Overload:Beryl.Scenes.Entities.Entity.GetComponent
-  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
-  name: GetComponent
-  nameWithType: Entity.GetComponent
-  fullName: Beryl.Scenes.Entities.Entity.GetComponent
 - uid: '{T}'
   commentId: '!:T'
   definition: T
@@ -920,6 +917,12 @@ references:
   name: T
   nameWithType: T
   fullName: T
+- uid: Beryl.Scenes.Entities.Entity.GetComponent*
+  commentId: Overload:Beryl.Scenes.Entities.Entity.GetComponent
+  href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetComponent__1
+  name: GetComponent
+  nameWithType: Entity.GetComponent
+  fullName: Beryl.Scenes.Entities.Entity.GetComponent
 - uid: Beryl.Scenes.Entities.Entity.GetOrAddComponent*
   commentId: Overload:Beryl.Scenes.Entities.Entity.GetOrAddComponent
   href: Beryl.Scenes.Entities.Entity.html#Beryl_Scenes_Entities_Entity_GetOrAddComponent__1

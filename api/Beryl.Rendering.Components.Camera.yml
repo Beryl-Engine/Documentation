@@ -278,7 +278,7 @@ items:
   source:
     id: OrthographicMatrix
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Components\Camera.cs
-    startLine: 56
+    startLine: 54
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Components
@@ -305,7 +305,7 @@ items:
   source:
     id: .ctor
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Components\Camera.cs
-    startLine: 80
+    startLine: 78
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Components

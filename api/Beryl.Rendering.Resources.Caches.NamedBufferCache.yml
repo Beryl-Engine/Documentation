@@ -6,6 +6,8 @@ items:
   parent: Beryl.Rendering.Resources.Caches
   children:
   - Beryl.Rendering.Resources.Caches.NamedBufferCache.Create(Beryl.RHI.Resources.NamedBufferDescriptor)
+  - Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer(System.String,System.UInt32)
+  - Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer(System.String)
   langs:
   - csharp
   - vb
@@ -16,7 +18,7 @@ items:
   source:
     id: NamedBufferCache
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\NamedBufferCache.cs
-    startLine: 8
+    startLine: 9
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -51,7 +53,7 @@ items:
   source:
     id: Create
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\NamedBufferCache.cs
-    startLine: 11
+    startLine: 16
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering.Resources.Caches
@@ -67,6 +69,72 @@ items:
     content.vb: Protected Overrides Function Create(key As NamedBufferDescriptor) As IBuffer
   overridden: Beryl.Rendering.Resources.Caches.ResourceCache{Beryl.Rendering.Resources.Caches.NamedBufferCache,Beryl.RHI.Resources.NamedBufferDescriptor,Beryl.RHI.Resources.IBuffer}.Create(Beryl.RHI.Resources.NamedBufferDescriptor)
   overload: Beryl.Rendering.Resources.Caches.NamedBufferCache.Create*
+- uid: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer(System.String,System.UInt32)
+  commentId: M:Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer(System.String,System.UInt32)
+  id: GetOrCreateStorageBuffer(System.String,System.UInt32)
+  parent: Beryl.Rendering.Resources.Caches.NamedBufferCache
+  langs:
+  - csharp
+  - vb
+  name: GetOrCreateStorageBuffer(string, uint)
+  nameWithType: NamedBufferCache.GetOrCreateStorageBuffer(string, uint)
+  fullName: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer(string, uint)
+  type: Method
+  source:
+    id: GetOrCreateStorageBuffer
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\NamedBufferCache.cs
+    startLine: 19
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources.Caches
+  summary: Gets or creates the storage buffer named <code class="paramref">name</code>.
+  example: []
+  syntax:
+    content: public FrameCountedResource<IBuffer> GetOrCreateStorageBuffer(string name, uint size)
+    parameters:
+    - id: name
+      type: System.String
+    - id: size
+      type: System.UInt32
+    return:
+      type: Beryl.Rendering.Resources.FrameCountedResource{Beryl.RHI.Resources.IBuffer}
+    content.vb: Public Function GetOrCreateStorageBuffer(name As String, size As UInteger) As FrameCountedResource(Of IBuffer)
+  overload: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer*
+  nameWithType.vb: NamedBufferCache.GetOrCreateStorageBuffer(String, UInteger)
+  fullName.vb: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer(String, UInteger)
+  name.vb: GetOrCreateStorageBuffer(String, UInteger)
+- uid: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer(System.String)
+  commentId: M:Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer(System.String)
+  id: GetStorageBuffer(System.String)
+  parent: Beryl.Rendering.Resources.Caches.NamedBufferCache
+  langs:
+  - csharp
+  - vb
+  name: GetStorageBuffer(string)
+  nameWithType: NamedBufferCache.GetStorageBuffer(string)
+  fullName: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer(string)
+  type: Method
+  source:
+    id: GetStorageBuffer
+    path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\Resources\Caches\NamedBufferCache.cs
+    startLine: 31
+  assemblies:
+  - Beryl.Rendering
+  namespace: Beryl.Rendering.Resources.Caches
+  summary: Gets the storage buffer named <code class="paramref">name</code> if it has been created.
+  example: []
+  syntax:
+    content: public FrameCountedResource<IBuffer>? GetStorageBuffer(string name)
+    parameters:
+    - id: name
+      type: System.String
+    return:
+      type: Beryl.Rendering.Resources.FrameCountedResource{Beryl.RHI.Resources.IBuffer}
+    content.vb: Public Function GetStorageBuffer(name As String) As FrameCountedResource(Of IBuffer)
+  overload: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer*
+  nameWithType.vb: NamedBufferCache.GetStorageBuffer(String)
+  fullName.vb: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer(String)
+  name.vb: GetStorageBuffer(String)
 references:
 - uid: Beryl.Rendering.Resources.Caches
   commentId: N:Beryl.Rendering.Resources.Caches
@@ -643,3 +711,123 @@ references:
   - name: (
   - name: TKey
   - name: )
+- uid: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer*
+  commentId: Overload:Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer
+  href: Beryl.Rendering.Resources.Caches.NamedBufferCache.html#Beryl_Rendering_Resources_Caches_NamedBufferCache_GetOrCreateStorageBuffer_System_String_System_UInt32_
+  name: GetOrCreateStorageBuffer
+  nameWithType: NamedBufferCache.GetOrCreateStorageBuffer
+  fullName: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetOrCreateStorageBuffer
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.UInt32
+  commentId: T:System.UInt32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.uint32
+  name: uint
+  nameWithType: uint
+  fullName: uint
+  nameWithType.vb: UInteger
+  fullName.vb: UInteger
+  name.vb: UInteger
+- uid: Beryl.Rendering.Resources.FrameCountedResource{Beryl.RHI.Resources.IBuffer}
+  commentId: T:Beryl.Rendering.Resources.FrameCountedResource{Beryl.RHI.Resources.IBuffer}
+  parent: Beryl.Rendering.Resources
+  definition: Beryl.Rendering.Resources.FrameCountedResource`1
+  href: Beryl.Rendering.Resources.FrameCountedResource-1.html
+  name: FrameCountedResource<IBuffer>
+  nameWithType: FrameCountedResource<IBuffer>
+  fullName: Beryl.Rendering.Resources.FrameCountedResource<Beryl.RHI.Resources.IBuffer>
+  nameWithType.vb: FrameCountedResource(Of IBuffer)
+  fullName.vb: Beryl.Rendering.Resources.FrameCountedResource(Of Beryl.RHI.Resources.IBuffer)
+  name.vb: FrameCountedResource(Of IBuffer)
+  spec.csharp:
+  - uid: Beryl.Rendering.Resources.FrameCountedResource`1
+    name: FrameCountedResource
+    href: Beryl.Rendering.Resources.FrameCountedResource-1.html
+  - name: <
+  - uid: Beryl.RHI.Resources.IBuffer
+    name: IBuffer
+    href: Beryl.RHI.Resources.IBuffer.html
+  - name: '>'
+  spec.vb:
+  - uid: Beryl.Rendering.Resources.FrameCountedResource`1
+    name: FrameCountedResource
+    href: Beryl.Rendering.Resources.FrameCountedResource-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Beryl.RHI.Resources.IBuffer
+    name: IBuffer
+    href: Beryl.RHI.Resources.IBuffer.html
+  - name: )
+- uid: Beryl.Rendering.Resources.FrameCountedResource`1
+  commentId: T:Beryl.Rendering.Resources.FrameCountedResource`1
+  href: Beryl.Rendering.Resources.FrameCountedResource-1.html
+  name: FrameCountedResource<T>
+  nameWithType: FrameCountedResource<T>
+  fullName: Beryl.Rendering.Resources.FrameCountedResource<T>
+  nameWithType.vb: FrameCountedResource(Of T)
+  fullName.vb: Beryl.Rendering.Resources.FrameCountedResource(Of T)
+  name.vb: FrameCountedResource(Of T)
+  spec.csharp:
+  - uid: Beryl.Rendering.Resources.FrameCountedResource`1
+    name: FrameCountedResource
+    href: Beryl.Rendering.Resources.FrameCountedResource-1.html
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: Beryl.Rendering.Resources.FrameCountedResource`1
+    name: FrameCountedResource
+    href: Beryl.Rendering.Resources.FrameCountedResource-1.html
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Beryl.Rendering.Resources
+  commentId: N:Beryl.Rendering.Resources
+  href: Beryl.html
+  name: Beryl.Rendering.Resources
+  nameWithType: Beryl.Rendering.Resources
+  fullName: Beryl.Rendering.Resources
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Rendering
+    name: Rendering
+    href: Beryl.Rendering.html
+  - name: .
+  - uid: Beryl.Rendering.Resources
+    name: Resources
+    href: Beryl.Rendering.Resources.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.Rendering
+    name: Rendering
+    href: Beryl.Rendering.html
+  - name: .
+  - uid: Beryl.Rendering.Resources
+    name: Resources
+    href: Beryl.Rendering.Resources.html
+- uid: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer*
+  commentId: Overload:Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer
+  href: Beryl.Rendering.Resources.Caches.NamedBufferCache.html#Beryl_Rendering_Resources_Caches_NamedBufferCache_GetStorageBuffer_System_String_
+  name: GetStorageBuffer
+  nameWithType: NamedBufferCache.GetStorageBuffer
+  fullName: Beryl.Rendering.Resources.Caches.NamedBufferCache.GetStorageBuffer

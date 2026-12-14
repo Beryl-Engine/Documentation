@@ -1,0 +1,131 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Styles.TextAlign
+  commentId: T:Beryl.GUI.Styles.TextAlign
+  id: TextAlign
+  parent: Beryl.GUI.Styles
+  children:
+  - Beryl.GUI.Styles.TextAlign.Center
+  - Beryl.GUI.Styles.TextAlign.Left
+  - Beryl.GUI.Styles.TextAlign.Right
+  langs:
+  - csharp
+  - vb
+  name: TextAlign
+  nameWithType: TextAlign
+  fullName: Beryl.GUI.Styles.TextAlign
+  type: Enum
+  source:
+    id: TextAlign
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 7
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: public enum TextAlign
+    content.vb: Public Enum TextAlign
+- uid: Beryl.GUI.Styles.TextAlign.Left
+  commentId: F:Beryl.GUI.Styles.TextAlign.Left
+  id: Left
+  parent: Beryl.GUI.Styles.TextAlign
+  langs:
+  - csharp
+  - vb
+  name: Left
+  nameWithType: TextAlign.Left
+  fullName: Beryl.GUI.Styles.TextAlign.Left
+  type: Field
+  source:
+    id: Left
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 9
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: Left = 0
+    return:
+      type: Beryl.GUI.Styles.TextAlign
+- uid: Beryl.GUI.Styles.TextAlign.Right
+  commentId: F:Beryl.GUI.Styles.TextAlign.Right
+  id: Right
+  parent: Beryl.GUI.Styles.TextAlign
+  langs:
+  - csharp
+  - vb
+  name: Right
+  nameWithType: TextAlign.Right
+  fullName: Beryl.GUI.Styles.TextAlign.Right
+  type: Field
+  source:
+    id: Right
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 10
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: Right = 1
+    return:
+      type: Beryl.GUI.Styles.TextAlign
+- uid: Beryl.GUI.Styles.TextAlign.Center
+  commentId: F:Beryl.GUI.Styles.TextAlign.Center
+  id: Center
+  parent: Beryl.GUI.Styles.TextAlign
+  langs:
+  - csharp
+  - vb
+  name: Center
+  nameWithType: TextAlign.Center
+  fullName: Beryl.GUI.Styles.TextAlign.Center
+  type: Field
+  source:
+    id: Center
+    path: E:\Beryl\Documentation\src\Modules\Beryl.GUI\Styles\Style.cs
+    startLine: 11
+  assemblies:
+  - Beryl.GUI
+  namespace: Beryl.GUI.Styles
+  syntax:
+    content: Center = 2
+    return:
+      type: Beryl.GUI.Styles.TextAlign
+references:
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+- uid: Beryl.GUI.Styles.TextAlign
+  commentId: T:Beryl.GUI.Styles.TextAlign
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.TextAlign.html
+  name: TextAlign
+  nameWithType: TextAlign
+  fullName: Beryl.GUI.Styles.TextAlign

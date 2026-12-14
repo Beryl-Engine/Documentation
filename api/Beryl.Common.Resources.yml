@@ -7,6 +7,9 @@ items:
   children:
   - Beryl.Common.Resources.DefaultProvider
   - Beryl.Common.Resources.IResourceProvider
+  - Beryl.Common.Resources.ProjectInfo
+  - Beryl.Common.Resources.Resource
+  - Beryl.Common.Resources.WindowInfo
   langs:
   - csharp
   - vb
@@ -62,6 +65,27 @@ references:
   name: IResourceProvider
   nameWithType: IResourceProvider
   fullName: Beryl.Common.Resources.IResourceProvider
+- uid: Beryl.Common.Resources.ProjectInfo
+  commentId: T:Beryl.Common.Resources.ProjectInfo
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.ProjectInfo.html
+  name: ProjectInfo
+  nameWithType: ProjectInfo
+  fullName: Beryl.Common.Resources.ProjectInfo
+- uid: Beryl.Common.Resources.Resource
+  commentId: T:Beryl.Common.Resources.Resource
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.Resource.html
+  name: Resource
+  nameWithType: Resource
+  fullName: Beryl.Common.Resources.Resource
+- uid: Beryl.Common.Resources.WindowInfo
+  commentId: T:Beryl.Common.Resources.WindowInfo
+  parent: Beryl.Common.Resources
+  href: Beryl.Common.Resources.WindowInfo.html
+  name: WindowInfo
+  nameWithType: WindowInfo
+  fullName: Beryl.Common.Resources.WindowInfo
 - uid: Beryl.Common.Resources
   commentId: N:Beryl.Common.Resources
   href: Beryl.html

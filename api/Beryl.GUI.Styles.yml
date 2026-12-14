@@ -1,0 +1,102 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  id: Styles
+  parent: Beryl.GUI
+  children:
+  - Beryl.GUI.Styles.Corners
+  - Beryl.GUI.Styles.FontWeight
+  - Beryl.GUI.Styles.Style
+  - Beryl.GUI.Styles.StyleRule
+  - Beryl.GUI.Styles.StyleSheet
+  - Beryl.GUI.Styles.TextAlign
+  - Beryl.GUI.Styles.Thickness
+  langs:
+  - csharp
+  - vb
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  type: Namespace
+  assemblies:
+  - Beryl.GUI
+references:
+- uid: Beryl.GUI.Styles.Corners
+  commentId: T:Beryl.GUI.Styles.Corners
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Corners.html
+  name: Corners
+  nameWithType: Corners
+  fullName: Beryl.GUI.Styles.Corners
+- uid: Beryl.GUI.Styles.FontWeight
+  commentId: T:Beryl.GUI.Styles.FontWeight
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.FontWeight.html
+  name: FontWeight
+  nameWithType: FontWeight
+  fullName: Beryl.GUI.Styles.FontWeight
+- uid: Beryl.GUI.Styles.Style
+  commentId: T:Beryl.GUI.Styles.Style
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Style.html
+  name: Style
+  nameWithType: Style
+  fullName: Beryl.GUI.Styles.Style
+- uid: Beryl.GUI.Styles.StyleRule
+  commentId: T:Beryl.GUI.Styles.StyleRule
+  href: Beryl.GUI.Styles.StyleRule.html
+  name: StyleRule
+  nameWithType: StyleRule
+  fullName: Beryl.GUI.Styles.StyleRule
+- uid: Beryl.GUI.Styles.StyleSheet
+  commentId: T:Beryl.GUI.Styles.StyleSheet
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.StyleSheet.html
+  name: StyleSheet
+  nameWithType: StyleSheet
+  fullName: Beryl.GUI.Styles.StyleSheet
+- uid: Beryl.GUI.Styles.TextAlign
+  commentId: T:Beryl.GUI.Styles.TextAlign
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.TextAlign.html
+  name: TextAlign
+  nameWithType: TextAlign
+  fullName: Beryl.GUI.Styles.TextAlign
+- uid: Beryl.GUI.Styles.Thickness
+  commentId: T:Beryl.GUI.Styles.Thickness
+  parent: Beryl.GUI.Styles
+  href: Beryl.GUI.Styles.Thickness.html
+  name: Thickness
+  nameWithType: Thickness
+  fullName: Beryl.GUI.Styles.Thickness
+- uid: Beryl.GUI.Styles
+  commentId: N:Beryl.GUI.Styles
+  href: Beryl.html
+  name: Beryl.GUI.Styles
+  nameWithType: Beryl.GUI.Styles
+  fullName: Beryl.GUI.Styles
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.GUI
+    name: GUI
+    href: Beryl.GUI.html
+  - name: .
+  - uid: Beryl.GUI.Styles
+    name: Styles
+    href: Beryl.GUI.Styles.html

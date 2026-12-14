@@ -6,11 +6,12 @@ items:
   parent: Beryl.Math
   children:
   - Beryl.Math.Rect.#ctor
-  - Beryl.Math.Rect.#ctor(System.Int32,System.Int32)
-  - Beryl.Math.Rect.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)
-  - Beryl.Math.Rect.Contains(System.Int32,System.Int32)
+  - Beryl.Math.Rect.#ctor(System.Single,System.Single)
+  - Beryl.Math.Rect.#ctor(System.Single,System.Single,System.Single,System.Single)
+  - Beryl.Math.Rect.Contains(System.Single,System.Single)
   - Beryl.Math.Rect.Position
   - Beryl.Math.Rect.Size
+  - Beryl.Math.Rect.op_Implicit(Beryl.Math.RectI)~Beryl.Math.Rect
   langs:
   - csharp
   - vb
@@ -25,7 +26,7 @@ items:
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
-  summary: Represents a two-dimensional rectangle.
+  summary: Represents a two-dimensional rectangle with floating-point coordinates.
   example: []
   syntax:
     content: public struct Rect
@@ -58,11 +59,11 @@ items:
   summary: The position of the <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref>.
   example: []
   syntax:
-    content: public Vector2I Position { readonly get; set; }
+    content: public Vector2 Position { readonly get; set; }
     parameters: []
     return:
-      type: Beryl.Math.Vector2I
-    content.vb: Public Property Position As Vector2I
+      type: Beryl.Math.Vector2
+    content.vb: Public Property Position As Vector2
   overload: Beryl.Math.Rect.Position*
 - uid: Beryl.Math.Rect.Size
   commentId: P:Beryl.Math.Rect.Size
@@ -82,14 +83,14 @@ items:
   assemblies:
   - Beryl.Math
   namespace: Beryl.Math
-  summary: The size/scale of the <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref>.
+  summary: The size of the <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref>.
   example: []
   syntax:
-    content: public Vector2I Size { readonly get; set; }
+    content: public Vector2 Size { readonly get; set; }
     parameters: []
     return:
-      type: Beryl.Math.Vector2I
-    content.vb: Public Property Size As Vector2I
+      type: Beryl.Math.Vector2
+    content.vb: Public Property Size As Vector2
   overload: Beryl.Math.Rect.Size*
 - uid: Beryl.Math.Rect.#ctor
   commentId: M:Beryl.Math.Rect.#ctor
@@ -118,16 +119,16 @@ items:
   nameWithType.vb: Rect.New()
   fullName.vb: Beryl.Math.Rect.New()
   name.vb: New()
-- uid: Beryl.Math.Rect.#ctor(System.Int32,System.Int32)
-  commentId: M:Beryl.Math.Rect.#ctor(System.Int32,System.Int32)
-  id: '#ctor(System.Int32,System.Int32)'
+- uid: Beryl.Math.Rect.#ctor(System.Single,System.Single)
+  commentId: M:Beryl.Math.Rect.#ctor(System.Single,System.Single)
+  id: '#ctor(System.Single,System.Single)'
   parent: Beryl.Math.Rect
   langs:
   - csharp
   - vb
-  name: Rect(int, int)
-  nameWithType: Rect.Rect(int, int)
-  fullName: Beryl.Math.Rect.Rect(int, int)
+  name: Rect(float, float)
+  nameWithType: Rect.Rect(float, float)
+  fullName: Beryl.Math.Rect.Rect(float, float)
   type: Constructor
   source:
     id: .ctor
@@ -139,27 +140,27 @@ items:
   summary: Creates a new instance of <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> with the specified components.
   example: []
   syntax:
-    content: public Rect(int x, int y)
+    content: public Rect(float x, float y)
     parameters:
     - id: x
-      type: System.Int32
+      type: System.Single
     - id: y
-      type: System.Int32
-    content.vb: Public Sub New(x As Integer, y As Integer)
+      type: System.Single
+    content.vb: Public Sub New(x As Single, y As Single)
   overload: Beryl.Math.Rect.#ctor*
-  nameWithType.vb: Rect.New(Integer, Integer)
-  fullName.vb: Beryl.Math.Rect.New(Integer, Integer)
-  name.vb: New(Integer, Integer)
-- uid: Beryl.Math.Rect.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)
-  commentId: M:Beryl.Math.Rect.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)
-  id: '#ctor(System.Int32,System.Int32,System.Int32,System.Int32)'
+  nameWithType.vb: Rect.New(Single, Single)
+  fullName.vb: Beryl.Math.Rect.New(Single, Single)
+  name.vb: New(Single, Single)
+- uid: Beryl.Math.Rect.#ctor(System.Single,System.Single,System.Single,System.Single)
+  commentId: M:Beryl.Math.Rect.#ctor(System.Single,System.Single,System.Single,System.Single)
+  id: '#ctor(System.Single,System.Single,System.Single,System.Single)'
   parent: Beryl.Math.Rect
   langs:
   - csharp
   - vb
-  name: Rect(int, int, int, int)
-  nameWithType: Rect.Rect(int, int, int, int)
-  fullName: Beryl.Math.Rect.Rect(int, int, int, int)
+  name: Rect(float, float, float, float)
+  nameWithType: Rect.Rect(float, float, float, float)
+  fullName: Beryl.Math.Rect.Rect(float, float, float, float)
   type: Constructor
   source:
     id: .ctor
@@ -171,31 +172,31 @@ items:
   summary: Creates a new instance of <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref> with the specified components.
   example: []
   syntax:
-    content: public Rect(int x, int y, int width, int height)
+    content: public Rect(float x, float y, float width, float height)
     parameters:
     - id: x
-      type: System.Int32
+      type: System.Single
     - id: y
-      type: System.Int32
+      type: System.Single
     - id: width
-      type: System.Int32
+      type: System.Single
     - id: height
-      type: System.Int32
-    content.vb: Public Sub New(x As Integer, y As Integer, width As Integer, height As Integer)
+      type: System.Single
+    content.vb: Public Sub New(x As Single, y As Single, width As Single, height As Single)
   overload: Beryl.Math.Rect.#ctor*
-  nameWithType.vb: Rect.New(Integer, Integer, Integer, Integer)
-  fullName.vb: Beryl.Math.Rect.New(Integer, Integer, Integer, Integer)
-  name.vb: New(Integer, Integer, Integer, Integer)
-- uid: Beryl.Math.Rect.Contains(System.Int32,System.Int32)
-  commentId: M:Beryl.Math.Rect.Contains(System.Int32,System.Int32)
-  id: Contains(System.Int32,System.Int32)
+  nameWithType.vb: Rect.New(Single, Single, Single, Single)
+  fullName.vb: Beryl.Math.Rect.New(Single, Single, Single, Single)
+  name.vb: New(Single, Single, Single, Single)
+- uid: Beryl.Math.Rect.Contains(System.Single,System.Single)
+  commentId: M:Beryl.Math.Rect.Contains(System.Single,System.Single)
+  id: Contains(System.Single,System.Single)
   parent: Beryl.Math.Rect
   langs:
   - csharp
   - vb
-  name: Contains(int, int)
-  nameWithType: Rect.Contains(int, int)
-  fullName: Beryl.Math.Rect.Contains(int, int)
+  name: Contains(float, float)
+  nameWithType: Rect.Contains(float, float)
+  fullName: Beryl.Math.Rect.Contains(float, float)
   type: Method
   source:
     id: Contains
@@ -207,19 +208,49 @@ items:
   summary: Checks if the specified coordinates are contained in the <xref href="Beryl.Math.Rect" data-throw-if-not-resolved="false"></xref>.
   example: []
   syntax:
-    content: public bool Contains(int x, int y)
+    content: public bool Contains(float x, float y)
     parameters:
     - id: x
-      type: System.Int32
+      type: System.Single
     - id: y
-      type: System.Int32
+      type: System.Single
     return:
       type: System.Boolean
-    content.vb: Public Function Contains(x As Integer, y As Integer) As Boolean
+    content.vb: Public Function Contains(x As Single, y As Single) As Boolean
   overload: Beryl.Math.Rect.Contains*
-  nameWithType.vb: Rect.Contains(Integer, Integer)
-  fullName.vb: Beryl.Math.Rect.Contains(Integer, Integer)
-  name.vb: Contains(Integer, Integer)
+  nameWithType.vb: Rect.Contains(Single, Single)
+  fullName.vb: Beryl.Math.Rect.Contains(Single, Single)
+  name.vb: Contains(Single, Single)
+- uid: Beryl.Math.Rect.op_Implicit(Beryl.Math.RectI)~Beryl.Math.Rect
+  commentId: M:Beryl.Math.Rect.op_Implicit(Beryl.Math.RectI)~Beryl.Math.Rect
+  id: op_Implicit(Beryl.Math.RectI)~Beryl.Math.Rect
+  parent: Beryl.Math.Rect
+  langs:
+  - csharp
+  - vb
+  name: implicit operator Rect(RectI)
+  nameWithType: Rect.implicit operator Rect(RectI)
+  fullName: Beryl.Math.Rect.implicit operator Beryl.Math.Rect(Beryl.Math.RectI)
+  type: Operator
+  source:
+    id: op_Implicit
+    path: E:\Beryl\Documentation\src\Beryl.Math\Rect.cs
+    startLine: 35
+  assemblies:
+  - Beryl.Math
+  namespace: Beryl.Math
+  syntax:
+    content: public static implicit operator Rect(RectI rect)
+    parameters:
+    - id: rect
+      type: Beryl.Math.RectI
+    return:
+      type: Beryl.Math.Rect
+    content.vb: Public Shared Widening Operator CType(rect As RectI) As Rect
+  overload: Beryl.Math.Rect.op_Implicit*
+  nameWithType.vb: Rect.CType(RectI)
+  fullName.vb: Beryl.Math.Rect.CType(Beryl.Math.RectI)
+  name.vb: CType(RectI)
 references:
 - uid: Beryl.Math
   commentId: N:Beryl.Math
@@ -473,13 +504,13 @@ references:
   name: Position
   nameWithType: Rect.Position
   fullName: Beryl.Math.Rect.Position
-- uid: Beryl.Math.Vector2I
-  commentId: T:Beryl.Math.Vector2I
+- uid: Beryl.Math.Vector2
+  commentId: T:Beryl.Math.Vector2
   parent: Beryl.Math
-  href: Beryl.Math.Vector2I.html
-  name: Vector2I
-  nameWithType: Vector2I
-  fullName: Beryl.Math.Vector2I
+  href: Beryl.Math.Vector2.html
+  name: Vector2
+  nameWithType: Vector2
+  fullName: Beryl.Math.Vector2
 - uid: Beryl.Math.Rect.Size*
   commentId: Overload:Beryl.Math.Rect.Size
   href: Beryl.Math.Rect.html#Beryl_Math_Rect_Size
@@ -495,20 +526,20 @@ references:
   nameWithType.vb: Rect.New
   fullName.vb: Beryl.Math.Rect.New
   name.vb: New
-- uid: System.Int32
-  commentId: T:System.Int32
+- uid: System.Single
+  commentId: T:System.Single
   parent: System
   isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.int32
-  name: int
-  nameWithType: int
-  fullName: int
-  nameWithType.vb: Integer
-  fullName.vb: Integer
-  name.vb: Integer
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
 - uid: Beryl.Math.Rect.Contains*
   commentId: Overload:Beryl.Math.Rect.Contains
-  href: Beryl.Math.Rect.html#Beryl_Math_Rect_Contains_System_Int32_System_Int32_
+  href: Beryl.Math.Rect.html#Beryl_Math_Rect_Contains_System_Single_System_Single_
   name: Contains
   nameWithType: Rect.Contains
   fullName: Beryl.Math.Rect.Contains
@@ -523,3 +554,22 @@ references:
   nameWithType.vb: Boolean
   fullName.vb: Boolean
   name.vb: Boolean
+- uid: Beryl.Math.Rect.op_Implicit*
+  commentId: Overload:Beryl.Math.Rect.op_Implicit
+  name: implicit operator
+  nameWithType: Rect.implicit operator
+  fullName: Beryl.Math.Rect.implicit operator
+  nameWithType.vb: Rect.CType
+  fullName.vb: Beryl.Math.Rect.CType
+  name.vb: CType
+  spec.csharp:
+  - name: implicit
+  - name: " "
+  - name: operator
+- uid: Beryl.Math.RectI
+  commentId: T:Beryl.Math.RectI
+  parent: Beryl.Math
+  href: Beryl.Math.RectI.html
+  name: RectI
+  nameWithType: RectI
+  fullName: Beryl.Math.RectI

@@ -1,0 +1,284 @@
+### YamlMime:ManagedReference
+items:
+- uid: Beryl.RHI.BlendFactor
+  commentId: T:Beryl.RHI.BlendFactor
+  id: BlendFactor
+  parent: Beryl.RHI
+  children:
+  - Beryl.RHI.BlendFactor.DstAlpha
+  - Beryl.RHI.BlendFactor.DstColor
+  - Beryl.RHI.BlendFactor.One
+  - Beryl.RHI.BlendFactor.OneMinusDstAlpha
+  - Beryl.RHI.BlendFactor.OneMinusDstColor
+  - Beryl.RHI.BlendFactor.OneMinusSrcAlpha
+  - Beryl.RHI.BlendFactor.OneMinusSrcColor
+  - Beryl.RHI.BlendFactor.SrcAlpha
+  - Beryl.RHI.BlendFactor.SrcColor
+  - Beryl.RHI.BlendFactor.Zero
+  langs:
+  - csharp
+  - vb
+  name: BlendFactor
+  nameWithType: BlendFactor
+  fullName: Beryl.RHI.BlendFactor
+  type: Enum
+  source:
+    id: BlendFactor
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 5
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: public enum BlendFactor
+    content.vb: Public Enum BlendFactor
+- uid: Beryl.RHI.BlendFactor.Zero
+  commentId: F:Beryl.RHI.BlendFactor.Zero
+  id: Zero
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: Zero
+  nameWithType: BlendFactor.Zero
+  fullName: Beryl.RHI.BlendFactor.Zero
+  type: Field
+  source:
+    id: Zero
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 7
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: Zero = 0
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.One
+  commentId: F:Beryl.RHI.BlendFactor.One
+  id: One
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: One
+  nameWithType: BlendFactor.One
+  fullName: Beryl.RHI.BlendFactor.One
+  type: Field
+  source:
+    id: One
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 8
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: One = 1
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.SrcColor
+  commentId: F:Beryl.RHI.BlendFactor.SrcColor
+  id: SrcColor
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: SrcColor
+  nameWithType: BlendFactor.SrcColor
+  fullName: Beryl.RHI.BlendFactor.SrcColor
+  type: Field
+  source:
+    id: SrcColor
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 10
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: SrcColor = 2
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.OneMinusSrcColor
+  commentId: F:Beryl.RHI.BlendFactor.OneMinusSrcColor
+  id: OneMinusSrcColor
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: OneMinusSrcColor
+  nameWithType: BlendFactor.OneMinusSrcColor
+  fullName: Beryl.RHI.BlendFactor.OneMinusSrcColor
+  type: Field
+  source:
+    id: OneMinusSrcColor
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 11
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: OneMinusSrcColor = 3
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.DstColor
+  commentId: F:Beryl.RHI.BlendFactor.DstColor
+  id: DstColor
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: DstColor
+  nameWithType: BlendFactor.DstColor
+  fullName: Beryl.RHI.BlendFactor.DstColor
+  type: Field
+  source:
+    id: DstColor
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 13
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: DstColor = 4
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.OneMinusDstColor
+  commentId: F:Beryl.RHI.BlendFactor.OneMinusDstColor
+  id: OneMinusDstColor
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: OneMinusDstColor
+  nameWithType: BlendFactor.OneMinusDstColor
+  fullName: Beryl.RHI.BlendFactor.OneMinusDstColor
+  type: Field
+  source:
+    id: OneMinusDstColor
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 14
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: OneMinusDstColor = 5
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.SrcAlpha
+  commentId: F:Beryl.RHI.BlendFactor.SrcAlpha
+  id: SrcAlpha
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: SrcAlpha
+  nameWithType: BlendFactor.SrcAlpha
+  fullName: Beryl.RHI.BlendFactor.SrcAlpha
+  type: Field
+  source:
+    id: SrcAlpha
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 16
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: SrcAlpha = 6
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.OneMinusSrcAlpha
+  commentId: F:Beryl.RHI.BlendFactor.OneMinusSrcAlpha
+  id: OneMinusSrcAlpha
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: OneMinusSrcAlpha
+  nameWithType: BlendFactor.OneMinusSrcAlpha
+  fullName: Beryl.RHI.BlendFactor.OneMinusSrcAlpha
+  type: Field
+  source:
+    id: OneMinusSrcAlpha
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 17
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: OneMinusSrcAlpha = 7
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.DstAlpha
+  commentId: F:Beryl.RHI.BlendFactor.DstAlpha
+  id: DstAlpha
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: DstAlpha
+  nameWithType: BlendFactor.DstAlpha
+  fullName: Beryl.RHI.BlendFactor.DstAlpha
+  type: Field
+  source:
+    id: DstAlpha
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 19
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: DstAlpha = 8
+    return:
+      type: Beryl.RHI.BlendFactor
+- uid: Beryl.RHI.BlendFactor.OneMinusDstAlpha
+  commentId: F:Beryl.RHI.BlendFactor.OneMinusDstAlpha
+  id: OneMinusDstAlpha
+  parent: Beryl.RHI.BlendFactor
+  langs:
+  - csharp
+  - vb
+  name: OneMinusDstAlpha
+  nameWithType: BlendFactor.OneMinusDstAlpha
+  fullName: Beryl.RHI.BlendFactor.OneMinusDstAlpha
+  type: Field
+  source:
+    id: OneMinusDstAlpha
+    path: E:\Beryl\Documentation\src\Beryl.RHI\BlendFactor.cs
+    startLine: 20
+  assemblies:
+  - Beryl.RHI
+  namespace: Beryl.RHI
+  syntax:
+    content: OneMinusDstAlpha = 9
+    return:
+      type: Beryl.RHI.BlendFactor
+references:
+- uid: Beryl.RHI
+  commentId: N:Beryl.RHI
+  href: Beryl.html
+  name: Beryl.RHI
+  nameWithType: Beryl.RHI
+  fullName: Beryl.RHI
+  spec.csharp:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+  spec.vb:
+  - uid: Beryl
+    name: Beryl
+    href: Beryl.html
+  - name: .
+  - uid: Beryl.RHI
+    name: RHI
+    href: Beryl.RHI.html
+- uid: Beryl.RHI.BlendFactor
+  commentId: T:Beryl.RHI.BlendFactor
+  parent: Beryl.RHI
+  href: Beryl.RHI.BlendFactor.html
+  name: BlendFactor
+  nameWithType: BlendFactor
+  fullName: Beryl.RHI.BlendFactor

@@ -17,7 +17,7 @@ items:
   source:
     id: AlignmentFormat
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 16
+    startLine: 19
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -38,7 +38,7 @@ items:
   source:
     id: std140
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 19
+    startLine: 22
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
@@ -62,7 +62,7 @@ items:
   source:
     id: std430
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\GPUBuffer.cs
-    startLine: 22
+    startLine: 25
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering

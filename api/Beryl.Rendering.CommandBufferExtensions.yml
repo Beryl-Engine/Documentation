@@ -15,7 +15,7 @@ items:
   source:
     id: CommandBufferExtensions
     path: E:\Beryl\Documentation\src\Modules\Beryl.Rendering\CommandBufferExtensions.cs
-    startLine: 16
+    startLine: 17
   assemblies:
   - Beryl.Rendering
   namespace: Beryl.Rendering
